@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-11-28T16:50:03.698714+00:00",
-  "duration_s": 0.4,
+  "finished_at": "2026-11-29T01:14:05.605110+00:00",
+  "duration_s": 0.57,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 11744,
+  "raw_bytes": 10019,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,371 +72,365 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-11-28T16:50:03+00:00",
-  "oldest_story": "2026-11-24T14:06:58+00:00",
-  "newest_story": "2026-11-28T16:09:11+00:00",
-  "total_points": 10205,
-  "unique_authors": 49,
-  "days_of_history": 20,
-  "stories_in_history": 892,
-  "runs_observed": 50,
-  "parquet_bytes": 21386
+  "snapshot_ts": "2026-11-29T01:14:05+00:00",
+  "oldest_story": "2026-11-24T19:45:06+00:00",
+  "newest_story": "2026-11-29T00:57:07+00:00",
+  "total_points": 8961,
+  "unique_authors": 48,
+  "days_of_history": 21,
+  "stories_in_history": 923,
+  "runs_observed": 51,
+  "parquet_bytes": 16974
  },
  "top_stories": [
   {
-   "rank": 48,
-   "title": "Claude sabotaging ML research tasks?",
-   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-   "domain": "twitter.com",
-   "author": "baobabKoodaa",
-   "score": 754,
-   "comment_count": 328,
-   "age_hours": 32.4,
-   "points_per_hour": 23.3
+   "rank": 3,
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "domain": "consumerrights.wiki",
+   "author": "DeepLogin",
+   "score": 1067,
+   "comment_count": 422,
+   "age_hours": 13.4,
+   "points_per_hour": 79.8
   },
   {
-   "rank": 1,
+   "rank": 23,
    "title": "Farewell",
    "url": "https://github.com/p-e-w/heretic/issues/601",
    "domain": "github.com",
    "author": "nolist_policy",
-   "score": 717,
-   "comment_count": 308,
-   "age_hours": 5.1,
-   "points_per_hour": 139.8
+   "score": 1014,
+   "comment_count": 409,
+   "age_hours": 13.5,
+   "points_per_hour": 75.0
   },
   {
-   "rank": 33,
-   "title": "Michael Nielsen took down his book on neural nets",
-   "url": "https://neuralnetworksanddeeplearning.com/",
-   "domain": "neuralnetworksanddeeplearning.com",
-   "author": "brandonb",
-   "score": 622,
-   "comment_count": 452,
-   "age_hours": 21.3,
-   "points_per_hour": 29.2
+   "rank": 4,
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "domain": "xinyadu.github.io",
+   "author": "abedelez",
+   "score": 908,
+   "comment_count": 346,
+   "age_hours": 14.6,
+   "points_per_hour": 62.2
   },
   {
-   "rank": 20,
-   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-   "domain": "infohawk.com",
-   "author": "scanr",
-   "score": 579,
-   "comment_count": 320,
-   "age_hours": 25.2,
-   "points_per_hour": 23.0
+   "rank": 9,
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "domain": "twitter.com",
+   "author": "tosh",
+   "score": 619,
+   "comment_count": 249,
+   "age_hours": 9.3,
+   "points_per_hour": 66.5
   },
   {
-   "rank": 12,
+   "rank": 49,
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
    "domain": "research.google",
    "author": "ComputedCamp995",
-   "score": 521,
-   "comment_count": 183,
-   "age_hours": 17.7,
-   "points_per_hour": 29.4
+   "score": 597,
+   "comment_count": 206,
+   "age_hours": 26.1,
+   "points_per_hour": 22.9
   },
   {
-   "rank": 17,
-   "title": "The Balatro Timeline",
-   "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-   "domain": "localthunk.com",
-   "author": "sheepscreek",
-   "score": 499,
-   "comment_count": 148,
-   "age_hours": 47.5,
-   "points_per_hour": 10.5
-  },
-  {
-   "rank": 18,
-   "title": "GPT 6.2 Astra Solves a Historical Mystery",
-   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-   "domain": "generativehistory.substack.com",
-   "author": "dr_red_dog",
-   "score": 495,
-   "comment_count": 316,
-   "age_hours": 73.6,
-   "points_per_hour": 6.7
-  },
-  {
-   "rank": 8,
+   "rank": 43,
    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
    "url": "https://unkernel.dev",
    "domain": "unkernel.dev",
    "author": "nreece",
-   "score": 488,
-   "comment_count": 131,
-   "age_hours": 13.5,
-   "points_per_hour": 36.1
+   "score": 575,
+   "comment_count": 155,
+   "age_hours": 21.9,
+   "points_per_hour": 26.2
   },
   {
-   "rank": 3,
-   "title": "Claude Code sabotage: preliminary benchmarking",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "domain": "xinyadu.github.io",
-   "author": "abedelez",
-   "score": 433,
-   "comment_count": 145,
-   "age_hours": 6.2,
-   "points_per_hour": 69.8
+   "rank": 39,
+   "title": "Moratorium",
+   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+   "domain": "www-cs-faculty.stanford.edu",
+   "author": "ultraficial",
+   "score": 554,
+   "comment_count": 372,
+   "age_hours": 21.4,
+   "points_per_hour": 25.9
   },
   {
-   "rank": 40,
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-   "domain": "oag.state.va.us",
-   "author": "DeepLogin",
-   "score": 431,
-   "comment_count": 309,
-   "age_hours": 21.1,
-   "points_per_hour": 20.4
+   "rank": 2,
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "domain": "tinysfo.com",
+   "author": "eiiot",
+   "score": 265,
+   "comment_count": 96,
+   "age_hours": 4.9,
+   "points_per_hour": 54.0
+  },
+  {
+   "rank": 8,
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "domain": "emailfa.st",
+   "author": "tombakerbuilds",
+   "score": 264,
+   "comment_count": 174,
+   "age_hours": 5.1,
+   "points_per_hour": 51.7
+  },
+  {
+   "rank": 18,
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "domain": "malspark.com",
+   "author": "homarp",
+   "score": 259,
+   "comment_count": 84,
+   "age_hours": 13.3,
+   "points_per_hour": 19.5
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 50676723,
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "domain": "consumerrights.wiki",
+   "rank": 3,
+   "rank_change": -1,
+   "score": 1067,
+   "score_gain": 691,
+   "comment_gain": 255,
+   "hours_between": 8.4,
+   "points_per_hour": 82.3,
+   "gain_since_first_seen": 691,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
+  {
+   "story_id": 50678901,
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "domain": "twitter.com",
+   "rank": 9,
+   "rank_change": 6,
+   "score": 619,
+   "score_gain": 593,
+   "comment_gain": 243,
+   "hours_between": 8.4,
+   "points_per_hour": 70.6,
+   "gain_since_first_seen": 593,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
+  {
+   "story_id": 50676390,
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "domain": "xinyadu.github.io",
+   "rank": 4,
+   "rank_change": -1,
+   "score": 908,
+   "score_gain": 475,
+   "comment_gain": 201,
+   "hours_between": 8.4,
+   "points_per_hour": 56.5,
+   "gain_since_first_seen": 475,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
+  {
+   "story_id": 50676672,
+   "title": "Farewell",
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "domain": "github.com",
+   "rank": 23,
+   "rank_change": -22,
+   "score": 1014,
+   "score_gain": 297,
+   "comment_gain": 101,
+   "hours_between": 8.4,
+   "points_per_hour": 35.4,
+   "gain_since_first_seen": 297,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
+  {
+   "story_id": 50674452,
+   "title": "Moratorium",
+   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+   "domain": "www-cs-faculty.stanford.edu",
+   "rank": 39,
+   "rank_change": -29,
+   "score": 554,
+   "score_gain": 235,
+   "comment_gain": 211,
+   "hours_between": 8.4,
+   "points_per_hour": 28.0,
+   "gain_since_first_seen": 235,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
+  {
+   "story_id": 50676752,
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "domain": "malspark.com",
+   "rank": 18,
+   "rank_change": -13,
+   "score": 259,
+   "score_gain": 134,
+   "comment_gain": 44,
+   "hours_between": 8.4,
+   "points_per_hour": 16.0,
+   "gain_since_first_seen": 134,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
+  {
+   "story_id": 50676199,
+   "title": "Diablo II",
+   "url": "https://www.filfre.net/2026/11/diablo-ii/",
+   "domain": "filfre.net",
+   "rank": 25,
+   "rank_change": -16,
+   "score": 249,
+   "score_gain": 127,
+   "comment_gain": 41,
+   "hours_between": 8.4,
+   "points_per_hour": 15.1,
+   "gain_since_first_seen": 127,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
+  {
+   "story_id": 50678026,
+   "title": "Google will soon share Android developers' addresses publicly",
+   "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+   "domain": "engadget.com",
+   "rank": 46,
+   "rank_change": -25,
+   "score": 145,
+   "score_gain": 111,
+   "comment_gain": 94,
+   "hours_between": 8.4,
+   "points_per_hour": 13.2,
+   "gain_since_first_seen": 111,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
+  {
+   "story_id": 50678273,
+   "title": "Physics Breakthrough Simulator",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "domain": "pages.ethanmdavidson.com",
+   "rank": 24,
+   "rank_change": -20,
+   "score": 154,
+   "score_gain": 87,
+   "comment_gain": 50,
+   "hours_between": 8.4,
+   "points_per_hour": 10.4,
+   "gain_since_first_seen": 87,
+   "first_seen": "2026-11-28T16:50:03Z"
+  },
   {
    "story_id": 50674218,
    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
    "url": "https://unkernel.dev",
    "domain": "unkernel.dev",
-   "rank": 8,
-   "rank_change": -7,
-   "score": 488,
-   "score_gain": 310,
-   "comment_gain": 107,
-   "hours_between": 9.17,
-   "points_per_hour": 33.8,
-   "gain_since_first_seen": 310,
-   "first_seen": "2026-11-28T07:39:53Z"
-  },
-  {
-   "story_id": 50657346,
-   "title": "The Balatro Timeline",
-   "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-   "domain": "localthunk.com",
-   "rank": 17,
-   "rank_change": -13,
-   "score": 499,
-   "score_gain": 228,
-   "comment_gain": 85,
-   "hours_between": 9.17,
-   "points_per_hour": 24.9,
-   "gain_since_first_seen": 228,
-   "first_seen": "2026-11-28T07:39:53Z"
-  },
-  {
-   "story_id": 50672565,
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "domain": "research.google",
-   "rank": 12,
-   "rank_change": -9,
-   "score": 521,
-   "score_gain": 205,
-   "comment_gain": 53,
-   "hours_between": 9.17,
-   "points_per_hour": 22.4,
-   "gain_since_first_seen": 205,
-   "first_seen": "2026-11-28T07:39:53Z"
-  },
-  {
-   "story_id": 50632052,
-   "title": "Loom seamlessly combines weaving, knitting and braiding",
-   "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-   "domain": "news.cornell.edu",
-   "rank": 11,
-   "rank_change": -9,
-   "score": 233,
-   "score_gain": 193,
-   "comment_gain": 27,
-   "hours_between": 9.17,
-   "points_per_hour": 21.0,
-   "gain_since_first_seen": 193,
-   "first_seen": "2026-11-28T07:39:53Z"
-  },
-  {
-   "story_id": 50670757,
-   "title": "Michael Nielsen took down his book on neural nets",
-   "url": "https://neuralnetworksanddeeplearning.com/",
-   "domain": "neuralnetworksanddeeplearning.com",
-   "rank": 33,
-   "rank_change": -9,
-   "score": 622,
-   "score_gain": 127,
-   "comment_gain": 146,
-   "hours_between": 9.17,
-   "points_per_hour": 13.9,
-   "gain_since_first_seen": 281,
-   "first_seen": "2026-11-28T00:00:47Z"
-  },
-  {
-   "story_id": 50666724,
-   "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-   "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-   "domain": "worldofinteriors.com",
-   "rank": 19,
-   "rank_change": -13,
-   "score": 140,
-   "score_gain": 106,
-   "comment_gain": 41,
-   "hours_between": 9.17,
-   "points_per_hour": 11.6,
-   "gain_since_first_seen": 106,
-   "first_seen": "2026-11-28T07:39:53Z"
-  },
-  {
-   "story_id": 50672521,
-   "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-   "url": "https://tabernet.es/",
-   "domain": "tabernet.es",
-   "rank": 27,
-   "rank_change": -13,
-   "score": 194,
-   "score_gain": 98,
-   "comment_gain": 29,
-   "hours_between": 9.17,
-   "points_per_hour": 10.7,
-   "gain_since_first_seen": 186,
-   "first_seen": "2026-11-28T00:00:47Z"
-  },
-  {
-   "story_id": 50664325,
-   "title": "Claude sabotaging ML research tasks?",
-   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-   "domain": "twitter.com",
-   "rank": 48,
-   "rank_change": -17,
-   "score": 754,
-   "score_gain": 85,
+   "rank": 43,
+   "rank_change": -35,
+   "score": 575,
+   "score_gain": 87,
    "comment_gain": 24,
-   "hours_between": 9.17,
-   "points_per_hour": 9.3,
-   "gain_since_first_seen": 594,
-   "first_seen": "2026-11-27T13:48:20Z"
-  },
-  {
-   "story_id": 50668145,
-   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-   "domain": "infohawk.com",
-   "rank": 20,
-   "rank_change": -13,
-   "score": 579,
-   "score_gain": 78,
-   "comment_gain": 60,
-   "hours_between": 9.17,
-   "points_per_hour": 8.5,
-   "gain_since_first_seen": 184,
-   "first_seen": "2026-11-28T00:00:47Z"
-  },
-  {
-   "story_id": 50643158,
-   "title": "GPT 6.2 Astra Solves a Historical Mystery",
-   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-   "domain": "generativehistory.substack.com",
-   "rank": 18,
-   "rank_change": -13,
-   "score": 495,
-   "score_gain": 77,
-   "comment_gain": 56,
-   "hours_between": 9.17,
-   "points_per_hour": 8.4,
-   "gain_since_first_seen": 248,
-   "first_seen": "2026-11-28T00:00:47Z"
+   "hours_between": 8.4,
+   "points_per_hour": 10.4,
+   "gain_since_first_seen": 397,
+   "first_seen": "2026-11-28T07:39:53Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50632052,
-   "ts": "2026-11-28T07:39:53Z",
-   "score": 40,
-   "rank": 2
-  },
-  {
-   "story_id": 50632052,
+   "story_id": 50674452,
    "ts": "2026-11-28T16:50:03Z",
-   "score": 233,
-   "rank": 11
+   "score": 319,
+   "rank": 10
   },
   {
-   "story_id": 50657346,
-   "ts": "2026-11-28T07:39:53Z",
-   "score": 271,
-   "rank": 4
+   "story_id": 50674452,
+   "ts": "2026-11-29T01:14:05Z",
+   "score": 554,
+   "rank": 39
   },
   {
-   "story_id": 50657346,
+   "story_id": 50676390,
    "ts": "2026-11-28T16:50:03Z",
-   "score": 499,
-   "rank": 17
-  },
-  {
-   "story_id": 50670757,
-   "ts": "2026-11-28T00:00:47Z",
-   "score": 341,
-   "rank": 13
-  },
-  {
-   "story_id": 50670757,
-   "ts": "2026-11-28T07:39:53Z",
-   "score": 495,
-   "rank": 24
-  },
-  {
-   "story_id": 50670757,
-   "ts": "2026-11-28T16:50:03Z",
-   "score": 622,
-   "rank": 33
-  },
-  {
-   "story_id": 50672565,
-   "ts": "2026-11-28T07:39:53Z",
-   "score": 316,
+   "score": 433,
    "rank": 3
   },
   {
-   "story_id": 50672565,
-   "ts": "2026-11-28T16:50:03Z",
-   "score": 521,
-   "rank": 12
+   "story_id": 50676390,
+   "ts": "2026-11-29T01:14:05Z",
+   "score": 908,
+   "rank": 4
   },
   {
-   "story_id": 50674218,
-   "ts": "2026-11-28T07:39:53Z",
-   "score": 178,
+   "story_id": 50676672,
+   "ts": "2026-11-28T16:50:03Z",
+   "score": 717,
    "rank": 1
   },
   {
-   "story_id": 50674218,
+   "story_id": 50676672,
+   "ts": "2026-11-29T01:14:05Z",
+   "score": 1014,
+   "rank": 23
+  },
+  {
+   "story_id": 50676723,
    "ts": "2026-11-28T16:50:03Z",
-   "score": 488,
-   "rank": 8
+   "score": 376,
+   "rank": 2
+  },
+  {
+   "story_id": 50676723,
+   "ts": "2026-11-29T01:14:05Z",
+   "score": 1067,
+   "rank": 3
+  },
+  {
+   "story_id": 50678901,
+   "ts": "2026-11-28T16:50:03Z",
+   "score": 26,
+   "rank": 15
+  },
+  {
+   "story_id": 50678901,
+   "ts": "2026-11-29T01:14:05Z",
+   "score": 619,
+   "rank": 9
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 18,
-   "avg_score": 223.3,
-   "median_score": 220.0
+   "stories": 22,
+   "avg_score": 186.4,
+   "median_score": 151.5
   },
   {
    "hour": 1,
    "stories": 16,
-   "avg_score": 281.4,
+   "avg_score": 282.5,
    "median_score": 162.5
   },
   {
    "hour": 2,
-   "stories": 23,
-   "avg_score": 278.5,
-   "median_score": 191.0
+   "stories": 24,
+   "avg_score": 269.9,
+   "median_score": 187.0
   },
   {
    "hour": 3,
    "stories": 31,
-   "avg_score": 204.1,
+   "avg_score": 214.5,
    "median_score": 141.0
   },
   {
@@ -472,228 +466,228 @@
   {
    "hour": 9,
    "stories": 21,
-   "avg_score": 182.4,
-   "median_score": 136.0
+   "avg_score": 188.5,
+   "median_score": 139.0
   },
   {
    "hour": 10,
    "stories": 31,
-   "avg_score": 257.7,
+   "avg_score": 273.1,
    "median_score": 194.0
   },
   {
    "hour": 11,
    "stories": 30,
-   "avg_score": 236.3,
-   "median_score": 130.0
+   "avg_score": 273.7,
+   "median_score": 134.0
   },
   {
    "hour": 12,
    "stories": 43,
-   "avg_score": 154.7,
+   "avg_score": 156.3,
    "median_score": 69.0
   },
   {
    "hour": 13,
    "stories": 54,
-   "avg_score": 221.4,
+   "avg_score": 223.1,
    "median_score": 98.0
   },
   {
    "hour": 14,
-   "stories": 76,
-   "avg_score": 213.1,
-   "median_score": 86.5
+   "stories": 77,
+   "avg_score": 214.2,
+   "median_score": 96.0
   },
   {
    "hour": 15,
    "stories": 86,
-   "avg_score": 143.8,
-   "median_score": 72.0
+   "avg_score": 150.7,
+   "median_score": 72.5
   },
   {
    "hour": 16,
-   "stories": 58,
-   "avg_score": 166.1,
-   "median_score": 53.0
+   "stories": 59,
+   "avg_score": 164.4,
+   "median_score": 55.0
   },
   {
    "hour": 17,
-   "stories": 72,
-   "avg_score": 239.9,
-   "median_score": 114.5
+   "stories": 76,
+   "avg_score": 234.4,
+   "median_score": 117.0
   },
   {
    "hour": 18,
-   "stories": 59,
-   "avg_score": 236.2,
-   "median_score": 113.0
+   "stories": 62,
+   "avg_score": 226.2,
+   "median_score": 108.0
   },
   {
    "hour": 19,
-   "stories": 55,
-   "avg_score": 176.7,
-   "median_score": 84.0
+   "stories": 57,
+   "avg_score": 171.2,
+   "median_score": 66.0
   },
   {
    "hour": 20,
-   "stories": 38,
-   "avg_score": 223.2,
-   "median_score": 63.5
+   "stories": 42,
+   "avg_score": 216.9,
+   "median_score": 64.5
   },
   {
    "hour": 21,
-   "stories": 38,
-   "avg_score": 303.2,
-   "median_score": 135.0
+   "stories": 44,
+   "avg_score": 265.8,
+   "median_score": 106.5
   },
   {
    "hour": 22,
-   "stories": 38,
-   "avg_score": 171.0,
-   "median_score": 78.5
+   "stories": 43,
+   "avg_score": 158.3,
+   "median_score": 64.0
   },
   {
    "hour": 23,
    "stories": 23,
-   "avg_score": 222.3,
+   "avg_score": 226.6,
    "median_score": 194.0
   }
  ],
  "keywords": [
   {
-   "word": "claude",
-   "stories": 3,
-   "total_score": 1393
-  },
-  {
-   "word": "images",
+   "word": "model",
    "stories": 2,
-   "total_score": 660
-  },
-  {
-   "word": "book",
-   "stories": 2,
-   "total_score": 626
+   "total_score": 1216
   },
   {
    "word": "google",
    "stories": 2,
-   "total_score": 555
+   "total_score": 742
   },
   {
-   "word": "model",
+   "word": "real",
    "stories": 2,
-   "total_score": 547
+   "total_score": 602
   },
   {
-   "word": "stop",
+   "word": "race",
    "stories": 2,
-   "total_score": 467
+   "total_score": 178
   },
   {
-   "word": "sabotage",
+   "word": "data",
    "stories": 2,
-   "total_score": 459
+   "total_score": 125
   },
   {
-   "word": "math",
+   "word": "while",
    "stories": 2,
-   "total_score": 166
+   "total_score": 111
   },
   {
-   "word": "research",
+   "word": "old",
+   "stories": 2,
+   "total_score": 103
+  },
+  {
+   "word": "language",
+   "stories": 2,
+   "total_score": 72
+  },
+  {
+   "word": "going",
+   "stories": 2,
+   "total_score": 57
+  },
+  {
+   "word": "world",
+   "stories": 2,
+   "total_score": 55
+  },
+  {
+   "word": "daily",
+   "stories": 2,
+   "total_score": 39
+  },
+  {
+   "word": "audible",
    "stories": 1,
-   "total_score": 754
+   "total_score": 1067
   },
   {
-   "word": "sabotaging",
+   "word": "audiobooks",
    "stories": 1,
-   "total_score": 754
+   "total_score": 1067
   },
   {
-   "word": "tasks",
+   "word": "download",
    "stories": 1,
-   "total_score": 754
+   "total_score": 1067
+  },
+  {
+   "word": "option",
+   "stories": 1,
+   "total_score": 1067
+  },
+  {
+   "word": "purchased",
+   "stories": 1,
+   "total_score": 1067
+  },
+  {
+   "word": "removes",
+   "stories": 1,
+   "total_score": 1067
   },
   {
    "word": "farewell",
    "stories": 1,
-   "total_score": 717
+   "total_score": 1014
   },
   {
-   "word": "down",
+   "word": "change",
    "stories": 1,
-   "total_score": 622
+   "total_score": 908
   },
   {
-   "word": "michael",
+   "word": "claude",
    "stories": 1,
-   "total_score": 622
-  },
-  {
-   "word": "nets",
-   "stories": 1,
-   "total_score": 622
-  },
-  {
-   "word": "neural",
-   "stories": 1,
-   "total_score": 622
-  },
-  {
-   "word": "nielsen",
-   "stories": 1,
-   "total_score": 622
-  },
-  {
-   "word": "took",
-   "stories": 1,
-   "total_score": 622
-  },
-  {
-   "word": "card",
-   "stories": 1,
-   "total_score": 579
-  },
-  {
-   "word": "credit",
-   "stories": 1,
-   "total_score": 579
+   "total_score": 908
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 16
+   "stories": 23
   },
   {
    "bucket": "50-99",
-   "stories": 6
+   "stories": 7
   },
   {
    "bucket": "100-249",
-   "stories": 14
+   "stories": 10
   },
   {
    "bucket": "250-499",
-   "stories": 9
+   "stories": 3
   },
   {
    "bucket": "500+",
-   "stories": 5
+   "stories": 7
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 76,
-   "total_score": 16052
+   "stories": 79,
+   "total_score": 16658
   },
   {
    "domain": "twitter.com",
    "stories": 11,
-   "total_score": 2490
+   "total_score": 3083
   },
   {
    "domain": "nytimes.com",
@@ -745,15 +739,27 @@
   },
   {
    "author": "surprisetalk",
-   "stories": 11,
-   "total_score": 1578,
-   "avg_score": 143.0
+   "stories": 12,
+   "total_score": 1616,
+   "avg_score": 135.0
   },
   {
    "author": "DeepLogin",
    "stories": 10,
-   "total_score": 3108,
-   "avg_score": 311.0
+   "total_score": 3799,
+   "avg_score": 380.0
+  },
+  {
+   "author": "dverlaeckt80",
+   "stories": 10,
+   "total_score": 1259,
+   "avg_score": 126.0
+  },
+  {
+   "author": "zdw",
+   "stories": 9,
+   "total_score": 3187,
+   "avg_score": 354.0
   },
   {
    "author": "rbanffy",
@@ -768,34 +774,22 @@
    "avg_score": 97.0
   },
   {
-   "author": "zdw",
-   "stories": 8,
-   "total_score": 3114,
-   "avg_score": 389.0
-  },
-  {
-   "author": "dverlaeckt80",
-   "stories": 8,
-   "total_score": 1225,
-   "avg_score": 153.0
-  },
-  {
    "author": "vinhnx",
    "stories": 7,
    "total_score": 1559,
    "avg_score": 223.0
   },
   {
+   "author": "gmays",
+   "stories": 7,
+   "total_score": 729,
+   "avg_score": 104.0
+  },
+  {
    "author": "ibobev",
    "stories": 7,
    "total_score": 448,
    "avg_score": 64.0
-  },
-  {
-   "author": "dvaplima",
-   "stories": 6,
-   "total_score": 1528,
-   "avg_score": 255.0
   }
  ],
  "daily_trend": [
@@ -918,6 +912,12 @@
    "stories": 50,
    "avg_score": 204.1,
    "rolling_7d_avg": 263.2
+  },
+  {
+   "day": "2026-11-29",
+   "stories": 50,
+   "avg_score": 179.2,
+   "rolling_7d_avg": 252.4
   }
  ]
 }
