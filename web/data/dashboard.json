@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-02T13:50:56.050867+00:00",
-  "duration_s": 0.45,
+  "finished_at": "2026-12-03T18:07:06.316933+00:00",
+  "duration_s": 0.56,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 11607,
+  "raw_bytes": 9766,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,280 +72,184 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-02T13:50:55+00:00",
-  "oldest_story": "2026-11-23T13:51:37+00:00",
-  "newest_story": "2026-12-02T13:02:48+00:00",
-  "total_points": 14567,
+  "snapshot_ts": "2026-12-03T18:07:05+00:00",
+  "oldest_story": "2026-11-30T15:40:08+00:00",
+  "newest_story": "2026-12-03T17:50:40+00:00",
+  "total_points": 13048,
   "unique_authors": 48,
-  "days_of_history": 24,
-  "stories_in_history": 1072,
-  "runs_observed": 57,
-  "parquet_bytes": 15289
+  "days_of_history": 25,
+  "stories_in_history": 1120,
+  "runs_observed": 58,
+  "parquet_bytes": 13759
  },
  "top_stories": [
   {
-   "rank": 30,
-   "title": "Warren Buffett has died",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-   "domain": "cnbc.com",
-   "author": "United857",
-   "score": 1967,
-   "comment_count": 754,
-   "age_hours": 14.8,
-   "points_per_hour": 133.1
+   "rank": 22,
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "domain": "nsa.gov",
+   "author": "intunderflow",
+   "score": 2624,
+   "comment_count": 1249,
+   "age_hours": 26.2,
+   "points_per_hour": 100.0
   },
   {
-   "rank": 2,
-   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-   "url": "https://www.aboutamazon.com/amazon-ergo",
-   "domain": "aboutamazon.com",
-   "author": "mtw14",
-   "score": 1595,
-   "comment_count": 629,
-   "age_hours": 20.0,
-   "points_per_hour": 79.9
+   "rank": 34,
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "domain": "words.filippo.io",
+   "author": "jvdheyden",
+   "score": 1093,
+   "comment_count": 316,
+   "age_hours": 22.7,
+   "points_per_hour": 48.1
   },
   {
-   "rank": 40,
-   "title": "Michael Caine has died",
-   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-   "domain": "deadline.com",
-   "author": "toomuchtodo",
-   "score": 711,
-   "comment_count": 184,
-   "age_hours": 20.7,
-   "points_per_hour": 34.4
-  },
-  {
-   "rank": 16,
-   "title": "Cryptopocalypse",
-   "url": "https://www.argmin.net/p/cryptopocalypse",
-   "domain": "argmin.net",
-   "author": "_delirium",
-   "score": 679,
-   "comment_count": 370,
-   "age_hours": 22.2,
-   "points_per_hour": 30.6
-  },
-  {
-   "rank": 12,
-   "title": "Ty 1.0: Fast Python type checker and language server",
-   "url": "https://astral.sh/blog/ty-1.0",
-   "domain": "astral.sh",
-   "author": "burntsushi",
-   "score": 639,
-   "comment_count": 145,
-   "age_hours": 20.9,
-   "points_per_hour": 30.5
-  },
-  {
-   "rank": 5,
-   "title": "Advent of Code 2026",
-   "url": "https://adventofcode.com/",
-   "domain": "adventofcode.com",
-   "author": "saisundar",
-   "score": 592,
-   "comment_count": 617,
-   "age_hours": 50.0,
-   "points_per_hour": 11.8
+   "rank": 9,
+   "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
+   "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+   "domain": "science.org",
+   "author": "surprisetalk",
+   "score": 1068,
+   "comment_count": 599,
+   "age_hours": 5.4,
+   "points_per_hour": 196.1
   },
   {
    "rank": 31,
-   "title": "Goals don't work. Rely on your values",
-   "url": "https://adam.ci/train/goals-do-not-work/",
-   "domain": "adam.ci",
-   "author": "adamci",
-   "score": 507,
-   "comment_count": 192,
-   "age_hours": 26.8,
-   "points_per_hour": 18.9
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "domain": "lists.zx2c4.com",
+   "author": "cpach",
+   "score": 968,
+   "comment_count": 216,
+   "age_hours": 20.7,
+   "points_per_hour": 46.8
   },
   {
-   "rank": 48,
-   "title": "Anthropic suspended us in the busiest week of the year",
-   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-   "domain": "weli.dev",
-   "author": "weli",
-   "score": 482,
-   "comment_count": 352,
-   "age_hours": 22.2,
-   "points_per_hour": 21.8
+   "rank": 41,
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "domain": "dwarkesh.com",
+   "author": "jekude",
+   "score": 825,
+   "comment_count": 541,
+   "age_hours": 21.6,
+   "points_per_hour": 38.1
   },
   {
-   "rank": 23,
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "domain": "requesty.ai",
-   "author": "danvdb",
-   "score": 423,
-   "comment_count": 187,
-   "age_hours": 21.4,
-   "points_per_hour": 19.8
+   "rank": 3,
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "domain": "blog.cloudflare.com",
+   "author": "jupenur",
+   "score": 561,
+   "comment_count": 284,
+   "age_hours": 5.7,
+   "points_per_hour": 98.9
   },
   {
-   "rank": 22,
-   "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
-   "url": "https://hugo0.com/micromorts",
-   "domain": "hugo0.com",
-   "author": "montenegrohugo",
-   "score": 389,
-   "comment_count": 201,
-   "age_hours": 23.6,
-   "points_per_hour": 16.5
+   "rank": 13,
+   "title": "Anatomy of an AI Kill Chain",
+   "url": "https://ai-killchain.airwars.org",
+   "domain": "ai-killchain.airwars.org",
+   "author": "tastyface",
+   "score": 474,
+   "comment_count": 339,
+   "age_hours": 9.8,
+   "points_per_hour": 48.3
+  },
+  {
+   "rank": 38,
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "domain": "openai.com",
+   "author": "thomasm6m6",
+   "score": 446,
+   "comment_count": 410,
+   "age_hours": 14.2,
+   "points_per_hour": 31.5
+  },
+  {
+   "rank": 47,
+   "title": "The bitter lesson ate your AI factory",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "domain": "zmievsa.org",
+   "author": "adtovkat",
+   "score": 404,
+   "comment_count": 289,
+   "age_hours": 30.2,
+   "points_per_hour": 13.4
+  },
+  {
+   "rank": 10,
+   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+   "url": "https://www.grilled.media/feed-a-bee/",
+   "domain": "grilled.media",
+   "author": "randycupertino",
+   "score": 369,
+   "comment_count": 124,
+   "age_hours": 3.4,
+   "points_per_hour": 108.5
   }
  ],
  "rising_stories": [
   {
-   "story_id": 50713342,
-   "title": "Goals don't work. Rely on your values",
-   "url": "https://adam.ci/train/goals-do-not-work/",
-   "domain": "adam.ci",
-   "rank": 31,
-   "rank_change": -27,
-   "score": 507,
-   "score_gain": 319,
-   "comment_gain": 119,
-   "hours_between": 21.87,
-   "points_per_hour": 14.6,
-   "gain_since_first_seen": 319,
-   "first_seen": "2026-12-01T15:59:00Z"
-  },
-  {
-   "story_id": 50715275,
-   "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
-   "url": "https://hugo0.com/micromorts",
-   "domain": "hugo0.com",
-   "rank": 22,
-   "rank_change": -19,
-   "score": 389,
+   "story_id": 50727922,
+   "title": "The bitter lesson ate your AI factory",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "domain": "zmievsa.org",
+   "rank": 47,
+   "rank_change": -40,
+   "score": 404,
    "score_gain": 308,
-   "comment_gain": 166,
-   "hours_between": 21.87,
-   "points_per_hour": 14.1,
+   "comment_gain": 198,
+   "hours_between": 28.27,
+   "points_per_hour": 10.9,
    "gain_since_first_seen": 308,
-   "first_seen": "2026-12-01T15:59:00Z"
+   "first_seen": "2026-12-02T13:50:55Z"
   },
   {
-   "story_id": 50681678,
-   "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-   "domain": "pmc.ncbi.nlm.nih.gov",
-   "rank": 42,
-   "rank_change": -34,
-   "score": 172,
-   "score_gain": 128,
-   "comment_gain": 45,
-   "hours_between": 21.87,
-   "points_per_hour": 5.9,
-   "gain_since_first_seen": 128,
-   "first_seen": "2026-12-01T15:59:00Z"
-  },
-  {
-   "story_id": 50713581,
-   "title": "Show HN: A GUI for polishing the text your coding agent writes",
-   "url": "https://draftmux.raine.dev/",
-   "domain": "draftmux.raine.dev",
-   "rank": 50,
-   "rank_change": -45,
-   "score": 215,
-   "score_gain": 92,
-   "comment_gain": 54,
-   "hours_between": 21.87,
-   "points_per_hour": 4.2,
-   "gain_since_first_seen": 92,
-   "first_seen": "2026-12-01T15:59:00Z"
-  },
-  {
-   "story_id": 50713737,
-   "title": "Baggins End",
-   "url": "https://www.bagginsend.net/",
-   "domain": "bagginsend.net",
-   "rank": 41,
-   "rank_change": -30,
-   "score": 109,
-   "score_gain": 61,
-   "comment_gain": 27,
-   "hours_between": 21.87,
-   "points_per_hour": 2.8,
-   "gain_since_first_seen": 61,
-   "first_seen": "2026-12-01T15:59:00Z"
-  },
-  {
-   "story_id": 50713966,
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "domain": "lkml.iu.edu",
+   "story_id": 50726740,
+   "title": "Navigating Stanis\u0142aw Lem",
+   "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
+   "domain": "pankajpipada.com",
    "rank": 43,
-   "rank_change": -30,
-   "score": 228,
-   "score_gain": 49,
-   "comment_gain": 60,
-   "hours_between": 21.87,
-   "points_per_hour": 2.2,
-   "gain_since_first_seen": 49,
-   "first_seen": "2026-12-01T15:59:00Z"
+   "rank_change": -4,
+   "score": 118,
+   "score_gain": 109,
+   "comment_gain": 48,
+   "hours_between": 28.27,
+   "points_per_hour": 3.9,
+   "gain_since_first_seen": 109,
+   "first_seen": "2026-12-02T13:50:55Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50681678,
-   "ts": "2026-12-01T15:59:00Z",
-   "score": 44,
-   "rank": 8
-  },
-  {
-   "story_id": 50681678,
+   "story_id": 50726740,
    "ts": "2026-12-02T13:50:55Z",
-   "score": 172,
-   "rank": 42
+   "score": 9,
+   "rank": 39
   },
   {
-   "story_id": 50713342,
-   "ts": "2026-12-01T15:59:00Z",
-   "score": 188,
-   "rank": 4
+   "story_id": 50726740,
+   "ts": "2026-12-03T18:07:05Z",
+   "score": 118,
+   "rank": 43
   },
   {
-   "story_id": 50713342,
+   "story_id": 50727922,
    "ts": "2026-12-02T13:50:55Z",
-   "score": 507,
-   "rank": 31
+   "score": 96,
+   "rank": 7
   },
   {
-   "story_id": 50713581,
-   "ts": "2026-12-01T15:59:00Z",
-   "score": 123,
-   "rank": 5
-  },
-  {
-   "story_id": 50713581,
-   "ts": "2026-12-02T13:50:55Z",
-   "score": 215,
-   "rank": 50
-  },
-  {
-   "story_id": 50713737,
-   "ts": "2026-12-01T15:59:00Z",
-   "score": 48,
-   "rank": 11
-  },
-  {
-   "story_id": 50713737,
-   "ts": "2026-12-02T13:50:55Z",
-   "score": 109,
-   "rank": 41
-  },
-  {
-   "story_id": 50715275,
-   "ts": "2026-12-01T15:59:00Z",
-   "score": 81,
-   "rank": 3
-  },
-  {
-   "story_id": 50715275,
-   "ts": "2026-12-02T13:50:55Z",
-   "score": 389,
-   "rank": 22
+   "story_id": 50727922,
+   "ts": "2026-12-03T18:07:05Z",
+   "score": 404,
+   "rank": 47
   }
  ],
  "score_by_hour": [
@@ -357,9 +261,9 @@
   },
   {
    "hour": 1,
-   "stories": 19,
-   "avg_score": 276.7,
-   "median_score": 178.0
+   "stories": 20,
+   "avg_score": 273.3,
+   "median_score": 186.5
   },
   {
    "hour": 2,
@@ -369,9 +273,9 @@
   },
   {
    "hour": 3,
-   "stories": 35,
-   "avg_score": 210.3,
-   "median_score": 144.0
+   "stories": 37,
+   "avg_score": 217.9,
+   "median_score": 169.0
   },
   {
    "hour": 4,
@@ -387,21 +291,21 @@
   },
   {
    "hour": 6,
-   "stories": 18,
-   "avg_score": 263.6,
-   "median_score": 180.5
+   "stories": 19,
+   "avg_score": 250.5,
+   "median_score": 139.0
   },
   {
    "hour": 7,
-   "stories": 8,
-   "avg_score": 338.8,
-   "median_score": 182.0
+   "stories": 10,
+   "avg_score": 284.4,
+   "median_score": 133.0
   },
   {
    "hour": 8,
-   "stories": 23,
-   "avg_score": 227.4,
-   "median_score": 183.0
+   "stories": 25,
+   "avg_score": 240.7,
+   "median_score": 189.0
   },
   {
    "hour": 9,
@@ -411,75 +315,75 @@
   },
   {
    "hour": 10,
-   "stories": 35,
-   "avg_score": 252.8,
-   "median_score": 194.0
+   "stories": 36,
+   "avg_score": 247.6,
+   "median_score": 186.0
   },
   {
    "hour": 11,
    "stories": 37,
-   "avg_score": 264.4,
-   "median_score": 129.0
+   "avg_score": 272.7,
+   "median_score": 131.0
   },
   {
    "hour": 12,
-   "stories": 59,
-   "avg_score": 174.1,
-   "median_score": 80.0
+   "stories": 62,
+   "avg_score": 193.3,
+   "median_score": 84.0
   },
   {
    "hour": 13,
-   "stories": 65,
-   "avg_score": 222.2,
-   "median_score": 111.0
+   "stories": 68,
+   "avg_score": 216.6,
+   "median_score": 111.5
   },
   {
    "hour": 14,
-   "stories": 83,
-   "avg_score": 208.1,
-   "median_score": 87.0
+   "stories": 87,
+   "avg_score": 204.2,
+   "median_score": 86.0
   },
   {
    "hour": 15,
-   "stories": 96,
-   "avg_score": 154.4,
-   "median_score": 73.5
+   "stories": 102,
+   "avg_score": 175.7,
+   "median_score": 75.5
   },
   {
    "hour": 16,
-   "stories": 73,
-   "avg_score": 159.5,
-   "median_score": 50.0
+   "stories": 79,
+   "avg_score": 152.3,
+   "median_score": 49.0
   },
   {
    "hour": 17,
-   "stories": 84,
-   "avg_score": 247.9,
-   "median_score": 117.0
+   "stories": 88,
+   "avg_score": 238.4,
+   "median_score": 111.5
   },
   {
    "hour": 18,
-   "stories": 76,
-   "avg_score": 219.0,
-   "median_score": 117.5
+   "stories": 80,
+   "avg_score": 217.5,
+   "median_score": 122.0
   },
   {
    "hour": 19,
-   "stories": 66,
-   "avg_score": 184.5,
-   "median_score": 75.0
+   "stories": 67,
+   "avg_score": 198.0,
+   "median_score": 84.0
   },
   {
    "hour": 20,
-   "stories": 47,
-   "avg_score": 213.7,
-   "median_score": 85.0
+   "stories": 50,
+   "avg_score": 225.9,
+   "median_score": 87.0
   },
   {
    "hour": 21,
-   "stories": 48,
-   "avg_score": 273.9,
-   "median_score": 133.5
+   "stories": 53,
+   "avg_score": 276.5,
+   "median_score": 131.0
   },
   {
    "hour": 22,
@@ -496,138 +400,138 @@
  ],
  "keywords": [
   {
-   "word": "cost",
+   "word": "quantum",
+   "stories": 6,
+   "total_score": 4687
+  },
+  {
+   "word": "post",
+   "stories": 5,
+   "total_score": 4632
+  },
+  {
+   "word": "nsa",
+   "stories": 4,
+   "total_score": 3958
+  },
+  {
+   "word": "transition",
    "stories": 3,
-   "total_score": 2160
+   "total_score": 3103
   },
   {
-   "word": "code",
+   "word": "models",
    "stories": 3,
-   "total_score": 921
-  },
-  {
-   "word": "help",
-   "stories": 3,
-   "total_score": 881
-  },
-  {
-   "word": "died",
-   "stories": 2,
-   "total_score": 2678
-  },
-  {
-   "word": "has",
-   "stories": 2,
-   "total_score": 2678
-  },
-  {
-   "word": "fast",
-   "stories": 2,
-   "total_score": 2234
-  },
-  {
-   "word": "model",
-   "stories": 2,
-   "total_score": 1891
+   "total_score": 1003
   },
   {
    "word": "open",
-   "stories": 2,
-   "total_score": 1845
+   "stories": 3,
+   "total_score": 368
   },
   {
-   "word": "amazon",
+   "word": "cryptography",
    "stories": 2,
-   "total_score": 1824
+   "total_score": 3070
   },
   {
-   "word": "michael",
+   "word": "advisory",
    "stories": 2,
-   "total_score": 940
+   "total_score": 1126
   },
   {
-   "word": "language",
+   "word": "factory",
    "stories": 2,
-   "total_score": 661
+   "total_score": 723
   },
   {
-   "word": "don",
+   "word": "after",
    "stories": 2,
-   "total_score": 602
+   "total_score": 352
   },
   {
-   "word": "accelerate",
+   "word": "formatter",
    "stories": 2,
-   "total_score": 571
+   "total_score": 289
+  },
+  {
+   "word": "human",
+   "stories": 2,
+   "total_score": 198
+  },
+  {
+   "word": "behind",
+   "stories": 2,
+   "total_score": 168
+  },
+  {
+   "word": "nyc",
+   "stories": 2,
+   "total_score": 29
+  },
+  {
+   "word": "advises",
+   "stories": 1,
+   "total_score": 2624
+  },
+  {
+   "word": "immediate",
+   "stories": 1,
+   "total_score": 2624
+  },
+  {
+   "word": "wireguard",
+   "stories": 1,
+   "total_score": 1936
   },
   {
    "word": "cancer",
-   "stories": 2,
-   "total_score": 571
+   "stories": 1,
+   "total_score": 1068
   },
   {
-   "word": "cellgemma",
-   "stories": 2,
-   "total_score": 571
+   "word": "cure",
+   "stories": 1,
+   "total_score": 1068
   },
   {
-   "word": "identified",
-   "stories": 2,
-   "total_score": 530
-  },
-  {
-   "word": "built",
-   "stories": 2,
-   "total_score": 417
-  },
-  {
-   "word": "parts",
-   "stories": 2,
-   "total_score": 359
-  },
-  {
-   "word": "reading",
-   "stories": 2,
-   "total_score": 238
-  },
-  {
-   "word": "like",
-   "stories": 2,
-   "total_score": 117
+   "word": "going",
+   "stories": 1,
+   "total_score": 1068
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 7
+   "stories": 14
   },
   {
    "bucket": "50-99",
-   "stories": 5
+   "stories": 8
   },
   {
    "bucket": "100-249",
-   "stories": 19
+   "stories": 13
   },
   {
    "bucket": "250-499",
-   "stories": 12
+   "stories": 9
   },
   {
    "bucket": "500+",
-   "stories": 7
+   "stories": 6
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 95,
-   "total_score": 19608
+   "stories": 102,
+   "total_score": 20477
   },
   {
    "domain": "twitter.com",
-   "stories": 17,
-   "total_score": 3856
+   "stories": 18,
+   "total_score": 4175
   },
   {
    "domain": "nytimes.com",
@@ -640,48 +544,48 @@
    "total_score": 1358
   },
   {
+   "domain": "youtube.com",
+   "stories": 8,
+   "total_score": 1045
+  },
+  {
    "domain": "reuters.com",
    "stories": 7,
    "total_score": 1931
   },
   {
-   "domain": "youtube.com",
-   "stories": 7,
-   "total_score": 1004
+   "domain": "openai.com",
+   "stories": 6,
+   "total_score": 2763
   },
   {
-   "domain": "openai.com",
+   "domain": "science.org",
+   "stories": 6,
+   "total_score": 2098
+  },
+  {
+   "domain": "apnews.com",
    "stories": 5,
-   "total_score": 2317
+   "total_score": 4259
   },
   {
    "domain": "theguardian.com",
    "stories": 5,
    "total_score": 2062
-  },
-  {
-   "domain": "science.org",
-   "stories": 5,
-   "total_score": 1030
-  },
-  {
-   "domain": "apnews.com",
-   "stories": 4,
-   "total_score": 4232
   }
  ],
  "top_authors": [
+  {
+   "author": "surprisetalk",
+   "stories": 14,
+   "total_score": 2711,
+   "avg_score": 194.0
+  },
   {
    "author": "speckx",
    "stories": 14,
    "total_score": 1499,
    "avg_score": 107.0
-  },
-  {
-   "author": "surprisetalk",
-   "stories": 12,
-   "total_score": 1602,
-   "avg_score": 134.0
   },
   {
    "author": "DeepLogin",
@@ -708,28 +612,28 @@
    "avg_score": 92.0
   },
   {
+   "author": "gmays",
+   "stories": 9,
+   "total_score": 1319,
+   "avg_score": 147.0
+  },
+  {
    "author": "PaulHoule",
    "stories": 9,
    "total_score": 873,
    "avg_score": 97.0
   },
   {
-   "author": "gmays",
+   "author": "acossta",
    "stories": 8,
-   "total_score": 1264,
-   "avg_score": 158.0
+   "total_score": 1493,
+   "avg_score": 187.0
   },
   {
    "author": "bookofjoe",
    "stories": 8,
    "total_score": 403,
    "avg_score": 50.0
-  },
-  {
-   "author": "vinhnx",
-   "stories": 7,
-   "total_score": 1559,
-   "avg_score": 223.0
   }
  ],
  "daily_trend": [
@@ -876,6 +780,12 @@
    "stories": 50,
    "avg_score": 291.3,
    "rolling_7d_avg": 230.5
+  },
+  {
+   "day": "2026-12-03",
+   "stories": 50,
+   "avg_score": 261.0,
+   "rolling_7d_avg": 232.4
   }
  ]
 }
