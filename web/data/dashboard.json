@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-05T07:37:31.322603+00:00",
-  "duration_s": 0.54,
+  "finished_at": "2026-12-05T17:09:33.583246+00:00",
+  "duration_s": 0.59,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 9298,
+  "raw_bytes": 8707,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,414 +72,408 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-05T07:37:30+00:00",
-  "oldest_story": "2026-12-01T18:35:55+00:00",
-  "newest_story": "2026-12-05T06:29:36+00:00",
-  "total_points": 9641,
+  "snapshot_ts": "2026-12-05T17:09:32+00:00",
+  "oldest_story": "2026-12-01T17:29:40+00:00",
+  "newest_story": "2026-12-05T15:44:25+00:00",
+  "total_points": 8348,
   "unique_authors": 49,
   "days_of_history": 27,
-  "stories_in_history": 1190,
-  "runs_observed": 61,
-  "parquet_bytes": 17178
+  "stories_in_history": 1211,
+  "runs_observed": 62,
+  "parquet_bytes": 17576
  },
  "top_stories": [
   {
-   "rank": 5,
+   "rank": 38,
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://an.dywa.ng/ecc.html",
    "domain": "an.dywa.ng",
    "author": "cbeuw",
-   "score": 859,
-   "comment_count": 596,
-   "age_hours": 15.6,
-   "points_per_hour": 55.0
-  },
-  {
-   "rank": 36,
-   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-   "domain": "melurna.com",
-   "author": "DeepLogin",
-   "score": 679,
-   "comment_count": 275,
-   "age_hours": 19.0,
-   "points_per_hour": 35.7
-  },
-  {
-   "rank": 45,
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "domain": "reddit.com",
-   "author": "sheep1165",
-   "score": 589,
-   "comment_count": 328,
-   "age_hours": 18.0,
-   "points_per_hour": 32.7
-  },
-  {
-   "rank": 16,
-   "title": "Intellectual Debt After Generative AI",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "domain": "noemamag.com",
-   "author": "theanonymousone",
-   "score": 552,
-   "comment_count": 380,
-   "age_hours": 24.2,
-   "points_per_hour": 22.8
+   "score": 965,
+   "comment_count": 649,
+   "age_hours": 25.2,
+   "points_per_hour": 38.4
   },
   {
    "rank": 9,
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "domain": "cleanyour.tv",
-   "author": "kls0e",
-   "score": 495,
-   "comment_count": 169,
-   "age_hours": 15.9,
-   "points_per_hour": 31.2
+   "title": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "domain": "tornikeo.com",
+   "author": "tornikeo",
+   "score": 778,
+   "comment_count": 359,
+   "age_hours": 6.5,
+   "points_per_hour": 120.4
   },
   {
-   "rank": 1,
+   "rank": 28,
    "title": "My OpenAI Dot made a discovery without me asking",
    "url": "https://echo.ls/dots-cwc/",
    "domain": "echo.ls",
    "author": "maplet",
-   "score": 482,
-   "comment_count": 204,
-   "age_hours": 7.1,
-   "points_per_hour": 68.1
+   "score": 756,
+   "comment_count": 384,
+   "age_hours": 16.6,
+   "points_per_hour": 45.5
   },
   {
-   "rank": 10,
-   "title": "Into which trinitarian heresy hath ye fallen?",
-   "url": "https://blesswrong.com",
-   "domain": "blesswrong.com",
-   "author": "rachelshu",
-   "score": 455,
-   "comment_count": 342,
-   "age_hours": 13.8,
-   "points_per_hour": 32.9
+   "rank": 30,
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "domain": "noemamag.com",
+   "author": "theanonymousone",
+   "score": 649,
+   "comment_count": 438,
+   "age_hours": 33.7,
+   "points_per_hour": 19.2
   },
   {
-   "rank": 25,
-   "title": "I just heard from a reliable source that ECC P-256 was broken",
-   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "domain": "schneier.com",
-   "author": "arto",
-   "score": 393,
-   "comment_count": 178,
-   "age_hours": 10.2,
-   "points_per_hour": 38.5
-  },
-  {
-   "rank": 12,
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "domain": "spectrum.ieee.org",
-   "author": "speckx",
-   "score": 346,
+   "rank": 47,
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "domain": "cleanyour.tv",
+   "author": "kls0e",
+   "score": 579,
    "comment_count": 196,
-   "age_hours": 13.6,
-   "points_per_hour": 25.5
+   "age_hours": 25.4,
+   "points_per_hour": 22.8
   },
   {
-   "rank": 40,
-   "title": "HN Jobs Trends",
-   "url": "https://hnjobs.mathieularose.com/",
-   "domain": "hnjobs.mathieularose.com",
-   "author": "rzk",
-   "score": 326,
-   "comment_count": 177,
-   "age_hours": 15.7,
-   "points_per_hour": 20.8
+   "rank": 2,
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "domain": "consumerrights.wiki",
+   "author": "DeepLogin",
+   "score": 578,
+   "comment_count": 262,
+   "age_hours": 10.4,
+   "points_per_hour": 55.5
+  },
+  {
+   "rank": 20,
+   "title": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "domain": "calmatters.digitaldemocracy.org",
+   "author": "DeepLogin",
+   "score": 461,
+   "comment_count": 284,
+   "age_hours": 9.1,
+   "points_per_hour": 50.4
+  },
+  {
+   "rank": 50,
+   "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "domain": "sethmlarson.dev",
+   "author": "lumpa",
+   "score": 332,
+   "comment_count": 117,
+   "age_hours": 18.7,
+   "points_per_hour": 17.8
+  },
+  {
+   "rank": 1,
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "domain": "github.com",
+   "author": "throw0101d",
+   "score": 251,
+   "comment_count": 119,
+   "age_hours": 4.3,
+   "points_per_hour": 58.3
+  },
+  {
+   "rank": 21,
+   "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "domain": "github.com",
+   "author": "xhevahir",
+   "score": 240,
+   "comment_count": 150,
+   "age_hours": 15.2,
+   "points_per_hour": 15.8
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 50768834,
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "domain": "echo.ls",
+   "rank": 28,
+   "rank_change": -27,
+   "score": 756,
+   "score_gain": 274,
+   "comment_gain": 180,
+   "hours_between": 9.53,
+   "points_per_hour": 28.7,
+   "gain_since_first_seen": 274,
+   "first_seen": "2026-12-05T07:37:30Z"
+  },
+  {
+   "story_id": 50770896,
+   "title": "NSA, NIST, and post-quantum cryptography (2022)",
+   "url": "https://blog.cr.yp.to/20220805-nsa.html",
+   "domain": "blog.cr.yp.to",
+   "rank": 25,
+   "rank_change": -6,
+   "score": 175,
+   "score_gain": 172,
+   "comment_gain": 19,
+   "hours_between": 9.53,
+   "points_per_hour": 18.0,
+   "gain_since_first_seen": 172,
+   "first_seen": "2026-12-05T07:37:30Z"
+  },
+  {
+   "story_id": 50769052,
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "domain": "andonlabs.com",
+   "rank": 16,
+   "rank_change": 14,
+   "score": 224,
+   "score_gain": 160,
+   "comment_gain": 108,
+   "hours_between": 9.53,
+   "points_per_hour": 16.8,
+   "gain_since_first_seen": 160,
+   "first_seen": "2026-12-05T07:37:30Z"
+  },
+  {
+   "story_id": 50770393,
+   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+   "url": "https://bspicesim.com/",
+   "domain": "bspicesim.com",
+   "rank": 15,
+   "rank_change": -12,
+   "score": 202,
+   "score_gain": 146,
+   "comment_gain": 54,
+   "hours_between": 9.53,
+   "points_per_hour": 15.3,
+   "gain_since_first_seen": 146,
+   "first_seen": "2026-12-05T07:37:30Z"
+  },
+  {
+   "story_id": 50770294,
+   "title": "What broke when I enabled PQC for Git and SSH",
+   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+   "domain": "nordlenord.github.io",
+   "rank": 23,
+   "rank_change": -21,
+   "score": 181,
+   "score_gain": 115,
+   "comment_gain": 54,
+   "hours_between": 9.53,
+   "points_per_hour": 12.1,
+   "gain_since_first_seen": 115,
+   "first_seen": "2026-12-05T07:37:30Z"
+  },
   {
    "story_id": 50762585,
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "url": "https://an.dywa.ng/ecc.html",
    "domain": "an.dywa.ng",
-   "rank": 5,
-   "rank_change": -4,
-   "score": 859,
-   "score_gain": 322,
-   "comment_gain": 243,
-   "hours_between": 10.88,
-   "points_per_hour": 29.6,
-   "gain_since_first_seen": 322,
+   "rank": 38,
+   "rank_change": -33,
+   "score": 965,
+   "score_gain": 106,
+   "comment_gain": 53,
+   "hours_between": 9.53,
+   "points_per_hour": 11.1,
+   "gain_since_first_seen": 428,
    "first_seen": "2026-12-04T20:44:45Z"
   },
   {
-   "story_id": 50764235,
-   "title": "Into which trinitarian heresy hath ye fallen?",
-   "url": "https://blesswrong.com",
-   "domain": "blesswrong.com",
-   "rank": 10,
-   "rank_change": -6,
-   "score": 455,
-   "score_gain": 293,
-   "comment_gain": 244,
-   "hours_between": 10.88,
-   "points_per_hour": 26.9,
-   "gain_since_first_seen": 293,
-   "first_seen": "2026-12-04T20:44:45Z"
-  },
-  {
-   "story_id": 50762368,
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "domain": "cleanyour.tv",
-   "rank": 9,
-   "rank_change": -4,
-   "score": 495,
-   "score_gain": 248,
-   "comment_gain": 66,
-   "hours_between": 10.88,
-   "points_per_hour": 22.8,
-   "gain_since_first_seen": 248,
-   "first_seen": "2026-12-04T20:44:45Z"
+   "story_id": 50767789,
+   "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "domain": "sethmlarson.dev",
+   "rank": 50,
+   "rank_change": -43,
+   "score": 332,
+   "score_gain": 106,
+   "comment_gain": 26,
+   "hours_between": 9.53,
+   "points_per_hour": 11.1,
+   "gain_since_first_seen": 106,
+   "first_seen": "2026-12-05T07:37:30Z"
   },
   {
    "story_id": 50757517,
    "title": "Intellectual Debt After Generative AI",
    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "domain": "noemamag.com",
-   "rank": 16,
-   "rank_change": 24,
-   "score": 552,
-   "score_gain": 195,
-   "comment_gain": 95,
-   "hours_between": 10.88,
-   "points_per_hour": 17.9,
-   "gain_since_first_seen": 399,
+   "rank": 30,
+   "rank_change": -14,
+   "score": 649,
+   "score_gain": 97,
+   "comment_gain": 58,
+   "hours_between": 9.53,
+   "points_per_hour": 10.2,
+   "gain_since_first_seen": 496,
    "first_seen": "2026-12-04T10:15:37Z"
   },
   {
-   "story_id": 50764475,
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "domain": "spectrum.ieee.org",
-   "rank": 12,
-   "rank_change": -10,
-   "score": 346,
-   "score_gain": 183,
-   "comment_gain": 119,
-   "hours_between": 10.88,
-   "points_per_hour": 16.8,
-   "gain_since_first_seen": 183,
+   "story_id": 50762368,
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "domain": "cleanyour.tv",
+   "rank": 47,
+   "rank_change": -38,
+   "score": 579,
+   "score_gain": 84,
+   "comment_gain": 27,
+   "hours_between": 9.53,
+   "points_per_hour": 8.8,
+   "gain_since_first_seen": 332,
    "first_seen": "2026-12-04T20:44:45Z"
   },
   {
-   "story_id": 50764364,
-   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-   "domain": "oaklandside.org",
-   "rank": 15,
-   "rank_change": -12,
-   "score": 241,
-   "score_gain": 128,
-   "comment_gain": 41,
-   "hours_between": 10.88,
-   "points_per_hour": 11.8,
-   "gain_since_first_seen": 128,
-   "first_seen": "2026-12-04T20:44:45Z"
-  },
-  {
-   "story_id": 50765700,
-   "title": "Measuring model capabilities for pacing the frontier",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "domain": "anthropic.com",
-   "rank": 21,
-   "rank_change": -14,
-   "score": 165,
-   "score_gain": 123,
-   "comment_gain": 72,
-   "hours_between": 10.88,
-   "points_per_hour": 11.3,
-   "gain_since_first_seen": 123,
-   "first_seen": "2026-12-04T20:44:45Z"
-  },
-  {
-   "story_id": 50762625,
-   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-   "url": "https://github.com/weavon/weavon",
+   "story_id": 50769342,
+   "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "domain": "github.com",
-   "rank": 26,
+   "rank": 21,
    "rank_change": -17,
-   "score": 274,
-   "score_gain": 123,
-   "comment_gain": 55,
-   "hours_between": 10.88,
-   "points_per_hour": 11.3,
-   "gain_since_first_seen": 123,
-   "first_seen": "2026-12-04T20:44:45Z"
-  },
-  {
-   "story_id": 50759957,
-   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-   "domain": "melurna.com",
-   "rank": 36,
-   "rank_change": -15,
-   "score": 679,
-   "score_gain": 122,
-   "comment_gain": 62,
-   "hours_between": 10.88,
-   "points_per_hour": 11.2,
-   "gain_since_first_seen": 122,
-   "first_seen": "2026-12-04T20:44:45Z"
-  },
-  {
-   "story_id": 50764602,
-   "title": "Our next chapter: Thunderbird Technologies Corporation",
-   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-   "domain": "blog.thunderbird.net",
-   "rank": 18,
-   "rank_change": -12,
-   "score": 211,
-   "score_gain": 121,
-   "comment_gain": 95,
-   "hours_between": 10.88,
-   "points_per_hour": 11.1,
-   "gain_since_first_seen": 121,
-   "first_seen": "2026-12-04T20:44:45Z"
+   "score": 240,
+   "score_gain": 69,
+   "comment_gain": 59,
+   "hours_between": 9.53,
+   "points_per_hour": 7.2,
+   "gain_since_first_seen": 69,
+   "first_seen": "2026-12-05T07:37:30Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50757517,
-   "ts": "2026-12-04T10:15:37Z",
-   "score": 153,
-   "rank": 3
-  },
-  {
-   "story_id": 50757517,
-   "ts": "2026-12-04T20:44:45Z",
-   "score": 357,
-   "rank": 40
-  },
-  {
-   "story_id": 50757517,
+   "story_id": 50768834,
    "ts": "2026-12-05T07:37:30Z",
-   "score": 552,
-   "rank": 16
-  },
-  {
-   "story_id": 50762368,
-   "ts": "2026-12-04T20:44:45Z",
-   "score": 247,
-   "rank": 5
-  },
-  {
-   "story_id": 50762368,
-   "ts": "2026-12-05T07:37:30Z",
-   "score": 495,
-   "rank": 9
-  },
-  {
-   "story_id": 50762585,
-   "ts": "2026-12-04T20:44:45Z",
-   "score": 537,
+   "score": 482,
    "rank": 1
   },
   {
-   "story_id": 50762585,
+   "story_id": 50768834,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 756,
+   "rank": 28
+  },
+  {
+   "story_id": 50769052,
    "ts": "2026-12-05T07:37:30Z",
-   "score": 859,
-   "rank": 5
+   "score": 64,
+   "rank": 30
   },
   {
-   "story_id": 50764235,
-   "ts": "2026-12-04T20:44:45Z",
-   "score": 162,
-   "rank": 4
+   "story_id": 50769052,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 224,
+   "rank": 16
   },
   {
-   "story_id": 50764235,
+   "story_id": 50770294,
    "ts": "2026-12-05T07:37:30Z",
-   "score": 455,
-   "rank": 10
-  },
-  {
-   "story_id": 50764475,
-   "ts": "2026-12-04T20:44:45Z",
-   "score": 163,
+   "score": 66,
    "rank": 2
   },
   {
-   "story_id": 50764475,
+   "story_id": 50770294,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 181,
+   "rank": 23
+  },
+  {
+   "story_id": 50770393,
    "ts": "2026-12-05T07:37:30Z",
-   "score": 346,
-   "rank": 12
+   "score": 56,
+   "rank": 3
+  },
+  {
+   "story_id": 50770393,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 202,
+   "rank": 15
+  },
+  {
+   "story_id": 50770896,
+   "ts": "2026-12-05T07:37:30Z",
+   "score": 3,
+   "rank": 19
+  },
+  {
+   "story_id": 50770896,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 175,
+   "rank": 25
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
    "stories": 28,
-   "avg_score": 241.3,
+   "avg_score": 252.9,
    "median_score": 220.0
   },
   {
    "hour": 1,
    "stories": 24,
-   "avg_score": 248.5,
-   "median_score": 173.0
+   "avg_score": 260.9,
+   "median_score": 186.5
   },
   {
    "hour": 2,
-   "stories": 32,
-   "avg_score": 270.1,
-   "median_score": 190.0
+   "stories": 30,
+   "avg_score": 287.3,
+   "median_score": 205.5
   },
   {
    "hour": 3,
-   "stories": 39,
-   "avg_score": 207.9,
-   "median_score": 144.0
+   "stories": 38,
+   "avg_score": 212.4,
+   "median_score": 156.5
   },
   {
    "hour": 4,
-   "stories": 26,
-   "avg_score": 206.9,
-   "median_score": 149.0
+   "stories": 25,
+   "avg_score": 224.4,
+   "median_score": 163.0
   },
   {
    "hour": 5,
-   "stories": 30,
-   "avg_score": 176.3,
-   "median_score": 152.5
+   "stories": 29,
+   "avg_score": 189.9,
+   "median_score": 184.0
   },
   {
    "hour": 6,
-   "stories": 20,
-   "avg_score": 238.1,
-   "median_score": 132.5
+   "stories": 21,
+   "avg_score": 262.5,
+   "median_score": 175.0
   },
   {
    "hour": 7,
    "stories": 12,
-   "avg_score": 315.6,
+   "avg_score": 323.7,
    "median_score": 182.0
   },
   {
    "hour": 8,
-   "stories": 25,
-   "avg_score": 240.7,
-   "median_score": 189.0
+   "stories": 26,
+   "avg_score": 249.2,
+   "median_score": 196.0
   },
   {
    "hour": 9,
    "stories": 25,
-   "avg_score": 193.0,
+   "avg_score": 190.2,
    "median_score": 145.0
   },
   {
    "hour": 10,
-   "stories": 36,
-   "avg_score": 247.6,
-   "median_score": 186.0
+   "stories": 39,
+   "avg_score": 253.7,
+   "median_score": 178.0
   },
   {
    "hour": 11,
@@ -489,69 +483,69 @@
   },
   {
    "hour": 12,
-   "stories": 63,
-   "avg_score": 201.0,
-   "median_score": 85.0
+   "stories": 68,
+   "avg_score": 190.2,
+   "median_score": 81.5
   },
   {
    "hour": 13,
-   "stories": 70,
-   "avg_score": 223.7,
-   "median_score": 116.5
+   "stories": 79,
+   "avg_score": 199.8,
+   "median_score": 111.0
   },
   {
    "hour": 14,
-   "stories": 89,
-   "avg_score": 205.6,
-   "median_score": 86.0
+   "stories": 94,
+   "avg_score": 197.5,
+   "median_score": 82.5
   },
   {
    "hour": 15,
-   "stories": 107,
-   "avg_score": 181.7,
-   "median_score": 92.0
+   "stories": 113,
+   "avg_score": 173.0,
+   "median_score": 73.0
   },
   {
    "hour": 16,
    "stories": 85,
-   "avg_score": 171.7,
-   "median_score": 50.0
+   "avg_score": 169.5,
+   "median_score": 51.0
   },
   {
    "hour": 17,
-   "stories": 94,
-   "avg_score": 254.0,
-   "median_score": 117.0
+   "stories": 95,
+   "avg_score": 245.9,
+   "median_score": 113.0
   },
   {
    "hour": 18,
-   "stories": 89,
-   "avg_score": 212.0,
-   "median_score": 122.0
+   "stories": 88,
+   "avg_score": 209.3,
+   "median_score": 117.5
   },
   {
    "hour": 19,
-   "stories": 73,
-   "avg_score": 186.1,
-   "median_score": 66.0
+   "stories": 74,
+   "avg_score": 181.6,
+   "median_score": 60.5
   },
   {
    "hour": 20,
-   "stories": 52,
-   "avg_score": 225.9,
-   "median_score": 87.0
+   "stories": 51,
+   "avg_score": 229.2,
+   "median_score": 88.0
   },
   {
    "hour": 21,
-   "stories": 55,
-   "avg_score": 274.5,
+   "stories": 53,
+   "avg_score": 276.5,
    "median_score": 131.0
   },
   {
    "hour": 22,
-   "stories": 49,
-   "avg_score": 193.0,
-   "median_score": 126.0
+   "stories": 47,
+   "avg_score": 196.0,
+   "median_score": 124.0
   },
   {
    "hour": 23,
@@ -562,138 +556,138 @@
  ],
  "keywords": [
   {
+   "word": "nsa",
+   "stories": 3,
+   "total_score": 1166
+  },
+  {
    "word": "openai",
-   "stories": 4,
-   "total_score": 828
+   "stories": 3,
+   "total_score": 1047
   },
   {
-   "word": "source",
+   "word": "post",
    "stories": 3,
-   "total_score": 602
+   "total_score": 229
   },
   {
-   "word": "rust",
+   "word": "quantum",
    "stories": 3,
-   "total_score": 392
-  },
-  {
-   "word": "ssh",
-   "stories": 3,
-   "total_score": 343
+   "total_score": 229
   },
   {
    "word": "google",
    "stories": 2,
-   "total_score": 1084
+   "total_score": 1157
   },
   {
-   "word": "nsa",
+   "word": "known",
    "stories": 2,
-   "total_score": 862
+   "total_score": 981
   },
   {
-   "word": "without",
+   "word": "after",
    "stories": 2,
-   "total_score": 756
+   "total_score": 819
   },
   {
-   "word": "model",
+   "word": "attention",
    "stories": 2,
-   "total_score": 490
+   "total_score": 797
   },
   {
-   "word": "pdf",
+   "word": "operating",
    "stories": 2,
-   "total_score": 445
+   "total_score": 614
   },
   {
-   "word": "ecc",
+   "word": "ssh",
    "stories": 2,
-   "total_score": 410
+   "total_score": 513
   },
   {
-   "word": "find",
+   "word": "human",
    "stories": 2,
-   "total_score": 323
-  },
-  {
-   "word": "game",
-   "stories": 2,
-   "total_score": 226
+   "total_score": 479
   },
   {
    "word": "open",
    "stories": 2,
-   "total_score": 209
+   "total_score": 367
   },
   {
-   "word": "pqc",
+   "word": "source",
    "stories": 2,
-   "total_score": 83
+   "total_score": 367
   },
   {
-   "word": "post",
+   "word": "keys",
    "stories": 2,
-   "total_score": 54
+   "total_score": 358
   },
   {
-   "word": "quantum",
+   "word": "openssh",
    "stories": 2,
-   "total_score": 54
+   "total_score": 291
   },
   {
-   "word": "attack",
-   "stories": 1,
-   "total_score": 859
+   "word": "world",
+   "stories": 2,
+   "total_score": 240
   },
   {
-   "word": "cryptographic",
-   "stories": 1,
-   "total_score": 859
+   "word": "cryptography",
+   "stories": 2,
+   "total_score": 215
   },
   {
-   "word": "had",
-   "stories": 1,
-   "total_score": 859
+   "word": "nist",
+   "stories": 2,
+   "total_score": 210
   },
   {
-   "word": "known",
-   "stories": 1,
-   "total_score": 859
+   "word": "second",
+   "stories": 2,
+   "total_score": 186
+  },
+  {
+   "word": "panic",
+   "stories": 2,
+   "total_score": 61
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 13
+   "stories": 22
   },
   {
    "bucket": "50-99",
-   "stories": 8
+   "stories": 7
   },
   {
    "bucket": "100-249",
-   "stories": 17
+   "stories": 12
   },
   {
    "bucket": "250-499",
-   "stories": 8
+   "stories": 3
   },
   {
    "bucket": "500+",
-   "stories": 4
+   "stories": 6
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 108,
-   "total_score": 21880
+   "stories": 112,
+   "total_score": 22221
   },
   {
    "domain": "twitter.com",
-   "stories": 19,
-   "total_score": 4183
+   "stories": 18,
+   "total_score": 4175
   },
   {
    "domain": "nytimes.com",
@@ -740,44 +734,44 @@
   {
    "author": "speckx",
    "stories": 16,
-   "total_score": 1860,
-   "avg_score": 116.0
+   "total_score": 1677,
+   "avg_score": 105.0
   },
   {
    "author": "surprisetalk",
-   "stories": 14,
-   "total_score": 2711,
-   "avg_score": 194.0
+   "stories": 15,
+   "total_score": 2720,
+   "avg_score": 181.0
   },
   {
    "author": "DeepLogin",
-   "stories": 12,
-   "total_score": 5133,
-   "avg_score": 428.0
+   "stories": 14,
+   "total_score": 6050,
+   "avg_score": 432.0
   },
   {
    "author": "zdw",
    "stories": 12,
-   "total_score": 3724,
-   "avg_score": 310.0
+   "total_score": 3870,
+   "avg_score": 323.0
   },
   {
    "author": "dverlaeckt80",
    "stories": 11,
-   "total_score": 1445,
-   "avg_score": 131.0
+   "total_score": 1427,
+   "avg_score": 130.0
   },
   {
    "author": "rbanffy",
-   "stories": 10,
-   "total_score": 919,
-   "avg_score": 92.0
+   "stories": 11,
+   "total_score": 932,
+   "avg_score": 85.0
   },
   {
    "author": "theanonymousone",
    "stories": 9,
-   "total_score": 2085,
-   "avg_score": 232.0
+   "total_score": 2118,
+   "avg_score": 235.0
   },
   {
    "author": "gmays",
@@ -792,10 +786,10 @@
    "avg_score": 97.0
   },
   {
-   "author": "acossta",
-   "stories": 8,
-   "total_score": 1493,
-   "avg_score": 187.0
+   "author": "bookofjoe",
+   "stories": 9,
+   "total_score": 419,
+   "avg_score": 47.0
   }
  ],
  "daily_trend": [
@@ -958,8 +952,8 @@
   {
    "day": "2026-12-05",
    "stories": 50,
-   "avg_score": 192.8,
-   "rolling_7d_avg": 230.6
+   "avg_score": 167.0,
+   "rolling_7d_avg": 226.9
   }
  ]
 }
