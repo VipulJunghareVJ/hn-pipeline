@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-05T17:09:33.583246+00:00",
-  "duration_s": 0.59,
+  "finished_at": "2026-12-06T01:40:01.390832+00:00",
+  "duration_s": 0.44,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 8707,
+  "raw_bytes": 8326,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,354 +72,354 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-05T17:09:32+00:00",
-  "oldest_story": "2026-12-01T17:29:40+00:00",
-  "newest_story": "2026-12-05T15:44:25+00:00",
-  "total_points": 8348,
-  "unique_authors": 49,
-  "days_of_history": 27,
-  "stories_in_history": 1211,
-  "runs_observed": 62,
-  "parquet_bytes": 17576
+  "snapshot_ts": "2026-12-06T01:40:00+00:00",
+  "oldest_story": "2026-12-01T23:39:10+00:00",
+  "newest_story": "2026-12-06T01:21:46+00:00",
+  "total_points": 9387,
+  "unique_authors": 45,
+  "days_of_history": 28,
+  "stories_in_history": 1242,
+  "runs_observed": 63,
+  "parquet_bytes": 14413
  },
  "top_stories": [
   {
-   "rank": 38,
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "domain": "an.dywa.ng",
-   "author": "cbeuw",
-   "score": 965,
-   "comment_count": 649,
-   "age_hours": 25.2,
-   "points_per_hour": 38.4
-  },
-  {
-   "rank": 9,
+   "rank": 5,
    "title": "Your Attention Costs $100k",
    "url": "https://tornikeo.com/your-attention-costs-100k/",
    "domain": "tornikeo.com",
    "author": "tornikeo",
-   "score": 778,
-   "comment_count": 359,
-   "age_hours": 6.5,
-   "points_per_hour": 120.4
+   "score": 1023,
+   "comment_count": 440,
+   "age_hours": 15.0,
+   "points_per_hour": 68.3
   },
   {
-   "rank": 28,
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "url": "https://echo.ls/dots-cwc/",
-   "domain": "echo.ls",
-   "author": "maplet",
-   "score": 756,
-   "comment_count": 384,
-   "age_hours": 16.6,
-   "points_per_hour": 45.5
+   "rank": 1,
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "domain": "anthropic.com",
+   "author": "aghuang",
+   "score": 889,
+   "comment_count": 651,
+   "age_hours": 8.3,
+   "points_per_hour": 107.2
   },
   {
-   "rank": 30,
-   "title": "Intellectual Debt After Generative AI",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "domain": "noemamag.com",
-   "author": "theanonymousone",
-   "score": 649,
-   "comment_count": 438,
-   "age_hours": 33.7,
-   "points_per_hour": 19.2
-  },
-  {
-   "rank": 47,
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "domain": "cleanyour.tv",
-   "author": "kls0e",
-   "score": 579,
-   "comment_count": 196,
-   "age_hours": 25.4,
-   "points_per_hour": 22.8
-  },
-  {
-   "rank": 2,
+   "rank": 34,
    "title": "Google Play Integrity locks out alternative operating systems",
    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
    "domain": "consumerrights.wiki",
    "author": "DeepLogin",
-   "score": 578,
-   "comment_count": 262,
-   "age_hours": 10.4,
-   "points_per_hour": 55.5
+   "score": 808,
+   "comment_count": 429,
+   "age_hours": 18.9,
+   "points_per_hour": 42.7
   },
   {
-   "rank": 20,
+   "rank": 48,
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "domain": "echo.ls",
+   "author": "maplet",
+   "score": 797,
+   "comment_count": 411,
+   "age_hours": 25.1,
+   "points_per_hour": 31.7
+  },
+  {
+   "rank": 41,
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "domain": "noemamag.com",
+   "author": "theanonymousone",
+   "score": 689,
+   "comment_count": 468,
+   "age_hours": 42.3,
+   "points_per_hour": 16.3
+  },
+  {
+   "rank": 42,
    "title": "California to require businesses to provide customers with human support",
    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
    "domain": "calmatters.digitaldemocracy.org",
    "author": "DeepLogin",
-   "score": 461,
-   "comment_count": 284,
-   "age_hours": 9.1,
-   "points_per_hour": 50.4
+   "score": 640,
+   "comment_count": 377,
+   "age_hours": 17.7,
+   "points_per_hour": 36.3
   },
   {
-   "rank": 50,
-   "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "domain": "sethmlarson.dev",
-   "author": "lumpa",
-   "score": 332,
-   "comment_count": 117,
-   "age_hours": 18.7,
-   "points_per_hour": 17.8
-  },
-  {
-   "rank": 1,
+   "rank": 7,
    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
    "domain": "github.com",
    "author": "throw0101d",
-   "score": 251,
-   "comment_count": 119,
-   "age_hours": 4.3,
-   "points_per_hour": 58.3
+   "score": 547,
+   "comment_count": 278,
+   "age_hours": 12.8,
+   "points_per_hour": 42.7
   },
   {
-   "rank": 21,
-   "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "domain": "github.com",
-   "author": "xhevahir",
-   "score": 240,
-   "comment_count": 150,
-   "age_hours": 15.2,
-   "points_per_hour": 15.8
+   "rank": 8,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "domain": "mistral.ai",
+   "author": "doener",
+   "score": 324,
+   "comment_count": 119,
+   "age_hours": 10.0,
+   "points_per_hour": 32.3
+  },
+  {
+   "rank": 23,
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "domain": "lesswrong.com",
+   "author": "eatitraw",
+   "score": 273,
+   "comment_count": 182,
+   "age_hours": 4.9,
+   "points_per_hour": 55.2
+  },
+  {
+   "rank": 11,
+   "title": "RSS Still Works",
+   "url": "https://toolbox.rss.here.now/",
+   "domain": "toolbox.rss.here.now",
+   "author": "DeepLogin",
+   "score": 238,
+   "comment_count": 82,
+   "age_hours": 4.0,
+   "points_per_hour": 58.8
   }
  ],
  "rising_stories": [
   {
-   "story_id": 50768834,
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "url": "https://echo.ls/dots-cwc/",
-   "domain": "echo.ls",
-   "rank": 28,
-   "rank_change": -27,
-   "score": 756,
-   "score_gain": 274,
-   "comment_gain": 180,
-   "hours_between": 9.53,
-   "points_per_hour": 28.7,
-   "gain_since_first_seen": 274,
-   "first_seen": "2026-12-05T07:37:30Z"
+   "story_id": 50774578,
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "domain": "mistral.ai",
+   "rank": 8,
+   "rank_change": -5,
+   "score": 324,
+   "score_gain": 298,
+   "comment_gain": 116,
+   "hours_between": 8.51,
+   "points_per_hour": 35.0,
+   "gain_since_first_seen": 298,
+   "first_seen": "2026-12-05T17:09:32Z"
   },
   {
-   "story_id": 50770896,
-   "title": "NSA, NIST, and post-quantum cryptography (2022)",
-   "url": "https://blog.cr.yp.to/20220805-nsa.html",
-   "domain": "blog.cr.yp.to",
-   "rank": 25,
-   "rank_change": -6,
-   "score": 175,
-   "score_gain": 172,
-   "comment_gain": 19,
-   "hours_between": 9.53,
-   "points_per_hour": 18.0,
-   "gain_since_first_seen": 172,
-   "first_seen": "2026-12-05T07:37:30Z"
-  },
-  {
-   "story_id": 50769052,
-   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-   "url": "https://andonlabs.com/evals/mmm-bench",
-   "domain": "andonlabs.com",
-   "rank": 16,
-   "rank_change": 14,
-   "score": 224,
-   "score_gain": 160,
-   "comment_gain": 108,
-   "hours_between": 9.53,
-   "points_per_hour": 16.8,
-   "gain_since_first_seen": 160,
-   "first_seen": "2026-12-05T07:37:30Z"
-  },
-  {
-   "story_id": 50770393,
-   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-   "url": "https://bspicesim.com/",
-   "domain": "bspicesim.com",
-   "rank": 15,
-   "rank_change": -12,
-   "score": 202,
-   "score_gain": 146,
-   "comment_gain": 54,
-   "hours_between": 9.53,
-   "points_per_hour": 15.3,
-   "gain_since_first_seen": 146,
-   "first_seen": "2026-12-05T07:37:30Z"
-  },
-  {
-   "story_id": 50770294,
-   "title": "What broke when I enabled PQC for Git and SSH",
-   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-   "domain": "nordlenord.github.io",
-   "rank": 23,
-   "rank_change": -21,
-   "score": 181,
-   "score_gain": 115,
-   "comment_gain": 54,
-   "hours_between": 9.53,
-   "points_per_hour": 12.1,
-   "gain_since_first_seen": 115,
-   "first_seen": "2026-12-05T07:37:30Z"
-  },
-  {
-   "story_id": 50762585,
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "domain": "an.dywa.ng",
-   "rank": 38,
-   "rank_change": -33,
-   "score": 965,
-   "score_gain": 106,
-   "comment_gain": 53,
-   "hours_between": 9.53,
-   "points_per_hour": 11.1,
-   "gain_since_first_seen": 428,
-   "first_seen": "2026-12-04T20:44:45Z"
-  },
-  {
-   "story_id": 50767789,
-   "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "domain": "sethmlarson.dev",
-   "rank": 50,
-   "rank_change": -43,
-   "score": 332,
-   "score_gain": 106,
-   "comment_gain": 26,
-   "hours_between": 9.53,
-   "points_per_hour": 11.1,
-   "gain_since_first_seen": 106,
-   "first_seen": "2026-12-05T07:37:30Z"
-  },
-  {
-   "story_id": 50757517,
-   "title": "Intellectual Debt After Generative AI",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "domain": "noemamag.com",
-   "rank": 30,
-   "rank_change": -14,
-   "score": 649,
-   "score_gain": 97,
-   "comment_gain": 58,
-   "hours_between": 9.53,
-   "points_per_hour": 10.2,
-   "gain_since_first_seen": 496,
-   "first_seen": "2026-12-04T10:15:37Z"
-  },
-  {
-   "story_id": 50762368,
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "domain": "cleanyour.tv",
-   "rank": 47,
-   "rank_change": -38,
-   "score": 579,
-   "score_gain": 84,
-   "comment_gain": 27,
-   "hours_between": 9.53,
-   "points_per_hour": 8.8,
-   "gain_since_first_seen": 332,
-   "first_seen": "2026-12-04T20:44:45Z"
-  },
-  {
-   "story_id": 50769342,
-   "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "story_id": 50772977,
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
    "domain": "github.com",
-   "rank": 21,
-   "rank_change": -17,
-   "score": 240,
-   "score_gain": 69,
-   "comment_gain": 59,
-   "hours_between": 9.53,
-   "points_per_hour": 7.2,
-   "gain_since_first_seen": 69,
-   "first_seen": "2026-12-05T07:37:30Z"
+   "rank": 7,
+   "rank_change": -6,
+   "score": 547,
+   "score_gain": 296,
+   "comment_gain": 159,
+   "hours_between": 8.51,
+   "points_per_hour": 34.8,
+   "gain_since_first_seen": 296,
+   "first_seen": "2026-12-05T17:09:32Z"
+  },
+  {
+   "story_id": 50772169,
+   "title": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "domain": "tornikeo.com",
+   "rank": 5,
+   "rank_change": 4,
+   "score": 1023,
+   "score_gain": 245,
+   "comment_gain": 81,
+   "hours_between": 8.51,
+   "points_per_hour": 28.8,
+   "gain_since_first_seen": 245,
+   "first_seen": "2026-12-05T17:09:32Z"
+  },
+  {
+   "story_id": 50770970,
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "domain": "consumerrights.wiki",
+   "rank": 34,
+   "rank_change": -32,
+   "score": 808,
+   "score_gain": 230,
+   "comment_gain": 167,
+   "hours_between": 8.51,
+   "points_per_hour": 27.0,
+   "gain_since_first_seen": 230,
+   "first_seen": "2026-12-05T17:09:32Z"
+  },
+  {
+   "story_id": 50771319,
+   "title": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "domain": "calmatters.digitaldemocracy.org",
+   "rank": 42,
+   "rank_change": -22,
+   "score": 640,
+   "score_gain": 179,
+   "comment_gain": 93,
+   "hours_between": 8.51,
+   "points_per_hour": 21.0,
+   "gain_since_first_seen": 179,
+   "first_seen": "2026-12-05T17:09:32Z"
+  },
+  {
+   "story_id": 50773224,
+   "title": "Why not rewrite ESLint in Rust?",
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "domain": "github.com",
+   "rank": 22,
+   "rank_change": -8,
+   "score": 232,
+   "score_gain": 110,
+   "comment_gain": 101,
+   "hours_between": 8.51,
+   "points_per_hour": 12.9,
+   "gain_since_first_seen": 110,
+   "first_seen": "2026-12-05T17:09:32Z"
+  },
+  {
+   "story_id": 50773867,
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "domain": "journals.sagepub.com",
+   "rank": 28,
+   "rank_change": -10,
+   "score": 110,
+   "score_gain": 97,
+   "comment_gain": 45,
+   "hours_between": 8.51,
+   "points_per_hour": 11.4,
+   "gain_since_first_seen": 97,
+   "first_seen": "2026-12-05T17:09:32Z"
+  },
+  {
+   "story_id": 50734761,
+   "title": "Show HN: Scene.p10node \u2013 A handbook of camera angles, shots and film technique",
+   "url": "https://scene.p10node.org/en",
+   "domain": "scene.p10node.org",
+   "rank": 35,
+   "rank_change": -23,
+   "score": 149,
+   "score_gain": 92,
+   "comment_gain": 13,
+   "hours_between": 8.51,
+   "points_per_hour": 10.8,
+   "gain_since_first_seen": 92,
+   "first_seen": "2026-12-05T17:09:32Z"
+  },
+  {
+   "story_id": 50773827,
+   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+   "url": "https://rlvrbook.com/",
+   "domain": "rlvrbook.com",
+   "rank": 31,
+   "rank_change": -24,
+   "score": 102,
+   "score_gain": 84,
+   "comment_gain": 12,
+   "hours_between": 8.51,
+   "points_per_hour": 9.9,
+   "gain_since_first_seen": 84,
+   "first_seen": "2026-12-05T17:09:32Z"
+  },
+  {
+   "story_id": 50773386,
+   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+   "url": "https://kidger.site/thoughts/just-know-stuff/",
+   "domain": "kidger.site",
+   "rank": 30,
+   "rank_change": -3,
+   "score": 92,
+   "score_gain": 79,
+   "comment_gain": 33,
+   "hours_between": 8.51,
+   "points_per_hour": 9.3,
+   "gain_since_first_seen": 79,
+   "first_seen": "2026-12-05T17:09:32Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50768834,
-   "ts": "2026-12-05T07:37:30Z",
-   "score": 482,
-   "rank": 1
-  },
-  {
-   "story_id": 50768834,
+   "story_id": 50770970,
    "ts": "2026-12-05T17:09:32Z",
-   "score": 756,
-   "rank": 28
-  },
-  {
-   "story_id": 50769052,
-   "ts": "2026-12-05T07:37:30Z",
-   "score": 64,
-   "rank": 30
-  },
-  {
-   "story_id": 50769052,
-   "ts": "2026-12-05T17:09:32Z",
-   "score": 224,
-   "rank": 16
-  },
-  {
-   "story_id": 50770294,
-   "ts": "2026-12-05T07:37:30Z",
-   "score": 66,
+   "score": 578,
    "rank": 2
   },
   {
-   "story_id": 50770294,
-   "ts": "2026-12-05T17:09:32Z",
-   "score": 181,
-   "rank": 23
+   "story_id": 50770970,
+   "ts": "2026-12-06T01:40:00Z",
+   "score": 808,
+   "rank": 34
   },
   {
-   "story_id": 50770393,
-   "ts": "2026-12-05T07:37:30Z",
-   "score": 56,
+   "story_id": 50771319,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 461,
+   "rank": 20
+  },
+  {
+   "story_id": 50771319,
+   "ts": "2026-12-06T01:40:00Z",
+   "score": 640,
+   "rank": 42
+  },
+  {
+   "story_id": 50772169,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 778,
+   "rank": 9
+  },
+  {
+   "story_id": 50772169,
+   "ts": "2026-12-06T01:40:00Z",
+   "score": 1023,
+   "rank": 5
+  },
+  {
+   "story_id": 50772977,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 251,
+   "rank": 1
+  },
+  {
+   "story_id": 50772977,
+   "ts": "2026-12-06T01:40:00Z",
+   "score": 547,
+   "rank": 7
+  },
+  {
+   "story_id": 50774578,
+   "ts": "2026-12-05T17:09:32Z",
+   "score": 26,
    "rank": 3
   },
   {
-   "story_id": 50770393,
-   "ts": "2026-12-05T17:09:32Z",
-   "score": 202,
-   "rank": 15
-  },
-  {
-   "story_id": 50770896,
-   "ts": "2026-12-05T07:37:30Z",
-   "score": 3,
-   "rank": 19
-  },
-  {
-   "story_id": 50770896,
-   "ts": "2026-12-05T17:09:32Z",
-   "score": 175,
-   "rank": 25
+   "story_id": 50774578,
+   "ts": "2026-12-06T01:40:00Z",
+   "score": 324,
+   "rank": 8
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 28,
-   "avg_score": 252.9,
-   "median_score": 220.0
+   "stories": 32,
+   "avg_score": 226.9,
+   "median_score": 181.0
   },
   {
    "hour": 1,
-   "stories": 24,
-   "avg_score": 260.9,
-   "median_score": 186.5
+   "stories": 25,
+   "avg_score": 250.7,
+   "median_score": 178.0
   },
   {
    "hour": 2,
@@ -448,31 +448,31 @@
   {
    "hour": 6,
    "stories": 21,
-   "avg_score": 262.5,
-   "median_score": 175.0
+   "avg_score": 274.4,
+   "median_score": 195.0
   },
   {
    "hour": 7,
    "stories": 12,
-   "avg_score": 323.7,
+   "avg_score": 327.0,
    "median_score": 182.0
   },
   {
    "hour": 8,
    "stories": 26,
-   "avg_score": 249.2,
+   "avg_score": 256.0,
    "median_score": 196.0
   },
   {
    "hour": 9,
-   "stories": 25,
-   "avg_score": 190.2,
-   "median_score": 145.0
+   "stories": 26,
+   "avg_score": 184.4,
+   "median_score": 142.0
   },
   {
    "hour": 10,
    "stories": 39,
-   "avg_score": 253.7,
+   "avg_score": 260.0,
    "median_score": 178.0
   },
   {
@@ -484,182 +484,182 @@
   {
    "hour": 12,
    "stories": 68,
-   "avg_score": 190.2,
-   "median_score": 81.5
+   "avg_score": 196.0,
+   "median_score": 84.0
   },
   {
    "hour": 13,
    "stories": 79,
-   "avg_score": 199.8,
+   "avg_score": 203.9,
    "median_score": 111.0
   },
   {
    "hour": 14,
-   "stories": 94,
-   "avg_score": 197.5,
-   "median_score": 82.5
+   "stories": 95,
+   "avg_score": 197.9,
+   "median_score": 86.0
   },
   {
    "hour": 15,
    "stories": 113,
-   "avg_score": 173.0,
-   "median_score": 73.0
+   "avg_score": 175.6,
+   "median_score": 74.0
   },
   {
    "hour": 16,
-   "stories": 85,
-   "avg_score": 169.5,
-   "median_score": 51.0
+   "stories": 86,
+   "avg_score": 167.8,
+   "median_score": 50.5
   },
   {
    "hour": 17,
-   "stories": 95,
-   "avg_score": 245.9,
-   "median_score": 113.0
+   "stories": 98,
+   "avg_score": 251.6,
+   "median_score": 117.0
   },
   {
    "hour": 18,
-   "stories": 88,
-   "avg_score": 209.3,
-   "median_score": 117.5
+   "stories": 89,
+   "avg_score": 207.2,
+   "median_score": 113.0
   },
   {
    "hour": 19,
-   "stories": 74,
-   "avg_score": 181.6,
-   "median_score": 60.5
+   "stories": 76,
+   "avg_score": 181.8,
+   "median_score": 64.0
   },
   {
    "hour": 20,
-   "stories": 51,
-   "avg_score": 229.2,
-   "median_score": 88.0
+   "stories": 56,
+   "avg_score": 216.9,
+   "median_score": 87.0
   },
   {
    "hour": 21,
-   "stories": 53,
-   "avg_score": 276.5,
-   "median_score": 131.0
-  },
-  {
-   "hour": 22,
-   "stories": 47,
-   "avg_score": 196.0,
+   "stories": 60,
+   "avg_score": 257.1,
    "median_score": 124.0
   },
   {
+   "hour": 22,
+   "stories": 48,
+   "avg_score": 192.5,
+   "median_score": 119.0
+  },
+  {
    "hour": 23,
-   "stories": 29,
-   "avg_score": 323.7,
-   "median_score": 201.0
+   "stories": 33,
+   "avg_score": 286.2,
+   "median_score": 194.0
   }
  ],
  "keywords": [
   {
-   "word": "nsa",
-   "stories": 3,
-   "total_score": 1166
-  },
-  {
    "word": "openai",
    "stories": 3,
-   "total_score": 1047
+   "total_score": 1801
   },
   {
-   "word": "post",
+   "word": "cryptography",
    "stories": 3,
-   "total_score": 229
+   "total_score": 1203
   },
   {
-   "word": "quantum",
+   "word": "learning",
    "stories": 3,
-   "total_score": 229
+   "total_score": 199
   },
   {
-   "word": "google",
+   "word": "anthropic",
    "stories": 2,
-   "total_score": 1157
-  },
-  {
-   "word": "known",
-   "stories": 2,
-   "total_score": 981
-  },
-  {
-   "word": "after",
-   "stories": 2,
-   "total_score": 819
+   "total_score": 1162
   },
   {
    "word": "attention",
    "stories": 2,
-   "total_score": 797
+   "total_score": 1054
   },
   {
-   "word": "operating",
+   "word": "google",
    "stories": 2,
-   "total_score": 614
+   "total_score": 962
   },
   {
-   "word": "ssh",
+   "word": "agent",
    "stories": 2,
-   "total_score": 513
+   "total_score": 403
   },
   {
-   "word": "human",
+   "word": "still",
    "stories": 2,
-   "total_score": 479
+   "total_score": 308
   },
   {
-   "word": "open",
+   "word": "post",
    "stories": 2,
-   "total_score": 367
+   "total_score": 275
   },
   {
-   "word": "source",
+   "word": "quantum",
    "stories": 2,
-   "total_score": 367
+   "total_score": 275
+  },
+  {
+   "word": "nsa",
+   "stories": 2,
+   "total_score": 265
+  },
+  {
+   "word": "years",
+   "stories": 2,
+   "total_score": 196
+  },
+  {
+   "word": "know",
+   "stories": 2,
+   "total_score": 118
+  },
+  {
+   "word": "mcp",
+   "stories": 2,
+   "total_score": 118
+  },
+  {
+   "word": "data",
+   "stories": 2,
+   "total_score": 98
   },
   {
    "word": "keys",
    "stories": 2,
-   "total_score": 358
+   "total_score": 87
   },
   {
-   "word": "openssh",
+   "word": "elliptic",
    "stories": 2,
-   "total_score": 291
+   "total_score": 37
   },
   {
-   "word": "world",
-   "stories": 2,
-   "total_score": 240
+   "word": "100k",
+   "stories": 1,
+   "total_score": 1023
   },
   {
-   "word": "cryptography",
-   "stories": 2,
-   "total_score": 215
+   "word": "costs",
+   "stories": 1,
+   "total_score": 1023
   },
   {
-   "word": "nist",
-   "stories": 2,
-   "total_score": 210
-  },
-  {
-   "word": "second",
-   "stories": 2,
-   "total_score": 186
-  },
-  {
-   "word": "panic",
-   "stories": 2,
-   "total_score": 61
+   "word": "advances",
+   "stories": 1,
+   "total_score": 889
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 22
+   "stories": 18
   },
   {
    "bucket": "50-99",
@@ -667,22 +667,22 @@
   },
   {
    "bucket": "100-249",
-   "stories": 12
+   "stories": 16
   },
   {
    "bucket": "250-499",
-   "stories": 3
+   "stories": 2
   },
   {
    "bucket": "500+",
-   "stories": 6
+   "stories": 7
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 112,
-   "total_score": 22221
+   "stories": 113,
+   "total_score": 22748
   },
   {
    "domain": "twitter.com",
@@ -696,8 +696,8 @@
   },
   {
    "domain": "arxiv.org",
-   "stories": 9,
-   "total_score": 1358
+   "stories": 10,
+   "total_score": 1389
   },
   {
    "domain": "youtube.com",
@@ -738,40 +738,40 @@
    "avg_score": 105.0
   },
   {
+   "author": "DeepLogin",
+   "stories": 15,
+   "total_score": 6697,
+   "avg_score": 446.0
+  },
+  {
    "author": "surprisetalk",
    "stories": 15,
    "total_score": 2720,
    "avg_score": 181.0
   },
   {
-   "author": "DeepLogin",
-   "stories": 14,
-   "total_score": 6050,
-   "avg_score": 432.0
-  },
-  {
    "author": "zdw",
-   "stories": 12,
-   "total_score": 3870,
-   "avg_score": 323.0
+   "stories": 13,
+   "total_score": 3890,
+   "avg_score": 299.0
   },
   {
    "author": "dverlaeckt80",
-   "stories": 11,
-   "total_score": 1427,
-   "avg_score": 130.0
+   "stories": 12,
+   "total_score": 1439,
+   "avg_score": 120.0
   },
   {
    "author": "rbanffy",
    "stories": 11,
-   "total_score": 932,
-   "avg_score": 85.0
+   "total_score": 1029,
+   "avg_score": 94.0
   },
   {
    "author": "theanonymousone",
    "stories": 9,
-   "total_score": 2118,
-   "avg_score": 235.0
+   "total_score": 2158,
+   "avg_score": 240.0
   },
   {
    "author": "gmays",
@@ -954,6 +954,12 @@
    "stories": 50,
    "avg_score": 167.0,
    "rolling_7d_avg": 226.9
+  },
+  {
+   "day": "2026-12-06",
+   "stories": 50,
+   "avg_score": 187.7,
+   "rolling_7d_avg": 228.5
   }
  ]
 }
