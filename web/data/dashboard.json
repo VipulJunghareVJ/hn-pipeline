@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-08T10:52:59.555735+00:00",
-  "duration_s": 0.38,
+  "finished_at": "2026-12-08T23:30:40.803628+00:00",
+  "duration_s": 0.53,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 14939,
+  "raw_bytes": 15309,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,293 +72,221 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-08T10:52:59+00:00",
-  "oldest_story": "2026-12-03T12:13:29+00:00",
-  "newest_story": "2026-12-08T08:17:34+00:00",
-  "total_points": 12225,
-  "unique_authors": 50,
+  "snapshot_ts": "2026-12-08T23:30:40+00:00",
+  "oldest_story": "2026-12-02T14:00:16+00:00",
+  "newest_story": "2026-12-08T23:05:24+00:00",
+  "total_points": 10730,
+  "unique_authors": 48,
   "days_of_history": 30,
-  "stories_in_history": 1334,
-  "runs_observed": 68,
-  "parquet_bytes": 24459
+  "stories_in_history": 1358,
+  "runs_observed": 69,
+  "parquet_bytes": 26383
  },
  "top_stories": [
   {
-   "rank": 2,
+   "rank": 12,
+   "title": "Tell HN: Ten years ago I asked HN for help",
+   "url": null,
+   "domain": null,
+   "author": "throwAwayXYZ69",
+   "score": 1392,
+   "comment_count": 235,
+   "age_hours": 15.2,
+   "points_per_hour": 91.5
+  },
+  {
+   "rank": 49,
    "title": "Thank You HN: Six Years of Mathematics",
    "url": null,
    "domain": null,
    "author": "susam",
-   "score": 1070,
-   "comment_count": 125,
-   "age_hours": 16.1,
-   "points_per_hour": 66.4
+   "score": 1249,
+   "comment_count": 158,
+   "age_hours": 28.7,
+   "points_per_hour": 43.5
   },
   {
-   "rank": 50,
-   "title": "Materia-UI: A Final Fantasy VII UI component library",
-   "url": "https://www.materia-ui.com/",
-   "domain": "materia-ui.com",
-   "author": "harmoni-pet",
+   "rank": 2,
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "domain": "blog.google",
+   "author": "ollin",
+   "score": 754,
+   "comment_count": 371,
+   "age_hours": 6.4,
+   "points_per_hour": 117.0
+  },
+  {
+   "rank": 16,
+   "title": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "domain": "discuss.hashicorp.com",
+   "author": "Arqu",
    "score": 744,
-   "comment_count": 155,
-   "age_hours": 20.3,
-   "points_per_hour": 36.6
+   "comment_count": 323,
+   "age_hours": 10.6,
+   "points_per_hour": 70.5
+  },
+  {
+   "rank": 38,
+   "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "domain": "twitter.com",
+   "author": "magoghm",
+   "score": 732,
+   "comment_count": 697,
+   "age_hours": 23.9,
+   "points_per_hour": 30.6
   },
   {
    "rank": 5,
-   "title": "Ask HN: Is learning a waste of time?",
+   "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "domain": "lesswrong.com",
+   "author": "encyclopedism",
+   "score": 589,
+   "comment_count": 443,
+   "age_hours": 8.7,
+   "points_per_hour": 67.7
+  },
+  {
+   "rank": 15,
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "domain": "thomasfazi.com",
+   "author": "iamnothere",
+   "score": 572,
+   "comment_count": 252,
+   "age_hours": 6.5,
+   "points_per_hour": 87.8
+  },
+  {
+   "rank": 11,
+   "title": "Ask HN: I'm burned out",
    "url": null,
    "domain": null,
-   "author": "dylanhouli",
-   "score": 736,
-   "comment_count": 632,
-   "age_hours": 17.3,
-   "points_per_hour": 42.7
-  },
-  {
-   "rank": 3,
-   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-   "domain": "openwall.com",
-   "author": "acossta",
-   "score": 634,
-   "comment_count": 146,
-   "age_hours": 13.8,
-   "points_per_hour": 46.0
-  },
-  {
-   "rank": 30,
-   "title": "So all software is free as in money now?",
-   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-   "domain": "matduggan.com",
-   "author": "self",
-   "score": 587,
-   "comment_count": 451,
-   "age_hours": 26.2,
-   "points_per_hour": 22.4
-  },
-  {
-   "rank": 13,
-   "title": "They are vibecoding in the field",
-   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-   "domain": "fig.blue",
-   "author": "nathanfig",
-   "score": 577,
-   "comment_count": 316,
-   "age_hours": 17.9,
-   "points_per_hour": 32.3
-  },
-  {
-   "rank": 25,
-   "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-   "domain": "jakobmaier.at",
-   "author": "quintussss",
-   "score": 562,
-   "comment_count": 187,
-   "age_hours": 24.1,
-   "points_per_hour": 23.3
-  },
-  {
-   "rank": 21,
-   "title": "Critical Vulnerability Chain in TeamViewer Clients",
-   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-   "domain": "teamviewer.com",
-   "author": "gaybees",
-   "score": 556,
-   "comment_count": 149,
-   "age_hours": 23.3,
-   "points_per_hour": 23.9
-  },
-  {
-   "rank": 49,
-   "title": "Anonymous Lean proof of resolution of singularities",
-   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-   "domain": "math.ias.edu",
-   "author": "fireflysentinel",
-   "score": 499,
-   "comment_count": 357,
-   "age_hours": 32.9,
-   "points_per_hour": 15.2
+   "author": "allanmacgregor",
+   "score": 555,
+   "comment_count": 292,
+   "age_hours": 9.1,
+   "points_per_hour": 61.0
   },
   {
    "rank": 40,
-   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-   "url": "https://www.int08h.com/post/p-256-obituary/",
-   "domain": "int08h.com",
-   "author": "int08h",
-   "score": 459,
-   "comment_count": 164,
-   "age_hours": 21.8,
-   "points_per_hour": 21.0
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "domain": "mrbruh.com",
+   "author": "mtlynch",
+   "score": 314,
+   "comment_count": 55,
+   "age_hours": 22.0,
+   "points_per_hour": 14.3
+  },
+  {
+   "rank": 6,
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "domain": "openrouter.ai",
+   "author": "vinhnx",
+   "score": 260,
+   "comment_count": 99,
+   "age_hours": 6.5,
+   "points_per_hour": 40.0
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 50805617,
+   "title": "Tell HN: Ten years ago I asked HN for help",
+   "url": null,
+   "domain": null,
+   "rank": 12,
+   "rank_change": -11,
+   "score": 1392,
+   "score_gain": 1085,
+   "comment_gain": 201,
+   "hours_between": 12.63,
+   "points_per_hour": 85.9,
+   "gain_since_first_seen": 1085,
+   "first_seen": "2026-12-08T10:52:59Z"
+  },
+  {
+   "story_id": 50802204,
+   "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "domain": "twitter.com",
+   "rank": 38,
+   "rank_change": -30,
+   "score": 732,
+   "score_gain": 410,
+   "comment_gain": 464,
+   "hours_between": 12.63,
+   "points_per_hour": 32.5,
+   "gain_since_first_seen": 410,
+   "first_seen": "2026-12-08T10:52:59Z"
+  },
   {
    "story_id": 50798828,
    "title": "Thank You HN: Six Years of Mathematics",
    "url": null,
    "domain": null,
-   "rank": 2,
-   "rank_change": 0,
-   "score": 1070,
-   "score_gain": 682,
-   "comment_gain": 68,
-   "hours_between": 13.06,
-   "points_per_hour": 52.2,
-   "gain_since_first_seen": 682,
+   "rank": 49,
+   "rank_change": -47,
+   "score": 1249,
+   "score_gain": 179,
+   "comment_gain": 33,
+   "hours_between": 12.63,
+   "points_per_hour": 14.2,
+   "gain_since_first_seen": 861,
    "first_seen": "2026-12-07T21:49:25Z"
   },
   {
-   "story_id": 50797973,
-   "title": "Ask HN: Is learning a waste of time?",
+   "story_id": 50805459,
+   "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "domain": "carol-lyh.github.io",
+   "rank": 43,
+   "rank_change": -36,
+   "score": 153,
+   "score_gain": 127,
+   "comment_gain": 23,
+   "hours_between": 12.63,
+   "points_per_hour": 10.1,
+   "gain_since_first_seen": 127,
+   "first_seen": "2026-12-08T10:52:59Z"
+  },
+  {
+   "story_id": 50803168,
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "domain": "mrbruh.com",
+   "rank": 40,
+   "rank_change": -34,
+   "score": 314,
+   "score_gain": 101,
+   "comment_gain": 19,
+   "hours_between": 12.63,
+   "points_per_hour": 8.0,
+   "gain_since_first_seen": 101,
+   "first_seen": "2026-12-08T10:52:59Z"
+  },
+  {
+   "story_id": 50782864,
+   "title": "Show HN: Clx 0.6 \u2013 Lua native compiler passes Lua 5.5.1 test suite",
    "url": null,
    "domain": null,
-   "rank": 5,
-   "rank_change": 13,
-   "score": 736,
-   "score_gain": 611,
-   "comment_gain": 500,
-   "hours_between": 13.06,
-   "points_per_hour": 46.8,
-   "gain_since_first_seen": 611,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50800677,
-   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-   "domain": "openwall.com",
-   "rank": 3,
-   "rank_change": -2,
-   "score": 634,
-   "score_gain": 537,
-   "comment_gain": 139,
-   "hours_between": 13.06,
-   "points_per_hour": 41.1,
-   "gain_since_first_seen": 537,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50799160,
-   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-   "url": "https://defyallchallenges.com/",
-   "domain": "defyallchallenges.com",
-   "rank": 17,
-   "rank_change": 25,
-   "score": 365,
-   "score_gain": 358,
-   "comment_gain": 79,
-   "hours_between": 13.06,
-   "points_per_hour": 27.4,
-   "gain_since_first_seen": 358,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50800830,
-   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-   "domain": "orca.security",
-   "rank": 9,
-   "rank_change": -4,
-   "score": 286,
-   "score_gain": 272,
-   "comment_gain": 90,
-   "hours_between": 13.06,
-   "points_per_hour": 20.8,
-   "gain_since_first_seen": 272,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50797510,
-   "title": "They are vibecoding in the field",
-   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-   "domain": "fig.blue",
-   "rank": 13,
-   "rank_change": -9,
-   "score": 577,
-   "score_gain": 266,
-   "comment_gain": 131,
-   "hours_between": 13.06,
-   "points_per_hour": 20.4,
-   "gain_since_first_seen": 266,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50799662,
-   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-   "url": "https://cohere.com/blog/transcribe-2",
-   "domain": "cohere.com",
-   "rank": 16,
-   "rank_change": -13,
-   "score": 368,
-   "score_gain": 249,
-   "comment_gain": 69,
-   "hours_between": 13.06,
-   "points_per_hour": 19.1,
-   "gain_since_first_seen": 249,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50794739,
-   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-   "url": "https://www.int08h.com/post/p-256-obituary/",
-   "domain": "int08h.com",
-   "rank": 40,
-   "rank_change": -27,
-   "score": 459,
-   "score_gain": 206,
-   "comment_gain": 70,
-   "hours_between": 13.06,
-   "points_per_hour": 15.8,
-   "gain_since_first_seen": 206,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50797321,
-   "title": "Small acts of kindness matter more than you think (2023)",
-   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-   "domain": "vox.com",
-   "rank": 19,
-   "rank_change": -10,
-   "score": 380,
-   "score_gain": 196,
-   "comment_gain": 99,
-   "hours_between": 13.06,
-   "points_per_hour": 15.0,
-   "gain_since_first_seen": 196,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50792816,
-   "title": "So all software is free as in money now?",
-   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-   "domain": "matduggan.com",
-   "rank": 30,
-   "rank_change": -8,
-   "score": 587,
-   "score_gain": 182,
-   "comment_gain": 112,
-   "hours_between": 13.06,
-   "points_per_hour": 13.9,
-   "gain_since_first_seen": 182,
-   "first_seen": "2026-12-07T21:49:25Z"
+   "rank": 44,
+   "rank_change": -33,
+   "score": 87,
+   "score_gain": 70,
+   "comment_gain": 26,
+   "hours_between": 12.63,
+   "points_per_hour": 5.5,
+   "gain_since_first_seen": 70,
+   "first_seen": "2026-12-08T10:52:59Z"
   }
  ],
  "score_trajectories": [
-  {
-   "story_id": 50797973,
-   "ts": "2026-12-07T21:49:25Z",
-   "score": 125,
-   "rank": 18
-  },
-  {
-   "story_id": 50797973,
-   "ts": "2026-12-08T10:52:59Z",
-   "score": 736,
-   "rank": 5
-  },
   {
    "story_id": 50798828,
    "ts": "2026-12-07T21:49:25Z",
@@ -372,60 +300,78 @@
    "rank": 2
   },
   {
-   "story_id": 50799160,
-   "ts": "2026-12-07T21:49:25Z",
-   "score": 7,
-   "rank": 42
+   "story_id": 50798828,
+   "ts": "2026-12-08T23:30:40Z",
+   "score": 1249,
+   "rank": 49
   },
   {
-   "story_id": 50799160,
+   "story_id": 50802204,
    "ts": "2026-12-08T10:52:59Z",
-   "score": 365,
-   "rank": 17
+   "score": 322,
+   "rank": 8
   },
   {
-   "story_id": 50800677,
-   "ts": "2026-12-07T21:49:25Z",
-   "score": 97,
+   "story_id": 50802204,
+   "ts": "2026-12-08T23:30:40Z",
+   "score": 732,
+   "rank": 38
+  },
+  {
+   "story_id": 50803168,
+   "ts": "2026-12-08T10:52:59Z",
+   "score": 213,
+   "rank": 6
+  },
+  {
+   "story_id": 50803168,
+   "ts": "2026-12-08T23:30:40Z",
+   "score": 314,
+   "rank": 40
+  },
+  {
+   "story_id": 50805459,
+   "ts": "2026-12-08T10:52:59Z",
+   "score": 26,
+   "rank": 7
+  },
+  {
+   "story_id": 50805459,
+   "ts": "2026-12-08T23:30:40Z",
+   "score": 153,
+   "rank": 43
+  },
+  {
+   "story_id": 50805617,
+   "ts": "2026-12-08T10:52:59Z",
+   "score": 307,
    "rank": 1
   },
   {
-   "story_id": 50800677,
-   "ts": "2026-12-08T10:52:59Z",
-   "score": 634,
-   "rank": 3
-  },
-  {
-   "story_id": 50800830,
-   "ts": "2026-12-07T21:49:25Z",
-   "score": 14,
-   "rank": 5
-  },
-  {
-   "story_id": 50800830,
-   "ts": "2026-12-08T10:52:59Z",
-   "score": 286,
-   "rank": 9
+   "story_id": 50805617,
+   "ts": "2026-12-08T23:30:40Z",
+   "score": 1392,
+   "rank": 12
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
    "stories": 33,
-   "avg_score": 237.9,
+   "avg_score": 233.4,
    "median_score": 195.0
   },
   {
    "hour": 1,
-   "stories": 30,
-   "avg_score": 253.8,
-   "median_score": 201.5
+   "stories": 27,
+   "avg_score": 269.4,
+   "median_score": 208.0
   },
   {
    "hour": 2,
-   "stories": 35,
-   "avg_score": 268.5,
-   "median_score": 189.0
+   "stories": 34,
+   "avg_score": 272.7,
+   "median_score": 190.0
   },
   {
    "hour": 3,
@@ -441,9 +387,9 @@
   },
   {
    "hour": 5,
-   "stories": 30,
-   "avg_score": 196.9,
-   "median_score": 186.5
+   "stories": 31,
+   "avg_score": 193.1,
+   "median_score": 184.0
   },
   {
    "hour": 6,
@@ -453,225 +399,225 @@
   },
   {
    "hour": 7,
-   "stories": 19,
-   "avg_score": 241.7,
-   "median_score": 133.0
+   "stories": 16,
+   "avg_score": 294.2,
+   "median_score": 192.0
   },
   {
    "hour": 8,
    "stories": 29,
-   "avg_score": 257.9,
+   "avg_score": 289.0,
    "median_score": 203.0
   },
   {
    "hour": 9,
-   "stories": 28,
-   "avg_score": 186.8,
-   "median_score": 142.0
+   "stories": 27,
+   "avg_score": 191.3,
+   "median_score": 145.0
   },
   {
    "hour": 10,
    "stories": 41,
-   "avg_score": 268.3,
+   "avg_score": 265.7,
    "median_score": 178.0
   },
   {
    "hour": 11,
    "stories": 45,
-   "avg_score": 252.9,
-   "median_score": 131.0
+   "avg_score": 256.6,
+   "median_score": 137.0
   },
   {
    "hour": 12,
-   "stories": 73,
-   "avg_score": 193.3,
-   "median_score": 85.0
+   "stories": 77,
+   "avg_score": 192.5,
+   "median_score": 83.0
   },
   {
    "hour": 13,
-   "stories": 84,
-   "avg_score": 206.5,
-   "median_score": 112.0
+   "stories": 87,
+   "avg_score": 198.1,
+   "median_score": 111.0
   },
   {
    "hour": 14,
-   "stories": 102,
-   "avg_score": 198.9,
-   "median_score": 82.5
+   "stories": 107,
+   "avg_score": 201.5,
+   "median_score": 85.0
   },
   {
    "hour": 15,
-   "stories": 121,
-   "avg_score": 170.9,
-   "median_score": 74.0
+   "stories": 122,
+   "avg_score": 169.0,
+   "median_score": 75.5
   },
   {
    "hour": 16,
-   "stories": 97,
-   "avg_score": 176.9,
-   "median_score": 60.0
+   "stories": 102,
+   "avg_score": 175.5,
+   "median_score": 68.5
   },
   {
    "hour": 17,
-   "stories": 103,
-   "avg_score": 254.1,
-   "median_score": 113.0
+   "stories": 108,
+   "avg_score": 247.6,
+   "median_score": 117.0
   },
   {
    "hour": 18,
-   "stories": 92,
-   "avg_score": 213.4,
-   "median_score": 111.5
+   "stories": 93,
+   "avg_score": 213.1,
+   "median_score": 110.0
   },
   {
    "hour": 19,
-   "stories": 79,
-   "avg_score": 181.6,
-   "median_score": 61.0
+   "stories": 80,
+   "avg_score": 175.2,
+   "median_score": 61.5
   },
   {
    "hour": 20,
-   "stories": 55,
-   "avg_score": 220.8,
-   "median_score": 88.0
+   "stories": 60,
+   "avg_score": 207.8,
+   "median_score": 85.5
   },
   {
    "hour": 21,
-   "stories": 66,
-   "avg_score": 239.9,
-   "median_score": 106.5
+   "stories": 67,
+   "avg_score": 224.9,
+   "median_score": 98.0
   },
   {
    "hour": 22,
-   "stories": 49,
-   "avg_score": 200.7,
-   "median_score": 126.0
+   "stories": 51,
+   "avg_score": 194.3,
+   "median_score": 124.0
   },
   {
    "hour": 23,
-   "stories": 35,
-   "avg_score": 298.9,
-   "median_score": 194.0
+   "stories": 33,
+   "avg_score": 325.2,
+   "median_score": 201.0
   }
  ],
  "keywords": [
   {
-   "word": "linux",
-   "stories": 4,
-   "total_score": 1311
+   "word": "security",
+   "stories": 3,
+   "total_score": 783
   },
   {
    "word": "years",
-   "stories": 3,
-   "total_score": 1436
+   "stories": 2,
+   "total_score": 2641
   },
   {
-   "word": "since",
+   "word": "claude",
    "stories": 2,
-   "total_score": 671
-  },
-  {
-   "word": "internet",
-   "stories": 2,
-   "total_score": 584
-  },
-  {
-   "word": "github",
-   "stories": 2,
-   "total_score": 320
-  },
-  {
-   "word": "asked",
-   "stories": 2,
-   "total_score": 314
+   "total_score": 600
   },
   {
    "word": "has",
    "stories": 2,
-   "total_score": 180
+   "total_score": 372
   },
   {
-   "word": "lightweight",
+   "word": "custom",
    "stories": 2,
-   "total_score": 108
+   "total_score": 350
   },
   {
-   "word": "life",
+   "word": "llm",
    "stories": 2,
-   "total_score": 77
+   "total_score": 329
   },
   {
-   "word": "archive",
+   "word": "updates",
    "stories": 2,
-   "total_score": 59
+   "total_score": 279
+  },
+  {
+   "word": "fusion",
+   "stories": 2,
+   "total_score": 246
+  },
+  {
+   "word": "usage",
+   "stories": 2,
+   "total_score": 211
+  },
+  {
+   "word": "problem",
+   "stories": 2,
+   "total_score": 185
+  },
+  {
+   "word": "anthropic",
+   "stories": 2,
+   "total_score": 164
+  },
+  {
+   "word": "policy",
+   "stories": 2,
+   "total_score": 95
+  },
+  {
+   "word": "read",
+   "stories": 2,
+   "total_score": 92
+  },
+  {
+   "word": "tool",
+   "stories": 2,
+   "total_score": 85
+  },
+  {
+   "word": "iis",
+   "stories": 2,
+   "total_score": 65
+  },
+  {
+   "word": "ago",
+   "stories": 1,
+   "total_score": 1392
+  },
+  {
+   "word": "asked",
+   "stories": 1,
+   "total_score": 1392
+  },
+  {
+   "word": "help",
+   "stories": 1,
+   "total_score": 1392
+  },
+  {
+   "word": "ten",
+   "stories": 1,
+   "total_score": 1392
   },
   {
    "word": "mathematics",
    "stories": 1,
-   "total_score": 1070
-  },
-  {
-   "word": "six",
-   "stories": 1,
-   "total_score": 1070
-  },
-  {
-   "word": "thank",
-   "stories": 1,
-   "total_score": 1070
-  },
-  {
-   "word": "component",
-   "stories": 1,
-   "total_score": 744
-  },
-  {
-   "word": "fantasy",
-   "stories": 1,
-   "total_score": 744
-  },
-  {
-   "word": "final",
-   "stories": 1,
-   "total_score": 744
-  },
-  {
-   "word": "library",
-   "stories": 1,
-   "total_score": 744
-  },
-  {
-   "word": "materia",
-   "stories": 1,
-   "total_score": 744
-  },
-  {
-   "word": "vii",
-   "stories": 1,
-   "total_score": 744
-  },
-  {
-   "word": "learning",
-   "stories": 1,
-   "total_score": 736
+   "total_score": 1249
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 13
+   "stories": 14
   },
   {
    "bucket": "50-99",
-   "stories": 6
+   "stories": 10
   },
   {
    "bucket": "100-249",
-   "stories": 11
+   "stories": 16
   },
   {
    "bucket": "250-499",
-   "stories": 12
+   "stories": 2
   },
   {
    "bucket": "500+",
@@ -681,28 +627,38 @@
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 121,
-   "total_score": 23449
+   "stories": 123,
+   "total_score": 23432
   },
   {
    "domain": "twitter.com",
-   "stories": 19,
-   "total_score": 4497
+   "stories": 20,
+   "total_score": 4914
   },
   {
    "domain": "nytimes.com",
-   "stories": 13,
-   "total_score": 2402
+   "stories": 14,
+   "total_score": 2435
   },
   {
    "domain": "arxiv.org",
    "stories": 11,
-   "total_score": 1556
+   "total_score": 1521
   },
   {
    "domain": "youtube.com",
    "stories": 9,
    "total_score": 1260
+  },
+  {
+   "domain": "blog.google",
+   "stories": 7,
+   "total_score": 3188
+  },
+  {
+   "domain": "science.org",
+   "stories": 7,
+   "total_score": 2307
   },
   {
    "domain": "reuters.com",
@@ -715,27 +671,17 @@
    "total_score": 2763
   },
   {
-   "domain": "blog.google",
-   "stories": 6,
-   "total_score": 2434
-  },
-  {
    "domain": "theguardian.com",
    "stories": 6,
    "total_score": 2287
-  },
-  {
-   "domain": "science.org",
-   "stories": 6,
-   "total_score": 2098
   }
  ],
  "top_authors": [
   {
    "author": "surprisetalk",
-   "stories": 18,
-   "total_score": 2995,
-   "avg_score": 166.0
+   "stories": 19,
+   "total_score": 3059,
+   "avg_score": 161.0
   },
   {
    "author": "speckx",
@@ -758,8 +704,8 @@
   {
    "author": "gmays",
    "stories": 12,
-   "total_score": 1894,
-   "avg_score": 158.0
+   "total_score": 1930,
+   "avg_score": 161.0
   },
   {
    "author": "dverlaeckt80",
@@ -782,14 +728,14 @@
   {
    "author": "acossta",
    "stories": 9,
-   "total_score": 2127,
-   "avg_score": 236.0
+   "total_score": 1590,
+   "avg_score": 177.0
   },
   {
    "author": "tosh",
    "stories": 9,
-   "total_score": 1596,
-   "avg_score": 177.0
+   "total_score": 1515,
+   "avg_score": 168.0
   }
  ],
  "daily_trend": [
@@ -970,8 +916,8 @@
   {
    "day": "2026-12-08",
    "stories": 50,
-   "avg_score": 244.5,
-   "rolling_7d_avg": 231.0
+   "avg_score": 214.6,
+   "rolling_7d_avg": 226.7
   }
  ]
 }
