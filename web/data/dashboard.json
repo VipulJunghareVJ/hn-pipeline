@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-08T23:30:40.803628+00:00",
-  "duration_s": 0.53,
+  "finished_at": "2026-12-09T11:11:28.888101+00:00",
+  "duration_s": 0.54,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 15309,
+  "raw_bytes": 12372,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,299 +72,353 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-08T23:30:40+00:00",
-  "oldest_story": "2026-12-02T14:00:16+00:00",
-  "newest_story": "2026-12-08T23:05:24+00:00",
-  "total_points": 10730,
-  "unique_authors": 48,
-  "days_of_history": 30,
-  "stories_in_history": 1358,
-  "runs_observed": 69,
-  "parquet_bytes": 26383
+  "snapshot_ts": "2026-12-09T11:11:28+00:00",
+  "oldest_story": "2026-12-03T13:21:09+00:00",
+  "newest_story": "2026-12-09T09:55:27+00:00",
+  "total_points": 13605,
+  "unique_authors": 49,
+  "days_of_history": 31,
+  "stories_in_history": 1379,
+  "runs_observed": 70,
+  "parquet_bytes": 22157
  },
  "top_stories": [
   {
-   "rank": 12,
+   "rank": 47,
    "title": "Tell HN: Ten years ago I asked HN for help",
    "url": null,
    "domain": null,
    "author": "throwAwayXYZ69",
-   "score": 1392,
-   "comment_count": 235,
-   "age_hours": 15.2,
-   "points_per_hour": 91.5
+   "score": 1483,
+   "comment_count": 251,
+   "age_hours": 26.9,
+   "points_per_hour": 55.1
   },
   {
-   "rank": 49,
-   "title": "Thank You HN: Six Years of Mathematics",
-   "url": null,
-   "domain": null,
-   "author": "susam",
-   "score": 1249,
-   "comment_count": 158,
-   "age_hours": 28.7,
-   "points_per_hour": 43.5
-  },
-  {
-   "rank": 2,
+   "rank": 3,
    "title": "Nano Banana 3",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
    "domain": "blog.google",
    "author": "ollin",
-   "score": 754,
-   "comment_count": 371,
-   "age_hours": 6.4,
-   "points_per_hour": 117.0
+   "score": 1094,
+   "comment_count": 513,
+   "age_hours": 18.1,
+   "points_per_hour": 60.4
   },
   {
-   "rank": 16,
-   "title": "Security Update Regarding HashiCorp CI Systems",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "domain": "discuss.hashicorp.com",
-   "author": "Arqu",
-   "score": 744,
-   "comment_count": 323,
-   "age_hours": 10.6,
-   "points_per_hour": 70.5
-  },
-  {
-   "rank": 38,
-   "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-   "domain": "twitter.com",
-   "author": "magoghm",
-   "score": 732,
-   "comment_count": 697,
-   "age_hours": 23.9,
-   "points_per_hour": 30.6
-  },
-  {
-   "rank": 5,
-   "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "domain": "lesswrong.com",
-   "author": "encyclopedism",
-   "score": 589,
-   "comment_count": 443,
-   "age_hours": 8.7,
-   "points_per_hour": 67.7
-  },
-  {
-   "rank": 15,
-   "title": "The EU is sneaking Chat Control through the backdoor",
-   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-   "domain": "thomasfazi.com",
-   "author": "iamnothere",
-   "score": 572,
-   "comment_count": 252,
-   "age_hours": 6.5,
-   "points_per_hour": 87.8
-  },
-  {
-   "rank": 11,
+   "rank": 18,
    "title": "Ask HN: I'm burned out",
    "url": null,
    "domain": null,
    "author": "allanmacgregor",
-   "score": 555,
-   "comment_count": 292,
-   "age_hours": 9.1,
-   "points_per_hour": 61.0
+   "score": 913,
+   "comment_count": 503,
+   "age_hours": 20.8,
+   "points_per_hour": 43.9
   },
   {
-   "rank": 40,
-   "title": "Finding a zero-day RCE in Zoom's custom video codec",
-   "url": "https://mrbruh.com/zoom/",
-   "domain": "mrbruh.com",
-   "author": "mtlynch",
-   "score": 314,
-   "comment_count": 55,
-   "age_hours": 22.0,
-   "points_per_hour": 14.3
+   "rank": 28,
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "domain": "thomasfazi.com",
+   "author": "iamnothere",
+   "score": 911,
+   "comment_count": 375,
+   "age_hours": 18.2,
+   "points_per_hour": 50.1
   },
   {
    "rank": 6,
+   "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "domain": "lesswrong.com",
+   "author": "encyclopedism",
+   "score": 898,
+   "comment_count": 584,
+   "age_hours": 20.4,
+   "points_per_hour": 44.1
+  },
+  {
+   "rank": 30,
+   "title": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "domain": "discuss.hashicorp.com",
+   "author": "Arqu",
+   "score": 786,
+   "comment_count": 337,
+   "age_hours": 22.2,
+   "points_per_hour": 35.3
+  },
+  {
+   "rank": 45,
+   "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "domain": "twitter.com",
+   "author": "magoghm",
+   "score": 763,
+   "comment_count": 730,
+   "age_hours": 35.6,
+   "points_per_hour": 21.4
+  },
+  {
+   "rank": 11,
    "title": "State of AI, 2026",
    "url": "https://openrouter.ai/state-of-ai/2026",
    "domain": "openrouter.ai",
    "author": "vinhnx",
-   "score": 260,
-   "comment_count": 99,
-   "age_hours": 6.5,
-   "points_per_hour": 40.0
+   "score": 482,
+   "comment_count": 164,
+   "age_hours": 18.2,
+   "points_per_hour": 26.5
+  },
+  {
+   "rank": 10,
+   "title": "Vega",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "domain": "nianticspatial.com",
+   "author": "lnivlac",
+   "score": 424,
+   "comment_count": 97,
+   "age_hours": 15.9,
+   "points_per_hour": 26.7
+  },
+  {
+   "rank": 15,
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "domain": "blog.klabbet.com",
+   "author": "mpweiher",
+   "score": 389,
+   "comment_count": 342,
+   "age_hours": 23.5,
+   "points_per_hour": 16.6
   }
  ],
  "rising_stories": [
   {
-   "story_id": 50805617,
-   "title": "Tell HN: Ten years ago I asked HN for help",
+   "story_id": 50808749,
+   "title": "Ask HN: I'm burned out",
    "url": null,
    "domain": null,
-   "rank": 12,
-   "rank_change": -11,
-   "score": 1392,
-   "score_gain": 1085,
-   "comment_gain": 201,
-   "hours_between": 12.63,
-   "points_per_hour": 85.9,
-   "gain_since_first_seen": 1085,
-   "first_seen": "2026-12-08T10:52:59Z"
+   "rank": 18,
+   "rank_change": -7,
+   "score": 913,
+   "score_gain": 358,
+   "comment_gain": 211,
+   "hours_between": 11.68,
+   "points_per_hour": 30.7,
+   "gain_since_first_seen": 358,
+   "first_seen": "2026-12-08T23:30:40Z"
   },
   {
-   "story_id": 50802204,
-   "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-   "domain": "twitter.com",
-   "rank": 38,
+   "story_id": 50810966,
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "domain": "blog.google",
+   "rank": 3,
+   "rank_change": -1,
+   "score": 1094,
+   "score_gain": 340,
+   "comment_gain": 142,
+   "hours_between": 11.68,
+   "points_per_hour": 29.1,
+   "gain_since_first_seen": 340,
+   "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50810882,
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "domain": "thomasfazi.com",
+   "rank": 28,
+   "rank_change": -13,
+   "score": 911,
+   "score_gain": 339,
+   "comment_gain": 123,
+   "hours_between": 11.68,
+   "points_per_hour": 29.0,
+   "gain_since_first_seen": 339,
+   "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50809071,
+   "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "domain": "lesswrong.com",
+   "rank": 6,
+   "rank_change": -1,
+   "score": 898,
+   "score_gain": 309,
+   "comment_gain": 141,
+   "hours_between": 11.68,
+   "points_per_hour": 26.5,
+   "gain_since_first_seen": 309,
+   "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50813672,
+   "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "domain": "web.eecs.umich.edu",
+   "rank": 7,
+   "rank_change": -3,
+   "score": 360,
+   "score_gain": 238,
+   "comment_gain": 114,
+   "hours_between": 11.68,
+   "points_per_hour": 20.4,
+   "gain_since_first_seen": 238,
+   "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50810899,
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "domain": "openrouter.ai",
+   "rank": 11,
+   "rank_change": -5,
+   "score": 482,
+   "score_gain": 222,
+   "comment_gain": 65,
+   "hours_between": 11.68,
+   "points_per_hour": 19.0,
+   "gain_since_first_seen": 222,
+   "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50813095,
+   "title": "Vega",
+   "url": "https://www.nianticspatial.com/blog/vega",
+   "domain": "nianticspatial.com",
+   "rank": 10,
+   "rank_change": -7,
+   "score": 424,
+   "score_gain": 191,
+   "comment_gain": 46,
+   "hours_between": 11.68,
+   "points_per_hour": 16.4,
+   "gain_since_first_seen": 191,
+   "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50806994,
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "domain": "blog.klabbet.com",
+   "rank": 15,
+   "rank_change": -5,
+   "score": 389,
+   "score_gain": 182,
+   "comment_gain": 106,
+   "hours_between": 11.68,
+   "points_per_hour": 15.6,
+   "gain_since_first_seen": 182,
+   "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50814250,
+   "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "domain": "developers.cloudflare.com",
+   "rank": 16,
+   "rank_change": 16,
+   "score": 195,
+   "score_gain": 181,
+   "comment_gain": 56,
+   "hours_between": 11.68,
+   "points_per_hour": 15.5,
+   "gain_since_first_seen": 181,
+   "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50814491,
+   "title": "After the Lead Detonation in Iowa",
+   "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+   "domain": "science.org",
+   "rank": 31,
    "rank_change": -30,
-   "score": 732,
-   "score_gain": 410,
-   "comment_gain": 464,
-   "hours_between": 12.63,
-   "points_per_hour": 32.5,
-   "gain_since_first_seen": 410,
-   "first_seen": "2026-12-08T10:52:59Z"
-  },
-  {
-   "story_id": 50798828,
-   "title": "Thank You HN: Six Years of Mathematics",
-   "url": null,
-   "domain": null,
-   "rank": 49,
-   "rank_change": -47,
-   "score": 1249,
-   "score_gain": 179,
-   "comment_gain": 33,
-   "hours_between": 12.63,
-   "points_per_hour": 14.2,
-   "gain_since_first_seen": 861,
-   "first_seen": "2026-12-07T21:49:25Z"
-  },
-  {
-   "story_id": 50805459,
-   "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
-   "url": "https://carol-lyh.github.io/Jeveration/",
-   "domain": "carol-lyh.github.io",
-   "rank": 43,
-   "rank_change": -36,
-   "score": 153,
-   "score_gain": 127,
-   "comment_gain": 23,
-   "hours_between": 12.63,
-   "points_per_hour": 10.1,
-   "gain_since_first_seen": 127,
-   "first_seen": "2026-12-08T10:52:59Z"
-  },
-  {
-   "story_id": 50803168,
-   "title": "Finding a zero-day RCE in Zoom's custom video codec",
-   "url": "https://mrbruh.com/zoom/",
-   "domain": "mrbruh.com",
-   "rank": 40,
-   "rank_change": -34,
-   "score": 314,
-   "score_gain": 101,
-   "comment_gain": 19,
-   "hours_between": 12.63,
-   "points_per_hour": 8.0,
-   "gain_since_first_seen": 101,
-   "first_seen": "2026-12-08T10:52:59Z"
-  },
-  {
-   "story_id": 50782864,
-   "title": "Show HN: Clx 0.6 \u2013 Lua native compiler passes Lua 5.5.1 test suite",
-   "url": null,
-   "domain": null,
-   "rank": 44,
-   "rank_change": -33,
-   "score": 87,
-   "score_gain": 70,
-   "comment_gain": 26,
-   "hours_between": 12.63,
-   "points_per_hour": 5.5,
-   "gain_since_first_seen": 70,
-   "first_seen": "2026-12-08T10:52:59Z"
+   "score": 350,
+   "score_gain": 141,
+   "comment_gain": 125,
+   "hours_between": 11.68,
+   "points_per_hour": 12.1,
+   "gain_since_first_seen": 141,
+   "first_seen": "2026-12-08T23:30:40Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50798828,
-   "ts": "2026-12-07T21:49:25Z",
-   "score": 388,
-   "rank": 2
-  },
-  {
-   "story_id": 50798828,
-   "ts": "2026-12-08T10:52:59Z",
-   "score": 1070,
-   "rank": 2
-  },
-  {
-   "story_id": 50798828,
+   "story_id": 50808749,
    "ts": "2026-12-08T23:30:40Z",
-   "score": 1249,
-   "rank": 49
+   "score": 555,
+   "rank": 11
   },
   {
-   "story_id": 50802204,
-   "ts": "2026-12-08T10:52:59Z",
-   "score": 322,
-   "rank": 8
+   "story_id": 50808749,
+   "ts": "2026-12-09T11:11:28Z",
+   "score": 913,
+   "rank": 18
   },
   {
-   "story_id": 50802204,
+   "story_id": 50809071,
    "ts": "2026-12-08T23:30:40Z",
-   "score": 732,
-   "rank": 38
+   "score": 589,
+   "rank": 5
   },
   {
-   "story_id": 50803168,
-   "ts": "2026-12-08T10:52:59Z",
-   "score": 213,
+   "story_id": 50809071,
+   "ts": "2026-12-09T11:11:28Z",
+   "score": 898,
    "rank": 6
   },
   {
-   "story_id": 50803168,
+   "story_id": 50810882,
    "ts": "2026-12-08T23:30:40Z",
-   "score": 314,
-   "rank": 40
+   "score": 572,
+   "rank": 15
   },
   {
-   "story_id": 50805459,
-   "ts": "2026-12-08T10:52:59Z",
-   "score": 26,
+   "story_id": 50810882,
+   "ts": "2026-12-09T11:11:28Z",
+   "score": 911,
+   "rank": 28
+  },
+  {
+   "story_id": 50810966,
+   "ts": "2026-12-08T23:30:40Z",
+   "score": 754,
+   "rank": 2
+  },
+  {
+   "story_id": 50810966,
+   "ts": "2026-12-09T11:11:28Z",
+   "score": 1094,
+   "rank": 3
+  },
+  {
+   "story_id": 50813672,
+   "ts": "2026-12-08T23:30:40Z",
+   "score": 122,
+   "rank": 4
+  },
+  {
+   "story_id": 50813672,
+   "ts": "2026-12-09T11:11:28Z",
+   "score": 360,
    "rank": 7
-  },
-  {
-   "story_id": 50805459,
-   "ts": "2026-12-08T23:30:40Z",
-   "score": 153,
-   "rank": 43
-  },
-  {
-   "story_id": 50805617,
-   "ts": "2026-12-08T10:52:59Z",
-   "score": 307,
-   "rank": 1
-  },
-  {
-   "story_id": 50805617,
-   "ts": "2026-12-08T23:30:40Z",
-   "score": 1392,
-   "rank": 12
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 33,
-   "avg_score": 233.4,
+   "stories": 35,
+   "avg_score": 229.9,
    "median_score": 195.0
   },
   {
    "hour": 1,
    "stories": 27,
-   "avg_score": 269.4,
+   "avg_score": 269.7,
    "median_score": 208.0
   },
   {
@@ -375,45 +429,45 @@
   },
   {
    "hour": 3,
-   "stories": 39,
-   "avg_score": 214.9,
-   "median_score": 169.0
+   "stories": 43,
+   "avg_score": 208.4,
+   "median_score": 144.0
   },
   {
    "hour": 4,
-   "stories": 27,
-   "avg_score": 222.9,
-   "median_score": 163.0
+   "stories": 29,
+   "avg_score": 210.2,
+   "median_score": 160.0
   },
   {
    "hour": 5,
-   "stories": 31,
-   "avg_score": 193.1,
-   "median_score": 184.0
+   "stories": 32,
+   "avg_score": 194.7,
+   "median_score": 181.0
   },
   {
    "hour": 6,
-   "stories": 22,
-   "avg_score": 259.6,
-   "median_score": 187.5
+   "stories": 23,
+   "avg_score": 251.4,
+   "median_score": 175.0
   },
   {
    "hour": 7,
-   "stories": 16,
-   "avg_score": 294.2,
-   "median_score": 192.0
+   "stories": 17,
+   "avg_score": 285.7,
+   "median_score": 153.0
   },
   {
    "hour": 8,
-   "stories": 29,
-   "avg_score": 289.0,
-   "median_score": 203.0
+   "stories": 30,
+   "avg_score": 282.8,
+   "median_score": 196.0
   },
   {
    "hour": 9,
-   "stories": 27,
-   "avg_score": 191.3,
-   "median_score": 145.0
+   "stories": 29,
+   "avg_score": 181.1,
+   "median_score": 139.0
   },
   {
    "hour": 10,
@@ -424,216 +478,216 @@
   {
    "hour": 11,
    "stories": 45,
-   "avg_score": 256.6,
+   "avg_score": 260.6,
    "median_score": 137.0
   },
   {
    "hour": 12,
    "stories": 77,
-   "avg_score": 192.5,
+   "avg_score": 193.4,
    "median_score": 83.0
   },
   {
    "hour": 13,
    "stories": 87,
-   "avg_score": 198.1,
-   "median_score": 111.0
+   "avg_score": 200.6,
+   "median_score": 112.0
   },
   {
    "hour": 14,
-   "stories": 107,
-   "avg_score": 201.5,
-   "median_score": 85.0
+   "stories": 108,
+   "avg_score": 206.5,
+   "median_score": 82.5
   },
   {
    "hour": 15,
-   "stories": 122,
-   "avg_score": 169.0,
-   "median_score": 75.5
+   "stories": 123,
+   "avg_score": 167.7,
+   "median_score": 74.0
   },
   {
    "hour": 16,
    "stories": 102,
-   "avg_score": 175.5,
+   "avg_score": 180.5,
    "median_score": 68.5
   },
   {
    "hour": 17,
    "stories": 108,
-   "avg_score": 247.6,
-   "median_score": 117.0
+   "avg_score": 255.2,
+   "median_score": 120.5
   },
   {
    "hour": 18,
-   "stories": 93,
-   "avg_score": 213.1,
-   "median_score": 110.0
+   "stories": 94,
+   "avg_score": 212.8,
+   "median_score": 111.5
   },
   {
    "hour": 19,
    "stories": 80,
-   "avg_score": 175.2,
+   "avg_score": 180.5,
    "median_score": 61.5
   },
   {
    "hour": 20,
    "stories": 60,
-   "avg_score": 207.8,
-   "median_score": 85.5
+   "avg_score": 213.4,
+   "median_score": 87.0
   },
   {
    "hour": 21,
-   "stories": 67,
-   "avg_score": 224.9,
-   "median_score": 98.0
+   "stories": 68,
+   "avg_score": 223.2,
+   "median_score": 97.5
   },
   {
    "hour": 22,
-   "stories": 51,
-   "avg_score": 194.3,
-   "median_score": 124.0
+   "stories": 54,
+   "avg_score": 187.0,
+   "median_score": 118.0
   },
   {
    "hour": 23,
    "stories": 33,
-   "avg_score": 325.2,
+   "avg_score": 326.8,
    "median_score": 201.0
   }
  ],
  "keywords": [
   {
-   "word": "security",
-   "stories": 3,
-   "total_score": 783
-  },
-  {
    "word": "years",
    "stories": 2,
-   "total_score": 2641
-  },
-  {
-   "word": "claude",
-   "stories": 2,
-   "total_score": 600
-  },
-  {
-   "word": "has",
-   "stories": 2,
-   "total_score": 372
-  },
-  {
-   "word": "custom",
-   "stories": 2,
-   "total_score": 350
+   "total_score": 1537
   },
   {
    "word": "llm",
    "stories": 2,
-   "total_score": 329
+   "total_score": 749
   },
   {
-   "word": "updates",
+   "word": "has",
    "stories": 2,
-   "total_score": 279
-  },
-  {
-   "word": "fusion",
-   "stories": 2,
-   "total_score": 246
+   "total_score": 588
   },
   {
    "word": "usage",
    "stories": 2,
-   "total_score": 211
+   "total_score": 541
   },
   {
-   "word": "problem",
+   "word": "cryptography",
    "stories": 2,
-   "total_score": 185
+   "total_score": 422
   },
   {
-   "word": "anthropic",
+   "word": "after",
    "stories": 2,
-   "total_score": 164
+   "total_score": 404
   },
   {
-   "word": "policy",
+   "word": "custom",
    "stories": 2,
-   "total_score": 95
+   "total_score": 372
   },
   {
-   "word": "read",
+   "word": "fusion",
    "stories": 2,
-   "total_score": 92
+   "total_score": 362
   },
   {
-   "word": "tool",
+   "word": "time",
    "stories": 2,
-   "total_score": 85
+   "total_score": 355
   },
   {
-   "word": "iis",
+   "word": "chip",
    "stories": 2,
-   "total_score": 65
+   "total_score": 141
   },
   {
    "word": "ago",
    "stories": 1,
-   "total_score": 1392
+   "total_score": 1483
   },
   {
    "word": "asked",
    "stories": 1,
-   "total_score": 1392
+   "total_score": 1483
   },
   {
    "word": "help",
    "stories": 1,
-   "total_score": 1392
+   "total_score": 1483
   },
   {
    "word": "ten",
    "stories": 1,
-   "total_score": 1392
+   "total_score": 1483
   },
   {
-   "word": "mathematics",
+   "word": "banana",
    "stories": 1,
-   "total_score": 1249
+   "total_score": 1094
+  },
+  {
+   "word": "nano",
+   "stories": 1,
+   "total_score": 1094
+  },
+  {
+   "word": "burned",
+   "stories": 1,
+   "total_score": 913
+  },
+  {
+   "word": "backdoor",
+   "stories": 1,
+   "total_score": 911
+  },
+  {
+   "word": "chat",
+   "stories": 1,
+   "total_score": 911
+  },
+  {
+   "word": "control",
+   "stories": 1,
+   "total_score": 911
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 14
+   "stories": 7
   },
   {
    "bucket": "50-99",
-   "stories": 10
+   "stories": 12
   },
   {
    "bucket": "100-249",
-   "stories": 16
+   "stories": 14
   },
   {
    "bucket": "250-499",
-   "stories": 2
+   "stories": 10
   },
   {
    "bucket": "500+",
-   "stories": 8
+   "stories": 7
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 123,
-   "total_score": 23432
+   "stories": 125,
+   "total_score": 23935
   },
   {
    "domain": "twitter.com",
-   "stories": 20,
-   "total_score": 4914
+   "stories": 23,
+   "total_score": 5281
   },
   {
    "domain": "nytimes.com",
@@ -653,12 +707,17 @@
   {
    "domain": "blog.google",
    "stories": 7,
-   "total_score": 3188
+   "total_score": 3528
   },
   {
    "domain": "science.org",
    "stories": 7,
-   "total_score": 2307
+   "total_score": 2448
+  },
+  {
+   "domain": "theguardian.com",
+   "stories": 7,
+   "total_score": 2323
   },
   {
    "domain": "reuters.com",
@@ -669,11 +728,6 @@
    "domain": "openai.com",
    "stories": 6,
    "total_score": 2763
-  },
-  {
-   "domain": "theguardian.com",
-   "stories": 6,
-   "total_score": 2287
   }
  ],
  "top_authors": [
@@ -697,15 +751,21 @@
   },
   {
    "author": "zdw",
-   "stories": 12,
-   "total_score": 3870,
-   "avg_score": 323.0
+   "stories": 13,
+   "total_score": 3932,
+   "avg_score": 302.0
   },
   {
    "author": "gmays",
-   "stories": 12,
-   "total_score": 1930,
-   "avg_score": 161.0
+   "stories": 13,
+   "total_score": 2003,
+   "avg_score": 154.0
+  },
+  {
+   "author": "theanonymousone",
+   "stories": 11,
+   "total_score": 2189,
+   "avg_score": 199.0
   },
   {
    "author": "dverlaeckt80",
@@ -720,22 +780,16 @@
    "avg_score": 85.0
   },
   {
-   "author": "theanonymousone",
+   "author": "tosh",
    "stories": 10,
-   "total_score": 2176,
-   "avg_score": 218.0
+   "total_score": 1695,
+   "avg_score": 170.0
   },
   {
    "author": "acossta",
    "stories": 9,
    "total_score": 1590,
    "avg_score": 177.0
-  },
-  {
-   "author": "tosh",
-   "stories": 9,
-   "total_score": 1515,
-   "avg_score": 168.0
   }
  ],
  "daily_trend": [
@@ -918,6 +972,12 @@
    "stories": 50,
    "avg_score": 214.6,
    "rolling_7d_avg": 226.7
+  },
+  {
+   "day": "2026-12-09",
+   "stories": 50,
+   "avg_score": 272.1,
+   "rolling_7d_avg": 224.0
   }
  ]
 }
