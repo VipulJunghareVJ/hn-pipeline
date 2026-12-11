@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-10T19:35:10.075760+00:00",
-  "duration_s": 0.52,
+  "finished_at": "2026-12-11T10:11:20.261703+00:00",
+  "duration_s": 0.41,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 11457,
+  "raw_bytes": 12572,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,359 +72,359 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-10T19:35:09+00:00",
-  "oldest_story": "2026-12-07T07:42:20+00:00",
-  "newest_story": "2026-12-10T19:11:45+00:00",
-  "total_points": 12541,
-  "unique_authors": 45,
-  "days_of_history": 32,
-  "stories_in_history": 1428,
-  "runs_observed": 72,
-  "parquet_bytes": 16635
+  "snapshot_ts": "2026-12-11T10:11:19+00:00",
+  "oldest_story": "2026-12-07T17:43:00+00:00",
+  "newest_story": "2026-12-11T09:42:28+00:00",
+  "total_points": 13972,
+  "unique_authors": 47,
+  "days_of_history": 33,
+  "stories_in_history": 1463,
+  "runs_observed": 73,
+  "parquet_bytes": 23718
  },
  "top_stories": [
   {
-   "rank": 7,
-   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "domain": "hyperknot.com",
-   "author": "hyperknot",
-   "score": 2598,
-   "comment_count": 684,
-   "age_hours": 7.4,
-   "points_per_hour": 351.4
-  },
-  {
-   "rank": 37,
+   "rank": 48,
    "title": "The internet needs new locks. Don't let NSA pick them",
    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
    "domain": "soghoian.net",
    "author": "charlieok",
-   "score": 1258,
-   "comment_count": 517,
-   "age_hours": 25.3,
-   "points_per_hour": 49.7
+   "score": 1284,
+   "comment_count": 534,
+   "age_hours": 39.9,
+   "points_per_hour": 32.2
   },
   {
-   "rank": 6,
+   "rank": 45,
    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
    "domain": "blog.cloudflare.com",
    "author": "janee",
-   "score": 906,
-   "comment_count": 560,
-   "age_hours": 9.4,
-   "points_per_hour": 96.3
+   "score": 1152,
+   "comment_count": 699,
+   "age_hours": 24.0,
+   "points_per_hour": 48.0
   },
   {
-   "rank": 3,
-   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-   "url": "https://maccus.fr/en/theta-danish-social-network/",
-   "domain": "maccus.fr",
+   "rank": 12,
+   "title": "New Danish social network Theta reaches 86k users in two days",
+   "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+   "domain": "cphpost.dk",
    "author": "qznc",
-   "score": 745,
-   "comment_count": 340,
-   "age_hours": 8.3,
-   "points_per_hour": 89.4
+   "score": 934,
+   "comment_count": 408,
+   "age_hours": 22.9,
+   "points_per_hour": 40.7
   },
   {
-   "rank": 49,
-   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-   "domain": "theregister.com",
-   "author": "gsky",
-   "score": 632,
-   "comment_count": 265,
-   "age_hours": 23.7,
-   "points_per_hour": 26.7
+   "rank": 6,
+   "title": "Evangelion UI",
+   "url": "https://www.ff.bio/ui/evangelion",
+   "domain": "ff.bio",
+   "author": "frownyface",
+   "score": 730,
+   "comment_count": 135,
+   "age_hours": 15.7,
+   "points_per_hour": 46.5
   },
   {
-   "rank": 30,
-   "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-   "url": "https://olo-desktop.com/",
-   "domain": "olo-desktop.com",
-   "author": "akka47",
-   "score": 564,
-   "comment_count": 282,
-   "age_hours": 22.1,
-   "points_per_hour": 25.5
-  },
-  {
-   "rank": 4,
+   "rank": 35,
    "title": "Qwen-SVG",
    "url": "https://github.com/QwenLM/Qwen-SVG",
    "domain": "github.com",
    "author": "theanonymousone",
-   "score": 492,
-   "comment_count": 73,
-   "age_hours": 6.7,
-   "points_per_hour": 72.9
+   "score": 723,
+   "comment_count": 102,
+   "age_hours": 21.3,
+   "points_per_hour": 33.9
   },
   {
-   "rank": 16,
-   "title": "Run iOS 27 as an App on Android",
-   "url": "https://github.com/tiann/iDroid",
-   "domain": "github.com",
-   "author": "jeswin",
-   "score": 476,
-   "comment_count": 165,
-   "age_hours": 14.9,
-   "points_per_hour": 31.9
+   "rank": 36,
+   "title": "Worst Car Rental Ever",
+   "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+   "domain": "blog.rongarret.info",
+   "author": "lisper",
+   "score": 665,
+   "comment_count": 383,
+   "age_hours": 14.4,
+   "points_per_hour": 46.0
   },
   {
-   "rank": 34,
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-   "url": "https://github.com/facebookresearch/universal-brain",
-   "domain": "github.com",
-   "author": "wondersky",
-   "score": 321,
+   "rank": 4,
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "domain": "blog.dera.page",
+   "author": "gwehrli",
+   "score": 631,
+   "comment_count": 335,
+   "age_hours": 14.0,
+   "points_per_hour": 45.2
+  },
+  {
+   "rank": 10,
+   "title": "Attention really is all you need",
+   "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+   "domain": "nickalexander.org",
+   "author": "nick007",
+   "score": 601,
    "comment_count": 202,
-   "age_hours": 16.9,
-   "points_per_hour": 19.0
+   "age_hours": 14.2,
+   "points_per_hour": 42.4
   },
   {
-   "rank": 26,
-   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-   "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-   "domain": "blog.bosscher.ch",
-   "author": "LaurensBER",
-   "score": 308,
-   "comment_count": 96,
-   "age_hours": 54.3,
-   "points_per_hour": 5.7
+   "rank": 15,
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "domain": "twitter.com",
+   "author": "toss1",
+   "score": 597,
+   "comment_count": 299,
+   "age_hours": 7.5,
+   "points_per_hour": 79.4
+  },
+  {
+   "rank": 33,
+   "title": "Private equity is making pet care worse, vets and owners say",
+   "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+   "domain": "berkeleyside.org",
+   "author": "anigbrowl",
+   "score": 538,
+   "comment_count": 405,
+   "age_hours": 15.8,
+   "points_per_hour": 34.1
   }
  ],
  "rising_stories": [
   {
-   "story_id": 50826306,
-   "title": "The internet needs new locks. Don't let NSA pick them",
-   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-   "domain": "soghoian.net",
-   "rank": 37,
-   "rank_change": -36,
-   "score": 1258,
-   "score_gain": 460,
-   "comment_gain": 221,
-   "hours_between": 16.64,
-   "points_per_hour": 27.6,
-   "gain_since_first_seen": 460,
-   "first_seen": "2026-12-10T02:56:57Z"
+   "story_id": 50842022,
+   "title": "Private equity is making pet care worse, vets and owners say",
+   "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+   "domain": "berkeleyside.org",
+   "rank": 33,
+   "rank_change": -18,
+   "score": 538,
+   "score_gain": 342,
+   "comment_gain": 255,
+   "hours_between": 14.6,
+   "points_per_hour": 23.4,
+   "gain_since_first_seen": 342,
+   "first_seen": "2026-12-10T19:35:09Z"
   },
   {
-   "story_id": 50832741,
-   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-   "url": "https://github.com/facebookresearch/universal-brain",
+   "story_id": 50841026,
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "domain": "blog.google",
+   "rank": 13,
+   "rank_change": -12,
+   "score": 519,
+   "score_gain": 288,
+   "comment_gain": 172,
+   "hours_between": 14.6,
+   "points_per_hour": 19.7,
+   "gain_since_first_seen": 288,
+   "first_seen": "2026-12-10T19:35:09Z"
+  },
+  {
+   "story_id": 50836021,
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "domain": "blog.cloudflare.com",
+   "rank": 45,
+   "rank_change": -39,
+   "score": 1152,
+   "score_gain": 246,
+   "comment_gain": 139,
+   "hours_between": 14.6,
+   "points_per_hour": 16.8,
+   "gain_since_first_seen": 246,
+   "first_seen": "2026-12-10T19:35:09Z"
+  },
+  {
+   "story_id": 50837516,
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
    "domain": "github.com",
-   "rank": 34,
-   "rank_change": -23,
-   "score": 321,
-   "score_gain": 318,
-   "comment_gain": 202,
-   "hours_between": 16.64,
-   "points_per_hour": 19.1,
-   "gain_since_first_seen": 318,
-   "first_seen": "2026-12-10T02:56:57Z"
+   "rank": 35,
+   "rank_change": -31,
+   "score": 723,
+   "score_gain": 231,
+   "comment_gain": 29,
+   "hours_between": 14.6,
+   "points_per_hour": 15.8,
+   "gain_since_first_seen": 231,
+   "first_seen": "2026-12-10T19:35:09Z"
   },
   {
-   "story_id": 50829167,
-   "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-   "url": "https://olo-desktop.com/",
-   "domain": "olo-desktop.com",
-   "rank": 30,
-   "rank_change": -26,
-   "score": 564,
-   "score_gain": 317,
-   "comment_gain": 140,
-   "hours_between": 16.64,
-   "points_per_hour": 19.1,
-   "gain_since_first_seen": 317,
-   "first_seen": "2026-12-10T02:56:57Z"
+   "story_id": 50836606,
+   "title": "New Danish social network Theta reaches 86k users in two days",
+   "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+   "domain": "cphpost.dk",
+   "rank": 12,
+   "rank_change": -9,
+   "score": 934,
+   "score_gain": 189,
+   "comment_gain": 68,
+   "hours_between": 14.6,
+   "points_per_hour": 12.9,
+   "gain_since_first_seen": 189,
+   "first_seen": "2026-12-10T19:35:09Z"
   },
   {
-   "story_id": 50827884,
-   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-   "domain": "theregister.com",
-   "rank": 49,
-   "rank_change": -35,
-   "score": 632,
-   "score_gain": 209,
-   "comment_gain": 116,
-   "hours_between": 16.64,
-   "points_per_hour": 12.6,
-   "gain_since_first_seen": 209,
-   "first_seen": "2026-12-10T02:56:57Z"
-  },
-  {
-   "story_id": 50822139,
-   "title": "Looks like the intelligence explosion will happen in 2027 after all",
-   "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
-   "domain": "lesswrong.com",
-   "rank": 42,
-   "rank_change": -13,
-   "score": 263,
-   "score_gain": 177,
-   "comment_gain": 342,
-   "hours_between": 16.64,
-   "points_per_hour": 10.6,
-   "gain_since_first_seen": 177,
-   "first_seen": "2026-12-10T02:56:57Z"
-  },
-  {
-   "story_id": 50831882,
-   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-   "domain": "fortiguard.com",
-   "rank": 31,
-   "rank_change": -29,
-   "score": 227,
-   "score_gain": 176,
-   "comment_gain": 46,
-   "hours_between": 16.64,
-   "points_per_hour": 10.6,
-   "gain_since_first_seen": 176,
-   "first_seen": "2026-12-10T02:56:57Z"
-  },
-  {
-   "story_id": 50831338,
-   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-   "domain": "sec.cloudapps.cisco.com",
-   "rank": 39,
-   "rank_change": -36,
-   "score": 214,
-   "score_gain": 134,
-   "comment_gain": 58,
-   "hours_between": 16.64,
-   "points_per_hour": 8.1,
-   "gain_since_first_seen": 134,
-   "first_seen": "2026-12-10T02:56:57Z"
-  },
-  {
-   "story_id": 50831582,
-   "title": "Oil Wells Hidden in Plain Sight in L.A",
-   "url": "https://lamag.com/technology/hidden-oil-wells/",
-   "domain": "lamag.com",
-   "rank": 44,
-   "rank_change": -24,
-   "score": 111,
-   "score_gain": 99,
-   "comment_gain": 46,
-   "hours_between": 16.64,
-   "points_per_hour": 6.0,
-   "gain_since_first_seen": 99,
-   "first_seen": "2026-12-10T02:56:57Z"
-  },
-  {
-   "story_id": 50808547,
-   "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
-   "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
-   "domain": "sci.news",
-   "rank": 47,
-   "rank_change": -28,
-   "score": 92,
-   "score_gain": 79,
+   "story_id": 50821619,
+   "title": "Generic drug names come from two women in Chicago (2019)",
+   "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+   "domain": "latimes.com",
+   "rank": 41,
+   "rank_change": -31,
+   "score": 278,
+   "score_gain": 103,
    "comment_gain": 39,
-   "hours_between": 16.64,
-   "points_per_hour": 4.7,
-   "gain_since_first_seen": 79,
-   "first_seen": "2026-12-10T02:56:57Z"
+   "hours_between": 14.6,
+   "points_per_hour": 7.1,
+   "gain_since_first_seen": 103,
+   "first_seen": "2026-12-10T19:35:09Z"
+  },
+  {
+   "story_id": 50838361,
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "domain": "deepmind.google",
+   "rank": 26,
+   "rank_change": -21,
+   "score": 300,
+   "score_gain": 95,
+   "comment_gain": 20,
+   "hours_between": 14.6,
+   "points_per_hour": 6.5,
+   "gain_since_first_seen": 95,
+   "first_seen": "2026-12-10T19:35:09Z"
   },
   {
    "story_id": 50814585,
    "title": "OpenWrt: Changes to the Security Support Policy",
    "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
    "domain": "lists.openwrt.org",
-   "rank": 21,
-   "rank_change": 26,
-   "score": 54,
-   "score_gain": 48,
-   "comment_gain": 15,
-   "hours_between": 44.07,
-   "points_per_hour": 1.1,
-   "gain_since_first_seen": 48,
+   "rank": 40,
+   "rank_change": -19,
+   "score": 146,
+   "score_gain": 92,
+   "comment_gain": 25,
+   "hours_between": 14.6,
+   "points_per_hour": 6.3,
+   "gain_since_first_seen": 140,
    "first_seen": "2026-12-08T23:30:40Z"
+  },
+  {
+   "story_id": 50842243,
+   "title": "CSS Wrapped 2026",
+   "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+   "domain": "developer.chrome.com",
+   "rank": 38,
+   "rank_change": -29,
+   "score": 88,
+   "score_gain": 72,
+   "comment_gain": 33,
+   "hours_between": 14.6,
+   "points_per_hour": 4.9,
+   "gain_since_first_seen": 72,
+   "first_seen": "2026-12-10T19:35:09Z"
+  },
+  {
+   "story_id": 50798046,
+   "title": "Raspberry Pi 5 sees suspend to RAM support",
+   "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+   "domain": "blog.adafruit.com",
+   "rank": 49,
+   "rank_change": -41,
+   "score": 269,
+   "score_gain": 69,
+   "comment_gain": 18,
+   "hours_between": 14.6,
+   "points_per_hour": 4.7,
+   "gain_since_first_seen": 69,
+   "first_seen": "2026-12-10T19:35:09Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50822139,
-   "ts": "2026-12-10T02:56:57Z",
-   "score": 86,
-   "rank": 29
-  },
-  {
-   "story_id": 50822139,
+   "story_id": 50836021,
    "ts": "2026-12-10T19:35:09Z",
-   "score": 263,
-   "rank": 42
+   "score": 906,
+   "rank": 6
   },
   {
-   "story_id": 50826306,
-   "ts": "2026-12-10T02:56:57Z",
-   "score": 798,
-   "rank": 1
+   "story_id": 50836021,
+   "ts": "2026-12-11T10:11:19Z",
+   "score": 1152,
+   "rank": 45
   },
   {
-   "story_id": 50826306,
+   "story_id": 50836606,
    "ts": "2026-12-10T19:35:09Z",
-   "score": 1258,
-   "rank": 37
+   "score": 745,
+   "rank": 3
   },
   {
-   "story_id": 50827884,
-   "ts": "2026-12-10T02:56:57Z",
-   "score": 423,
-   "rank": 14
+   "story_id": 50836606,
+   "ts": "2026-12-11T10:11:19Z",
+   "score": 934,
+   "rank": 12
   },
   {
-   "story_id": 50827884,
+   "story_id": 50837516,
    "ts": "2026-12-10T19:35:09Z",
-   "score": 632,
-   "rank": 49
-  },
-  {
-   "story_id": 50829167,
-   "ts": "2026-12-10T02:56:57Z",
-   "score": 247,
+   "score": 492,
    "rank": 4
   },
   {
-   "story_id": 50829167,
-   "ts": "2026-12-10T19:35:09Z",
-   "score": 564,
-   "rank": 30
+   "story_id": 50837516,
+   "ts": "2026-12-11T10:11:19Z",
+   "score": 723,
+   "rank": 35
   },
   {
-   "story_id": 50832741,
-   "ts": "2026-12-10T02:56:57Z",
-   "score": 3,
-   "rank": 11
+   "story_id": 50841026,
+   "ts": "2026-12-10T19:35:09Z",
+   "score": 231,
+   "rank": 1
   },
   {
-   "story_id": 50832741,
+   "story_id": 50841026,
+   "ts": "2026-12-11T10:11:19Z",
+   "score": 519,
+   "rank": 13
+  },
+  {
+   "story_id": 50842022,
    "ts": "2026-12-10T19:35:09Z",
-   "score": 321,
-   "rank": 34
+   "score": 196,
+   "rank": 15
+  },
+  {
+   "story_id": 50842022,
+   "ts": "2026-12-11T10:11:19Z",
+   "score": 538,
+   "rank": 33
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 38,
-   "avg_score": 222.6,
-   "median_score": 181.0
+   "stories": 39,
+   "avg_score": 221.4,
+   "median_score": 167.0
   },
   {
    "hour": 1,
-   "stories": 30,
-   "avg_score": 259.1,
-   "median_score": 211.5
+   "stories": 32,
+   "avg_score": 255.7,
+   "median_score": 208.0
   },
   {
    "hour": 2,
-   "stories": 35,
-   "avg_score": 274.1,
+   "stories": 37,
+   "avg_score": 276.7,
    "median_score": 191.0
   },
   {
@@ -435,21 +435,21 @@
   },
   {
    "hour": 4,
-   "stories": 30,
-   "avg_score": 219.1,
-   "median_score": 161.5
+   "stories": 33,
+   "avg_score": 203.3,
+   "median_score": 154.0
   },
   {
    "hour": 5,
-   "stories": 33,
-   "avg_score": 190.7,
-   "median_score": 178.0
+   "stories": 34,
+   "avg_score": 197.9,
+   "median_score": 181.0
   },
   {
    "hour": 6,
-   "stories": 24,
-   "avg_score": 243.8,
-   "median_score": 157.0
+   "stories": 26,
+   "avg_score": 230.1,
+   "median_score": 133.0
   },
   {
    "hour": 7,
@@ -459,44 +459,44 @@
   },
   {
    "hour": 8,
-   "stories": 31,
-   "avg_score": 279.4,
-   "median_score": 189.0
+   "stories": 32,
+   "avg_score": 271.1,
+   "median_score": 186.0
   },
   {
    "hour": 9,
-   "stories": 29,
-   "avg_score": 181.1,
-   "median_score": 139.0
+   "stories": 31,
+   "avg_score": 170.2,
+   "median_score": 136.0
   },
   {
    "hour": 10,
    "stories": 45,
-   "avg_score": 271.5,
+   "avg_score": 277.0,
    "median_score": 178.0
   },
   {
    "hour": 11,
-   "stories": 46,
-   "avg_score": 271.2,
-   "median_score": 139.5
+   "stories": 48,
+   "avg_score": 265.8,
+   "median_score": 134.0
   },
   {
    "hour": 12,
    "stories": 82,
-   "avg_score": 225.0,
+   "avg_score": 229.8,
    "median_score": 88.0
   },
   {
    "hour": 13,
-   "stories": 91,
-   "avg_score": 198.7,
+   "stories": 92,
+   "avg_score": 196.9,
    "median_score": 112.0
   },
   {
    "hour": 14,
-   "stories": 111,
-   "avg_score": 204.5,
+   "stories": 113,
+   "avg_score": 204.0,
    "median_score": 86.0
   },
   {
@@ -508,38 +508,38 @@
   {
    "hour": 16,
    "stories": 105,
-   "avg_score": 177.0,
-   "median_score": 68.0
+   "avg_score": 177.5,
+   "median_score": 69.0
   },
   {
    "hour": 17,
    "stories": 110,
-   "avg_score": 254.5,
+   "avg_score": 257.8,
    "median_score": 124.0
   },
   {
    "hour": 18,
-   "stories": 101,
-   "avg_score": 213.6,
-   "median_score": 106.0
+   "stories": 102,
+   "avg_score": 223.0,
+   "median_score": 108.0
   },
   {
    "hour": 19,
-   "stories": 83,
-   "avg_score": 183.4,
-   "median_score": 62.0
+   "stories": 89,
+   "avg_score": 189.8,
+   "median_score": 84.0
   },
   {
    "hour": 20,
-   "stories": 60,
-   "avg_score": 213.4,
-   "median_score": 87.0
+   "stories": 66,
+   "avg_score": 227.0,
+   "median_score": 107.5
   },
   {
    "hour": 21,
-   "stories": 69,
-   "avg_score": 228.8,
-   "median_score": 98.0
+   "stories": 70,
+   "avg_score": 226.9,
+   "median_score": 101.5
   },
   {
    "hour": 22,
@@ -549,145 +549,145 @@
   },
   {
    "hour": 23,
-   "stories": 33,
-   "avg_score": 326.8,
-   "median_score": 201.0
+   "stories": 35,
+   "avg_score": 314.2,
+   "median_score": 194.0
   }
  ],
  "keywords": [
   {
-   "word": "house",
+   "word": "open",
    "stories": 3,
-   "total_score": 179
+   "total_score": 1323
   },
   {
-   "word": "github",
-   "stories": 2,
-   "total_score": 2613
-  },
-  {
-   "word": "linux",
-   "stories": 2,
-   "total_score": 872
-  },
-  {
-   "word": "intelligence",
-   "stories": 2,
-   "total_score": 286
+   "word": "making",
+   "stories": 3,
+   "total_score": 586
   },
   {
    "word": "support",
-   "stories": 2,
-   "total_score": 254
+   "stories": 3,
+   "total_score": 427
   },
   {
-   "word": "claude",
-   "stories": 2,
-   "total_score": 190
+   "word": "data",
+   "stories": 3,
+   "total_score": 257
   },
   {
-   "word": "have",
+   "word": "don",
    "stories": 2,
-   "total_score": 188
+   "total_score": 1292
+  },
+  {
+   "word": "reaches",
+   "stories": 2,
+   "total_score": 954
+  },
+  {
+   "word": "models",
+   "stories": 2,
+   "total_score": 885
+  },
+  {
+   "word": "weight",
+   "stories": 2,
+   "total_score": 885
+  },
+  {
+   "word": "source",
+   "stories": 2,
+   "total_score": 466
+  },
+  {
+   "word": "faster",
+   "stories": 2,
+   "total_score": 371
+  },
+  {
+   "word": "games",
+   "stories": 2,
+   "total_score": 322
   },
   {
    "word": "code",
    "stories": 2,
-   "total_score": 171
+   "total_score": 287
   },
   {
-   "word": "donation",
-   "stories": 1,
-   "total_score": 2598
+   "word": "art",
+   "stories": 2,
+   "total_score": 258
   },
   {
-   "word": "fee",
-   "stories": 1,
-   "total_score": 2598
+   "word": "full",
+   "stories": 2,
+   "total_score": 225
   },
   {
-   "word": "sponsors",
-   "stories": 1,
-   "total_score": 2598
-  },
-  {
-   "word": "took",
-   "stories": 1,
-   "total_score": 2598
-  },
-  {
-   "word": "don",
-   "stories": 1,
-   "total_score": 1258
+   "word": "building",
+   "stories": 2,
+   "total_score": 144
   },
   {
    "word": "internet",
    "stories": 1,
-   "total_score": 1258
+   "total_score": 1284
   },
   {
    "word": "let",
    "stories": 1,
-   "total_score": 1258
+   "total_score": 1284
   },
   {
    "word": "locks",
    "stories": 1,
-   "total_score": 1258
+   "total_score": 1284
   },
   {
    "word": "needs",
    "stories": 1,
-   "total_score": 1258
+   "total_score": 1284
   },
   {
    "word": "nsa",
    "stories": 1,
-   "total_score": 1258
-  },
-  {
-   "word": "pick",
-   "stories": 1,
-   "total_score": 1258
-  },
-  {
-   "word": "belgium",
-   "stories": 1,
-   "total_score": 906
+   "total_score": 1284
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 11
+   "stories": 12
   },
   {
    "bucket": "50-99",
-   "stories": 13
+   "stories": 4
   },
   {
    "bucket": "100-249",
-   "stories": 15
+   "stories": 14
   },
   {
    "bucket": "250-499",
-   "stories": 5
+   "stories": 9
   },
   {
    "bucket": "500+",
-   "stories": 6
+   "stories": 11
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 130,
-   "total_score": 25347
+   "stories": 131,
+   "total_score": 25716
   },
   {
    "domain": "twitter.com",
-   "stories": 24,
-   "total_score": 5302
+   "stories": 26,
+   "total_score": 6107
   },
   {
    "domain": "nytimes.com",
@@ -701,18 +701,18 @@
   },
   {
    "domain": "youtube.com",
+   "stories": 10,
+   "total_score": 1369
+  },
+  {
+   "domain": "reuters.com",
    "stories": 9,
-   "total_score": 1260
+   "total_score": 2112
   },
   {
    "domain": "blog.google",
    "stories": 8,
-   "total_score": 3759
-  },
-  {
-   "domain": "reuters.com",
-   "stories": 8,
-   "total_score": 2042
+   "total_score": 4047
   },
   {
    "domain": "science.org",
@@ -739,9 +739,9 @@
   },
   {
    "author": "speckx",
-   "stories": 16,
-   "total_score": 1677,
-   "avg_score": 105.0
+   "stories": 17,
+   "total_score": 2090,
+   "avg_score": 123.0
   },
   {
    "author": "DeepLogin",
@@ -751,9 +751,9 @@
   },
   {
    "author": "zdw",
-   "stories": 14,
-   "total_score": 4017,
-   "avg_score": 287.0
+   "stories": 15,
+   "total_score": 4099,
+   "avg_score": 273.0
   },
   {
    "author": "gmays",
@@ -764,14 +764,14 @@
   {
    "author": "theanonymousone",
    "stories": 13,
-   "total_score": 2741,
-   "avg_score": 211.0
+   "total_score": 2972,
+   "avg_score": 229.0
   },
   {
    "author": "acossta",
    "stories": 11,
-   "total_score": 2026,
-   "avg_score": 184.0
+   "total_score": 2409,
+   "avg_score": 219.0
   },
   {
    "author": "dverlaeckt80",
@@ -984,6 +984,12 @@
    "stories": 50,
    "avg_score": 250.8,
    "rolling_7d_avg": 222.5
+  },
+  {
+   "day": "2026-12-11",
+   "stories": 50,
+   "avg_score": 279.4,
+   "rolling_7d_avg": 224.1
   }
  ]
 }
