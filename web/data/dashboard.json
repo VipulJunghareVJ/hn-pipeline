@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-12T05:49:22.159859+00:00",
-  "duration_s": 1.29,
+  "finished_at": "2026-12-13T00:00:21.026033+00:00",
+  "duration_s": 0.34,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 11971,
+  "raw_bytes": 9950,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,252 +72,225 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-12T05:49:20+00:00",
-  "oldest_story": "2026-12-06T22:56:38+00:00",
-  "newest_story": "2026-12-12T02:04:11+00:00",
-  "total_points": 13051,
-  "unique_authors": 49,
-  "days_of_history": 34,
-  "stories_in_history": 1509,
-  "runs_observed": 74,
-  "parquet_bytes": 17334
+  "snapshot_ts": "2026-12-13T00:00:20+00:00",
+  "oldest_story": "2026-12-07T15:44:50+00:00",
+  "newest_story": "2026-12-12T23:24:58+00:00",
+  "total_points": 7885,
+  "unique_authors": 50,
+  "days_of_history": 35,
+  "stories_in_history": 1556,
+  "runs_observed": 75,
+  "parquet_bytes": 16444
  },
  "top_stories": [
   {
-   "rank": 22,
-   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "domain": "impidev.substack.com",
-   "author": "theorchid",
-   "score": 1913,
-   "comment_count": 923,
-   "age_hours": 17.4,
-   "points_per_hour": 110.2
-  },
-  {
-   "rank": 1,
+   "rank": 42,
    "title": "GPT-6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "domain": "openai.com",
    "author": "sfkgtbor",
-   "score": 1292,
-   "comment_count": 725,
-   "age_hours": 10.9,
-   "points_per_hour": 119.0
+   "score": 1712,
+   "comment_count": 967,
+   "age_hours": 29.0,
+   "points_per_hour": 58.9
   },
   {
-   "rank": 34,
-   "title": "Is your son an open source AI hacker?",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "domain": "trustmebrocertificateauthority.com",
-   "author": "lxe",
-   "score": 1113,
-   "comment_count": 195,
-   "age_hours": 24.8,
-   "points_per_hour": 44.8
+   "rank": 19,
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "domain": "blog.cryptographyengineering.com",
+   "author": "matthewdgreen",
+   "score": 872,
+   "comment_count": 272,
+   "age_hours": 32.2,
+   "points_per_hour": 27.1
   },
   {
-   "rank": 31,
-   "title": "OpenFace \u2013 A permanent archive for open-source AI models",
-   "url": "https://openface.co/",
-   "domain": "openface.co",
-   "author": "RachelF",
-   "score": 941,
-   "comment_count": 180,
-   "age_hours": 20.9,
-   "points_per_hour": 45.1
+   "rank": 32,
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "domain": "danshapiro.com",
+   "author": "LatentFox",
+   "score": 698,
+   "comment_count": 198,
+   "age_hours": 17.8,
+   "points_per_hour": 39.1
   },
   {
-   "rank": 20,
-   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-   "domain": "blog.projectnightcrawler.dev",
-   "author": "g-b-r",
-   "score": 541,
-   "comment_count": 303,
-   "age_hours": 11.7,
-   "points_per_hour": 46.4
+   "rank": 18,
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "domain": "asteriskmag.com",
+   "author": "jdjxicndkso",
+   "score": 624,
+   "comment_count": 160,
+   "age_hours": 22.9,
+   "points_per_hour": 27.3
   },
   {
-   "rank": 48,
-   "title": "Compromising Global Passport, Visa and Immigration Systems",
-   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-   "domain": "eaton-works.com",
-   "author": "matteason",
-   "score": 490,
-   "comment_count": 164,
-   "age_hours": 21.5,
-   "points_per_hour": 22.8
+   "rank": 36,
+   "title": "Apple Store subscription trial sign-ups",
+   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "domain": "consumerrights.wiki",
+   "author": "DeepLogin",
+   "score": 463,
+   "comment_count": 275,
+   "age_hours": 13.8,
+   "points_per_hour": 33.6
   },
   {
-   "rank": 45,
-   "title": "DeepSeek weighs $250B IPO, filing by February",
-   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "domain": "reuters.com",
-   "author": "ftchd",
-   "score": 464,
-   "comment_count": 441,
-   "age_hours": 42.2,
-   "points_per_hour": 11.0
+   "rank": 2,
+   "title": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "domain": "github.com",
+   "author": "asdfologist",
+   "score": 454,
+   "comment_count": 442,
+   "age_hours": 5.8,
+   "points_per_hour": 78.0
   },
   {
-   "rank": 27,
-   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-   "url": "https://twitter.com/jcenters/status/2131159012800626885",
-   "domain": "twitter.com",
-   "author": "tosh",
-   "score": 409,
-   "comment_count": 295,
-   "age_hours": 13.2,
-   "points_per_hour": 30.9
+   "rank": 7,
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "domain": "openwall.com",
+   "author": "throwaway887228",
+   "score": 257,
+   "comment_count": 64,
+   "age_hours": 6.3,
+   "points_per_hour": 40.8
   },
   {
-   "rank": 13,
-   "title": "A Statement from Cryptography Researchers",
-   "url": "https://cryptography-letter.ai",
-   "domain": "cryptography-letter.ai",
-   "author": "johnwards",
-   "score": 398,
-   "comment_count": 116,
-   "age_hours": 16.6,
-   "points_per_hour": 24.0
+   "rank": 6,
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "domain": "github.com",
+   "author": "coconutrandom",
+   "score": 246,
+   "comment_count": 53,
+   "age_hours": 7.0,
+   "points_per_hour": 35.4
   },
   {
-   "rank": 50,
-   "title": "HashiCorp hasn't updated about the breach since 44 hours",
-   "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-   "domain": "twitter.com",
-   "author": "frostbyte64",
-   "score": 386,
-   "comment_count": 134,
-   "age_hours": 16.1,
-   "points_per_hour": 24.0
+   "rank": 23,
+   "title": "Show HN: Building a peer to peer \"internet\"",
+   "url": "https://github.com/plainprince/pwb",
+   "domain": "github.com",
+   "author": "plainprince",
+   "score": 205,
+   "comment_count": 120,
+   "age_hours": 13.4,
+   "points_per_hour": 15.3
+  },
+  {
+   "rank": 12,
+   "title": "Ask HN: What are your favorite niche books?",
+   "url": null,
+   "domain": null,
+   "author": "Rocka24",
+   "score": 199,
+   "comment_count": 257,
+   "age_hours": 9.7,
+   "points_per_hour": 20.5
   }
  ],
  "rising_stories": [
   {
-   "story_id": 50848787,
-   "title": "Is your son an open source AI hacker?",
-   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "domain": "trustmebrocertificateauthority.com",
-   "rank": 34,
-   "rank_change": -33,
-   "score": 1113,
-   "score_gain": 675,
-   "comment_gain": 102,
-   "hours_between": 19.63,
-   "points_per_hour": 34.4,
-   "gain_since_first_seen": 675,
-   "first_seen": "2026-12-11T10:11:19Z"
+   "story_id": 50861500,
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "domain": "asteriskmag.com",
+   "rank": 18,
+   "rank_change": -12,
+   "score": 624,
+   "score_gain": 520,
+   "comment_gain": 134,
+   "hours_between": 18.18,
+   "points_per_hour": 28.6,
+   "gain_since_first_seen": 520,
+   "first_seen": "2026-12-12T05:49:20Z"
   },
   {
-   "story_id": 50836838,
-   "title": "DeepSeek weighs $250B IPO, filing by February",
-   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "domain": "reuters.com",
-   "rank": 45,
-   "rank_change": -43,
-   "score": 464,
-   "score_gain": 394,
-   "comment_gain": 209,
-   "hours_between": 19.63,
-   "points_per_hour": 20.1,
-   "gain_since_first_seen": 394,
-   "first_seen": "2026-12-11T10:11:19Z"
+   "story_id": 50857431,
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "domain": "openai.com",
+   "rank": 42,
+   "rank_change": -41,
+   "score": 1712,
+   "score_gain": 420,
+   "comment_gain": 242,
+   "hours_between": 18.18,
+   "points_per_hour": 23.1,
+   "gain_since_first_seen": 420,
+   "first_seen": "2026-12-12T05:49:20Z"
   },
   {
-   "story_id": 50819034,
-   "title": "Tensordyne is making AI more efficient using logarithms",
-   "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-   "domain": "zach.be",
-   "rank": 41,
-   "rank_change": -22,
-   "score": 89,
-   "score_gain": 84,
-   "comment_gain": 17,
-   "hours_between": 19.63,
-   "points_per_hour": 4.3,
-   "gain_since_first_seen": 84,
-   "first_seen": "2026-12-11T10:11:19Z"
-  },
-  {
-   "story_id": 50818495,
-   "title": "CircuitPlan \u2013 paper schematics in, step-by-step breadboard guide out",
-   "url": "https://circuitplan.com/",
-   "domain": "circuitplan.com",
-   "rank": 37,
-   "rank_change": -14,
-   "score": 87,
-   "score_gain": 52,
-   "comment_gain": 16,
-   "hours_between": 19.63,
-   "points_per_hour": 2.6,
-   "gain_since_first_seen": 52,
-   "first_seen": "2026-12-11T10:11:19Z"
+   "story_id": 50861338,
+   "title": "Railway Websites: host static sites for free",
+   "url": "https://blog.railway.com/p/railway-websites",
+   "domain": "blog.railway.com",
+   "rank": 38,
+   "rank_change": -5,
+   "score": 52,
+   "score_gain": 31,
+   "comment_gain": 12,
+   "hours_between": 18.18,
+   "points_per_hour": 1.7,
+   "gain_since_first_seen": 31,
+   "first_seen": "2026-12-12T05:49:20Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50818495,
-   "ts": "2026-12-11T10:11:19Z",
-   "score": 35,
-   "rank": 23
-  },
-  {
-   "story_id": 50818495,
+   "story_id": 50857431,
    "ts": "2026-12-12T05:49:20Z",
-   "score": 87,
-   "rank": 37
-  },
-  {
-   "story_id": 50819034,
-   "ts": "2026-12-11T10:11:19Z",
-   "score": 5,
-   "rank": 19
-  },
-  {
-   "story_id": 50819034,
-   "ts": "2026-12-12T05:49:20Z",
-   "score": 89,
-   "rank": 41
-  },
-  {
-   "story_id": 50836838,
-   "ts": "2026-12-11T10:11:19Z",
-   "score": 70,
-   "rank": 2
-  },
-  {
-   "story_id": 50836838,
-   "ts": "2026-12-12T05:49:20Z",
-   "score": 464,
-   "rank": 45
-  },
-  {
-   "story_id": 50848787,
-   "ts": "2026-12-11T10:11:19Z",
-   "score": 438,
+   "score": 1292,
    "rank": 1
   },
   {
-   "story_id": 50848787,
+   "story_id": 50857431,
+   "ts": "2026-12-13T00:00:20Z",
+   "score": 1712,
+   "rank": 42
+  },
+  {
+   "story_id": 50861338,
    "ts": "2026-12-12T05:49:20Z",
-   "score": 1113,
-   "rank": 34
+   "score": 21,
+   "rank": 33
+  },
+  {
+   "story_id": 50861338,
+   "ts": "2026-12-13T00:00:20Z",
+   "score": 52,
+   "rank": 38
+  },
+  {
+   "story_id": 50861500,
+   "ts": "2026-12-12T05:49:20Z",
+   "score": 104,
+   "rank": 6
+  },
+  {
+   "story_id": 50861500,
+   "ts": "2026-12-13T00:00:20Z",
+   "score": 624,
+   "rank": 18
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
    "stories": 40,
-   "avg_score": 216.4,
+   "avg_score": 217.2,
    "median_score": 152.5
   },
   {
    "hour": 1,
-   "stories": 34,
-   "avg_score": 244.8,
-   "median_score": 201.5
+   "stories": 35,
+   "avg_score": 256.2,
+   "median_score": 208.0
   },
   {
    "hour": 2,
@@ -345,15 +318,15 @@
   },
   {
    "hour": 6,
-   "stories": 26,
-   "avg_score": 233.3,
+   "stories": 28,
+   "avg_score": 243.9,
    "median_score": 133.0
   },
   {
    "hour": 7,
-   "stories": 18,
-   "avg_score": 271.6,
-   "median_score": 151.5
+   "stories": 20,
+   "avg_score": 246.8,
+   "median_score": 141.5
   },
   {
    "hour": 8,
@@ -369,21 +342,21 @@
   },
   {
    "hour": 10,
-   "stories": 46,
-   "avg_score": 271.8,
-   "median_score": 174.0
+   "stories": 48,
+   "avg_score": 274.4,
+   "median_score": 186.0
   },
   {
    "hour": 11,
-   "stories": 48,
-   "avg_score": 274.0,
-   "median_score": 139.5
+   "stories": 49,
+   "avg_score": 268.8,
+   "median_score": 137.0
   },
   {
    "hour": 12,
-   "stories": 83,
-   "avg_score": 250.1,
-   "median_score": 90.0
+   "stories": 85,
+   "avg_score": 246.1,
+   "median_score": 86.0
   },
   {
    "hour": 13,
@@ -393,15 +366,15 @@
   },
   {
    "hour": 14,
-   "stories": 116,
-   "avg_score": 202.9,
-   "median_score": 86.5
+   "stories": 121,
+   "avg_score": 198.7,
+   "median_score": 86.0
   },
   {
    "hour": 15,
-   "stories": 130,
-   "avg_score": 162.9,
-   "median_score": 73.5
+   "stories": 133,
+   "avg_score": 166.9,
+   "median_score": 74.0
   },
   {
    "hour": 16,
@@ -411,181 +384,181 @@
   },
   {
    "hour": 17,
-   "stories": 115,
-   "avg_score": 251.3,
-   "median_score": 123.0
+   "stories": 120,
+   "avg_score": 247.6,
+   "median_score": 125.0
   },
   {
    "hour": 18,
-   "stories": 108,
-   "avg_score": 235.3,
-   "median_score": 117.5
+   "stories": 111,
+   "avg_score": 237.3,
+   "median_score": 113.0
   },
   {
    "hour": 19,
-   "stories": 91,
-   "avg_score": 187.8,
-   "median_score": 84.0
+   "stories": 95,
+   "avg_score": 181.0,
+   "median_score": 68.0
   },
   {
    "hour": 20,
-   "stories": 68,
-   "avg_score": 226.1,
-   "median_score": 107.5
+   "stories": 74,
+   "avg_score": 209.5,
+   "median_score": 87.0
   },
   {
    "hour": 21,
-   "stories": 74,
-   "avg_score": 228.6,
-   "median_score": 109.0
+   "stories": 79,
+   "avg_score": 219.9,
+   "median_score": 105.0
   },
   {
    "hour": 22,
-   "stories": 56,
-   "avg_score": 185.4,
-   "median_score": 122.5
+   "stories": 61,
+   "avg_score": 172.8,
+   "median_score": 112.0
   },
   {
    "hour": 23,
-   "stories": 38,
-   "avg_score": 296.8,
+   "stories": 39,
+   "avg_score": 289.5,
    "median_score": 194.0
   }
  ],
  "keywords": [
   {
+   "word": "pdf",
+   "stories": 4,
+   "total_score": 589
+  },
+  {
+   "word": "openai",
+   "stories": 3,
+   "total_score": 211
+  },
+  {
+   "word": "apple",
+   "stories": 2,
+   "total_score": 555
+  },
+  {
+   "word": "conjecture",
+   "stories": 2,
+   "total_score": 554
+  },
+  {
+   "word": "building",
+   "stories": 2,
+   "total_score": 215
+  },
+  {
+   "word": "home",
+   "stories": 2,
+   "total_score": 150
+  },
+  {
+   "word": "proof",
+   "stories": 2,
+   "total_score": 137
+  },
+  {
+   "word": "old",
+   "stories": 2,
+   "total_score": 93
+  },
+  {
    "word": "open",
-   "stories": 5,
-   "total_score": 4045
+   "stories": 2,
+   "total_score": 90
   },
   {
-   "word": "source",
+   "word": "major",
    "stories": 2,
-   "total_score": 2054
+   "total_score": 84
   },
   {
-   "word": "astra",
+   "word": "ipad",
    "stories": 2,
-   "total_score": 1639
-  },
-  {
-   "word": "gpt",
-   "stories": 2,
-   "total_score": 1639
-  },
-  {
-   "word": "hashicorp",
-   "stories": 2,
-   "total_score": 767
-  },
-  {
-   "word": "claude",
-   "stories": 2,
-   "total_score": 756
-  },
-  {
-   "word": "books",
-   "stories": 2,
-   "total_score": 580
-  },
-  {
-   "word": "down",
-   "stories": 2,
-   "total_score": 567
-  },
-  {
-   "word": "since",
-   "stories": 2,
-   "total_score": 423
-  },
-  {
-   "word": "learning",
-   "stories": 2,
-   "total_score": 365
-  },
-  {
-   "word": "back",
-   "stories": 2,
-   "total_score": 289
-  },
-  {
-   "word": "kind",
-   "stories": 2,
-   "total_score": 285
-  },
-  {
-   "word": "built",
-   "stories": 2,
-   "total_score": 236
-  },
-  {
-   "word": "number",
-   "stories": 2,
-   "total_score": 233
+   "total_score": 77
   },
   {
    "word": "lean",
    "stories": 2,
-   "total_score": 199
+   "total_score": 48
+  },
+  {
+   "word": "stop",
+   "stories": 1,
+   "total_score": 1744
+  },
+  {
+   "word": "astra",
+   "stories": 1,
+   "total_score": 1712
+  },
+  {
+   "word": "gpt",
+   "stories": 1,
+   "total_score": 1712
   },
   {
    "word": "act",
    "stories": 1,
-   "total_score": 1913
+   "total_score": 872
   },
   {
-   "word": "amodei",
+   "word": "csam",
    "stories": 1,
-   "total_score": 1913
+   "total_score": 872
   },
   {
-   "word": "dario",
+   "word": "point",
    "stories": 1,
-   "total_score": 1913
+   "total_score": 698
   },
   {
-   "word": "destroy",
+   "word": "prove",
    "stories": 1,
-   "total_score": 1913
+   "total_score": 698
   },
   {
-   "word": "llms",
+   "word": "research",
    "stories": 1,
-   "total_score": 1913
+   "total_score": 698
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 10
+   "stories": 20
   },
   {
    "bucket": "50-99",
-   "stories": 11
-  },
-  {
-   "bucket": "100-249",
    "stories": 14
   },
   {
+   "bucket": "100-249",
+   "stories": 9
+  },
+  {
    "bucket": "250-499",
-   "stories": 10
+   "stories": 3
   },
   {
    "bucket": "500+",
-   "stories": 5
+   "stories": 4
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 134,
-   "total_score": 26140
+   "stories": 145,
+   "total_score": 27421
   },
   {
    "domain": "twitter.com",
-   "stories": 29,
-   "total_score": 7283
+   "stories": 30,
+   "total_score": 7301
   },
   {
    "domain": "nytimes.com",
@@ -615,7 +588,7 @@
   {
    "domain": "openai.com",
    "stories": 7,
-   "total_score": 4055
+   "total_score": 4475
   },
   {
    "domain": "science.org",
@@ -637,15 +610,15 @@
   },
   {
    "author": "speckx",
-   "stories": 17,
-   "total_score": 2090,
-   "avg_score": 123.0
+   "stories": 18,
+   "total_score": 2104,
+   "avg_score": 117.0
   },
   {
    "author": "DeepLogin",
-   "stories": 15,
-   "total_score": 6063,
-   "avg_score": 404.0
+   "stories": 16,
+   "total_score": 6526,
+   "avg_score": 408.0
   },
   {
    "author": "zdw",
@@ -672,16 +645,16 @@
    "avg_score": 208.0
   },
   {
+   "author": "tosh",
+   "stories": 12,
+   "total_score": 2114,
+   "avg_score": 176.0
+  },
+  {
    "author": "rbanffy",
    "stories": 12,
    "total_score": 988,
    "avg_score": 82.0
-  },
-  {
-   "author": "tosh",
-   "stories": 11,
-   "total_score": 2104,
-   "avg_score": 191.0
   },
   {
    "author": "dverlaeckt80",
@@ -894,6 +867,12 @@
    "stories": 50,
    "avg_score": 261.0,
    "rolling_7d_avg": 237.5
+  },
+  {
+   "day": "2026-12-13",
+   "stories": 50,
+   "avg_score": 157.7,
+   "rolling_7d_avg": 231.5
   }
  ]
 }
