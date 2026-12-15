@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-14T06:24:11.027276+00:00",
-  "duration_s": 0.42,
+  "finished_at": "2026-12-15T04:59:58.085608+00:00",
+  "duration_s": 0.39,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 12586,
+  "raw_bytes": 13250,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,309 +72,142 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-14T06:24:10+00:00",
-  "oldest_story": "2026-12-06T21:47:15+00:00",
-  "newest_story": "2026-12-14T06:06:12+00:00",
-  "total_points": 9716,
-  "unique_authors": 50,
-  "days_of_history": 36,
-  "stories_in_history": 1600,
-  "runs_observed": 77,
-  "parquet_bytes": 15419
+  "snapshot_ts": "2026-12-15T04:59:57+00:00",
+  "oldest_story": "2026-12-11T11:01:21+00:00",
+  "newest_story": "2026-12-15T01:44:10+00:00",
+  "total_points": 12751,
+  "unique_authors": 49,
+  "days_of_history": 37,
+  "stories_in_history": 1650,
+  "runs_observed": 78,
+  "parquet_bytes": 17553
  },
  "top_stories": [
   {
-   "rank": 38,
-   "title": "How Diplomats See the World",
-   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-   "domain": "asteriskmag.com",
-   "author": "jdjxicndkso",
-   "score": 910,
-   "comment_count": 208,
-   "age_hours": 53.3,
-   "points_per_hour": 17.1
+   "rank": 3,
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "domain": "api-docs.deepseek.com",
+   "author": "dares2573",
+   "score": 1985,
+   "comment_count": 859,
+   "age_hours": 16.3,
+   "points_per_hour": 121.6
   },
   {
    "rank": 41,
-   "title": "Ask HN: What are you optimistic about?",
-   "url": null,
-   "domain": null,
-   "author": "joddystreet",
-   "score": 638,
-   "comment_count": 1225,
-   "age_hours": 26.1,
-   "points_per_hour": 24.4
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "domain": "tadhglewis.dev",
+   "author": "tadhglewis",
+   "score": 1682,
+   "comment_count": 263,
+   "age_hours": 17.1,
+   "points_per_hour": 98.2
+  },
+  {
+   "rank": 2,
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "domain": "openai.com",
+   "author": "amima",
+   "score": 1220,
+   "comment_count": 1081,
+   "age_hours": 10.0,
+   "points_per_hour": 122.6
   },
   {
    "rank": 20,
-   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "domain": "mlq.ai",
-   "author": "xnx",
-   "score": 527,
-   "comment_count": 180,
-   "age_hours": 33.1,
-   "points_per_hour": 15.9
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
+   "domain": "arm.jonpalmisc.com",
+   "author": "tech234a",
+   "score": 749,
+   "comment_count": 88,
+   "age_hours": 10.5,
+   "points_per_hour": 71.2
   },
   {
-   "rank": 15,
-   "title": "First steps on a new server",
-   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-   "domain": "david.alvarezrosa.com",
-   "author": "dalvrosa",
-   "score": 470,
-   "comment_count": 222,
-   "age_hours": 15.9,
-   "points_per_hour": 29.5
+   "rank": 13,
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "url": "https://status.hashicorp.com",
+   "domain": "status.hashicorp.com",
+   "author": "Atreiden",
+   "score": 595,
+   "comment_count": 368,
+   "age_hours": 16.0,
+   "points_per_hour": 37.2
   },
   {
-   "rank": 4,
-   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-   "url": "https://gravitylinux.org/blog/m4-release/",
-   "domain": "gravitylinux.org",
-   "author": "ADevWithAnIdea",
-   "score": 456,
-   "comment_count": 205,
+   "rank": 44,
+   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "domain": "github.com",
+   "author": "paulgdp",
+   "score": 521,
+   "comment_count": 215,
+   "age_hours": 18.3,
+   "points_per_hour": 28.4
+  },
+  {
+   "rank": 10,
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "domain": "gemini.google",
+   "author": "asdfologist",
+   "score": 471,
+   "comment_count": 232,
+   "age_hours": 11.8,
+   "points_per_hour": 39.9
+  },
+  {
+   "rank": 37,
+   "title": "Tell Congress: No ID Checks for Open Models",
+   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+   "domain": "osaidefense.org",
+   "author": "bilsbie",
+   "score": 461,
+   "comment_count": 94,
+   "age_hours": 12.5,
+   "points_per_hour": 37.0
+  },
+  {
+   "rank": 11,
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
+   "domain": "ethanmarcotte.com",
+   "author": "mikhael",
+   "score": 374,
+   "comment_count": 131,
    "age_hours": 10.7,
-   "points_per_hour": 42.5
+   "points_per_hour": 34.8
   },
   {
-   "rank": 30,
-   "title": "Disappearing White Christmas",
-   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-   "domain": "adriankrebs.ch",
-   "author": "hubraumhugo",
-   "score": 427,
-   "comment_count": 236,
-   "age_hours": 19.8,
-   "points_per_hour": 21.5
-  },
-  {
-   "rank": 31,
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "domain": "sid.ai",
-   "author": "theanonymousone",
-   "score": 398,
-   "comment_count": 254,
-   "age_hours": 11.3,
-   "points_per_hour": 35.2
-  },
-  {
-   "rank": 45,
-   "title": "Apple's password reset was offline with error 503",
-   "url": "https://iforgot.apple.com/",
-   "domain": "iforgot.apple.com",
-   "author": "sandebert",
-   "score": 376,
-   "comment_count": 225,
-   "age_hours": 17.8,
-   "points_per_hour": 21.1
-  },
-  {
-   "rank": 35,
-   "title": "Memory safe C and C++, checked at compile time",
-   "url": "https://safe-c-project.github.io/",
-   "domain": "safe-c-project.github.io",
-   "author": "rurban",
-   "score": 343,
-   "comment_count": 245,
-   "age_hours": 25.0,
-   "points_per_hour": 13.7
-  },
-  {
-   "rank": 19,
-   "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
-   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-   "domain": "quesma.com",
-   "author": "kotrys_bartas",
-   "score": 336,
-   "comment_count": 149,
-   "age_hours": 16.2,
-   "points_per_hour": 20.8
+   "rank": 1,
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "domain": "simonwillison.net",
+   "author": "bigwheels",
+   "score": 324,
+   "comment_count": 147,
+   "age_hours": 4.3,
+   "points_per_hour": 75.3
   }
  ],
- "rising_stories": [
-  {
-   "story_id": 50872798,
-   "title": "Ask HN: What are you optimistic about?",
-   "url": null,
-   "domain": null,
-   "rank": 41,
-   "rank_change": -40,
-   "score": 638,
-   "score_gain": 376,
-   "comment_gain": 695,
-   "hours_between": 17.09,
-   "points_per_hour": 22.0,
-   "gain_since_first_seen": 376,
-   "first_seen": "2026-12-13T13:18:44Z"
-  },
-  {
-   "story_id": 50874752,
-   "title": "Disappearing White Christmas",
-   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-   "domain": "adriankrebs.ch",
-   "rank": 30,
-   "rank_change": -28,
-   "score": 427,
-   "score_gain": 369,
-   "comment_gain": 205,
-   "hours_between": 17.09,
-   "points_per_hour": 21.6,
-   "gain_since_first_seen": 369,
-   "first_seen": "2026-12-13T13:18:44Z"
-  },
-  {
-   "story_id": 50875205,
-   "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
-   "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-   "domain": "kaust.edu.sa",
-   "rank": 32,
-   "rank_change": -27,
-   "score": 288,
-   "score_gain": 260,
-   "comment_gain": 111,
-   "hours_between": 17.09,
-   "points_per_hour": 15.2,
-   "gain_since_first_seen": 260,
-   "first_seen": "2026-12-13T13:18:44Z"
-  },
-  {
-   "story_id": 50872677,
-   "title": "Opus and Sonnet keep breaking written rules in skills",
-   "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-   "domain": "ajaychavda.com",
-   "rank": 21,
-   "rank_change": 16,
-   "score": 161,
-   "score_gain": 131,
-   "comment_gain": 94,
-   "hours_between": 17.09,
-   "points_per_hour": 7.7,
-   "gain_since_first_seen": 131,
-   "first_seen": "2026-12-13T13:18:44Z"
-  },
-  {
-   "story_id": 50873078,
-   "title": "Memory safe C and C++, checked at compile time",
-   "url": "https://safe-c-project.github.io/",
-   "domain": "safe-c-project.github.io",
-   "rank": 35,
-   "rank_change": -32,
-   "score": 343,
-   "score_gain": 122,
-   "comment_gain": 127,
-   "hours_between": 17.09,
-   "points_per_hour": 7.1,
-   "gain_since_first_seen": 122,
-   "first_seen": "2026-12-13T13:18:44Z"
-  },
-  {
-   "story_id": 50861500,
-   "title": "How Diplomats See the World",
-   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-   "domain": "asteriskmag.com",
-   "rank": 38,
-   "rank_change": -18,
-   "score": 910,
-   "score_gain": 119,
-   "comment_gain": 16,
-   "hours_between": 17.09,
-   "points_per_hour": 7.0,
-   "gain_since_first_seen": 806,
-   "first_seen": "2026-12-12T05:49:20Z"
-  },
-  {
-   "story_id": 50871407,
-   "title": "Installing PWA just became way easier",
-   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-   "domain": "blogs.windows.com",
-   "rank": 47,
-   "rank_change": -35,
-   "score": 322,
-   "score_gain": 96,
-   "comment_gain": 101,
-   "hours_between": 17.09,
-   "points_per_hour": 5.6,
-   "gain_since_first_seen": 96,
-   "first_seen": "2026-12-13T13:18:44Z"
-  }
- ],
- "score_trajectories": [
-  {
-   "story_id": 50872677,
-   "ts": "2026-12-13T13:18:44Z",
-   "score": 30,
-   "rank": 37
-  },
-  {
-   "story_id": 50872677,
-   "ts": "2026-12-14T06:24:10Z",
-   "score": 161,
-   "rank": 21
-  },
-  {
-   "story_id": 50872798,
-   "ts": "2026-12-13T13:18:44Z",
-   "score": 262,
-   "rank": 1
-  },
-  {
-   "story_id": 50872798,
-   "ts": "2026-12-14T06:24:10Z",
-   "score": 638,
-   "rank": 41
-  },
-  {
-   "story_id": 50873078,
-   "ts": "2026-12-13T13:18:44Z",
-   "score": 221,
-   "rank": 3
-  },
-  {
-   "story_id": 50873078,
-   "ts": "2026-12-14T06:24:10Z",
-   "score": 343,
-   "rank": 35
-  },
-  {
-   "story_id": 50874752,
-   "ts": "2026-12-13T13:18:44Z",
-   "score": 58,
-   "rank": 2
-  },
-  {
-   "story_id": 50874752,
-   "ts": "2026-12-14T06:24:10Z",
-   "score": 427,
-   "rank": 30
-  },
-  {
-   "story_id": 50875205,
-   "ts": "2026-12-13T13:18:44Z",
-   "score": 28,
-   "rank": 5
-  },
-  {
-   "story_id": 50875205,
-   "ts": "2026-12-14T06:24:10Z",
-   "score": 288,
-   "rank": 32
-  }
- ],
+ "rising_stories": [],
+ "score_trajectories": [],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 46,
-   "avg_score": 203.4,
-   "median_score": 137.0
+   "stories": 50,
+   "avg_score": 195.7,
+   "median_score": 135.5
   },
   {
    "hour": 1,
-   "stories": 39,
-   "avg_score": 257.2,
-   "median_score": 208.0
+   "stories": 43,
+   "avg_score": 236.5,
+   "median_score": 195.0
   },
   {
    "hour": 2,
@@ -384,9 +217,9 @@
   },
   {
    "hour": 3,
-   "stories": 49,
-   "avg_score": 193.1,
-   "median_score": 141.0
+   "stories": 50,
+   "avg_score": 189.7,
+   "median_score": 133.5
   },
   {
    "hour": 4,
@@ -396,15 +229,15 @@
   },
   {
    "hour": 5,
-   "stories": 41,
-   "avg_score": 191.5,
-   "median_score": 150.0
+   "stories": 42,
+   "avg_score": 187.2,
+   "median_score": 147.5
   },
   {
    "hour": 6,
-   "stories": 30,
-   "avg_score": 232.2,
-   "median_score": 126.5
+   "stories": 31,
+   "avg_score": 227.6,
+   "median_score": 126.0
   },
   {
    "hour": 7,
@@ -426,81 +259,81 @@
   },
   {
    "hour": 10,
-   "stories": 47,
-   "avg_score": 275.1,
-   "median_score": 178.0
+   "stories": 48,
+   "avg_score": 280.3,
+   "median_score": 186.0
   },
   {
    "hour": 11,
-   "stories": 50,
-   "avg_score": 271.6,
+   "stories": 52,
+   "avg_score": 294.1,
    "median_score": 140.5
   },
   {
    "hour": 12,
-   "stories": 85,
-   "avg_score": 250.7,
-   "median_score": 90.0
+   "stories": 87,
+   "avg_score": 274.6,
+   "median_score": 95.0
   },
   {
    "hour": 13,
-   "stories": 96,
-   "avg_score": 200.9,
-   "median_score": 116.5
+   "stories": 99,
+   "avg_score": 198.0,
+   "median_score": 117.0
   },
   {
    "hour": 14,
-   "stories": 123,
+   "stories": 124,
    "avg_score": 205.5,
-   "median_score": 92.0
+   "median_score": 94.0
   },
   {
    "hour": 15,
-   "stories": 136,
-   "avg_score": 162.6,
-   "median_score": 78.0
+   "stories": 142,
+   "avg_score": 161.2,
+   "median_score": 84.0
   },
   {
    "hour": 16,
-   "stories": 108,
-   "avg_score": 177.5,
-   "median_score": 71.5
+   "stories": 112,
+   "avg_score": 178.3,
+   "median_score": 75.5
   },
   {
    "hour": 17,
-   "stories": 120,
-   "avg_score": 249.8,
+   "stories": 126,
+   "avg_score": 246.0,
    "median_score": 124.0
   },
   {
    "hour": 18,
-   "stories": 115,
-   "avg_score": 235.1,
-   "median_score": 113.0
+   "stories": 121,
+   "avg_score": 238.2,
+   "median_score": 122.0
   },
   {
    "hour": 19,
-   "stories": 98,
-   "avg_score": 189.7,
-   "median_score": 85.5
+   "stories": 101,
+   "avg_score": 201.1,
+   "median_score": 86.0
   },
   {
    "hour": 20,
-   "stories": 71,
-   "avg_score": 224.6,
-   "median_score": 109.0
+   "stories": 73,
+   "avg_score": 223.6,
+   "median_score": 110.0
   },
   {
    "hour": 21,
-   "stories": 83,
-   "avg_score": 221.8,
+   "stories": 85,
+   "avg_score": 218.8,
    "median_score": 108.0
   },
   {
    "hour": 22,
-   "stories": 59,
-   "avg_score": 185.8,
-   "median_score": 122.0
+   "stories": 60,
+   "avg_score": 183.4,
+   "median_score": 118.0
   },
   {
    "hour": 23,
@@ -513,108 +346,108 @@
   {
    "word": "open",
    "stories": 4,
-   "total_score": 951
+   "total_score": 2389
   },
   {
-   "word": "whatsapp",
+   "word": "agent",
    "stories": 3,
-   "total_score": 35
+   "total_score": 716
   },
   {
-   "word": "down",
+   "word": "models",
    "stories": 3,
-   "total_score": 29
+   "total_score": 631
   },
   {
-   "word": "instagram",
-   "stories": 3,
-   "total_score": 29
-  },
-  {
-   "word": "world",
+   "word": "still",
    "stories": 2,
-   "total_score": 1246
+   "total_score": 2277
   },
   {
-   "word": "losing",
+   "word": "deepseek",
    "stories": 2,
-   "total_score": 344
+   "total_score": 2156
+  },
+  {
+   "word": "flash",
+   "stories": 2,
+   "total_score": 2156
+  },
+  {
+   "word": "v4.1",
+   "stories": 2,
+   "total_score": 2156
   },
   {
    "word": "source",
    "stories": 2,
-   "total_score": 332
+   "total_score": 1859
   },
   {
-   "word": "rust",
+   "word": "permission",
    "stories": 2,
-   "total_score": 243
+   "total_score": 771
   },
   {
-   "word": "rules",
+   "word": "after",
    "stories": 2,
-   "total_score": 218
+   "total_score": 766
   },
   {
-   "word": "guide",
+   "word": "without",
    "stories": 2,
-   "total_score": 175
+   "total_score": 85
   },
   {
-   "word": "modern",
+   "word": "through",
    "stories": 2,
-   "total_score": 143
+   "total_score": 66
   },
   {
-   "word": "lisp",
-   "stories": 2,
-   "total_score": 131
-  },
-  {
-   "word": "chip",
-   "stories": 2,
-   "total_score": 120
-  },
-  {
-   "word": "tiny",
-   "stories": 2,
-   "total_score": 120
-  },
-  {
-   "word": "users",
-   "stories": 2,
-   "total_score": 35
-  },
-  {
-   "word": "meta",
-   "stories": 2,
-   "total_score": 20
-  },
-  {
-   "word": "linux",
+   "word": "devs",
    "stories": 1,
-   "total_score": 912
+   "total_score": 1682
   },
   {
-   "word": "diplomats",
+   "word": "dollars",
    "stories": 1,
-   "total_score": 910
+   "total_score": 1682
   },
   {
-   "word": "see",
+   "word": "github",
    "stories": 1,
-   "total_score": 910
+   "total_score": 1682
   },
   {
-   "word": "optimistic",
+   "word": "paying",
    "stories": 1,
-   "total_score": 638
+   "total_score": 1682
+  },
+  {
+   "word": "sponsors",
+   "stories": 1,
+   "total_score": 1682
+  },
+  {
+   "word": "thousands",
+   "stories": 1,
+   "total_score": 1682
+  },
+  {
+   "word": "skydive",
+   "stories": 1,
+   "total_score": 1220
+  },
+  {
+   "word": "arm",
+   "stories": 1,
+   "total_score": 749
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 15
+   "stories": 14
   },
   {
    "bucket": "50-99",
@@ -622,27 +455,27 @@
   },
   {
    "bucket": "100-249",
-   "stories": 11
+   "stories": 16
   },
   {
    "bucket": "250-499",
-   "stories": 14
+   "stories": 7
   },
   {
    "bucket": "500+",
-   "stories": 3
+   "stories": 6
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 146,
-   "total_score": 28297
+   "stories": 150,
+   "total_score": 29443
   },
   {
    "domain": "twitter.com",
-   "stories": 29,
-   "total_score": 7283
+   "stories": 31,
+   "total_score": 7439
   },
   {
    "domain": "nytimes.com",
@@ -671,13 +504,13 @@
   },
   {
    "domain": "openai.com",
-   "stories": 7,
-   "total_score": 4494
+   "stories": 8,
+   "total_score": 5714
   },
   {
    "domain": "science.org",
-   "stories": 7,
-   "total_score": 2448
+   "stories": 8,
+   "total_score": 2479
   },
   {
    "domain": "theguardian.com",
@@ -688,15 +521,21 @@
  "top_authors": [
   {
    "author": "surprisetalk",
-   "stories": 19,
-   "total_score": 3059,
-   "avg_score": 161.0
+   "stories": 20,
+   "total_score": 3160,
+   "avg_score": 158.0
   },
   {
    "author": "speckx",
    "stories": 17,
    "total_score": 2090,
    "avg_score": 123.0
+  },
+  {
+   "author": "gmays",
+   "stories": 16,
+   "total_score": 2301,
+   "avg_score": 144.0
   },
   {
    "author": "DeepLogin",
@@ -711,16 +550,22 @@
    "avg_score": 273.0
   },
   {
-   "author": "gmays",
+   "author": "theanonymousone",
    "stories": 15,
-   "total_score": 2188,
-   "avg_score": 146.0
+   "total_score": 3401,
+   "avg_score": 227.0
   },
   {
-   "author": "theanonymousone",
-   "stories": 14,
-   "total_score": 3370,
-   "avg_score": 241.0
+   "author": "dverlaeckt80",
+   "stories": 13,
+   "total_score": 1509,
+   "avg_score": 116.0
+  },
+  {
+   "author": "rbanffy",
+   "stories": 13,
+   "total_score": 1136,
+   "avg_score": 87.0
   },
   {
    "author": "acossta",
@@ -733,18 +578,6 @@
    "stories": 12,
    "total_score": 2206,
    "avg_score": 184.0
-  },
-  {
-   "author": "dverlaeckt80",
-   "stories": 12,
-   "total_score": 1457,
-   "avg_score": 121.0
-  },
-  {
-   "author": "rbanffy",
-   "stories": 12,
-   "total_score": 988,
-   "avg_score": 82.0
   }
  ],
  "daily_trend": [
@@ -963,6 +796,12 @@
    "stories": 50,
    "avg_score": 194.3,
    "rolling_7d_avg": 239.4
+  },
+  {
+   "day": "2026-12-15",
+   "stories": 50,
+   "avg_score": 255.0,
+   "rolling_7d_avg": 245.2
   }
  ]
 }
