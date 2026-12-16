@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-15T04:59:58.085608+00:00",
-  "duration_s": 0.39,
+  "finished_at": "2026-12-16T03:42:00.705455+00:00",
+  "duration_s": 0.45,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 13250,
+  "raw_bytes": 13404,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,154 +72,210 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-15T04:59:57+00:00",
-  "oldest_story": "2026-12-11T11:01:21+00:00",
-  "newest_story": "2026-12-15T01:44:10+00:00",
-  "total_points": 12751,
+  "snapshot_ts": "2026-12-16T03:42:00+00:00",
+  "oldest_story": "2026-12-11T19:00:05+00:00",
+  "newest_story": "2026-12-16T03:26:39+00:00",
+  "total_points": 11901,
   "unique_authors": 49,
-  "days_of_history": 37,
-  "stories_in_history": 1650,
-  "runs_observed": 78,
-  "parquet_bytes": 17553
+  "days_of_history": 38,
+  "stories_in_history": 1698,
+  "runs_observed": 79,
+  "parquet_bytes": 18086
  },
  "top_stories": [
   {
-   "rank": 3,
+   "rank": 49,
    "title": "DeepSeek-v4.1-Flash-1214",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
    "domain": "api-docs.deepseek.com",
    "author": "dares2573",
-   "score": 1985,
-   "comment_count": 859,
-   "age_hours": 16.3,
-   "points_per_hour": 121.6
-  },
-  {
-   "rank": 41,
-   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "domain": "tadhglewis.dev",
-   "author": "tadhglewis",
-   "score": 1682,
-   "comment_count": 263,
-   "age_hours": 17.1,
-   "points_per_hour": 98.2
+   "score": 2329,
+   "comment_count": 998,
+   "age_hours": 39.0,
+   "points_per_hour": 59.7
   },
   {
    "rank": 2,
-   "title": "Skydive",
-   "url": "https://openai.com/index/meet-skydive/",
-   "domain": "openai.com",
-   "author": "amima",
-   "score": 1220,
-   "comment_count": 1081,
-   "age_hours": 10.0,
-   "points_per_hour": 122.6
-  },
-  {
-   "rank": 20,
-   "title": "Permission received from Arm to keep running this site",
-   "url": "https://arm.jonpalmisc.com/?date=20261214",
-   "domain": "arm.jonpalmisc.com",
-   "author": "tech234a",
-   "score": 749,
-   "comment_count": 88,
-   "age_hours": 10.5,
-   "points_per_hour": 71.2
-  },
-  {
-   "rank": 13,
-   "title": "HashiCorp HCP Terraform is still down after the weekend",
-   "url": "https://status.hashicorp.com",
-   "domain": "status.hashicorp.com",
-   "author": "Atreiden",
-   "score": 595,
-   "comment_count": 368,
-   "age_hours": 16.0,
-   "points_per_hour": 37.2
-  },
-  {
-   "rank": 44,
-   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
    "domain": "github.com",
-   "author": "paulgdp",
-   "score": 521,
-   "comment_count": 215,
-   "age_hours": 18.3,
-   "points_per_hour": 28.4
+   "author": "edent",
+   "score": 1874,
+   "comment_count": 960,
+   "age_hours": 11.6,
+   "points_per_hour": 161.0
   },
   {
-   "rank": 10,
-   "title": "Gemini Agent",
-   "url": "https://gemini.google/overview/agent/",
-   "domain": "gemini.google",
-   "author": "asdfologist",
-   "score": 471,
-   "comment_count": 232,
-   "age_hours": 11.8,
-   "points_per_hour": 39.9
-  },
-  {
-   "rank": 37,
-   "title": "Tell Congress: No ID Checks for Open Models",
-   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-   "domain": "osaidefense.org",
-   "author": "bilsbie",
-   "score": 461,
-   "comment_count": 94,
-   "age_hours": 12.5,
-   "points_per_hour": 37.0
-  },
-  {
-   "rank": 11,
-   "title": "No home",
-   "url": "https://ethanmarcotte.com/wrote/no-home/",
-   "domain": "ethanmarcotte.com",
-   "author": "mikhael",
-   "score": 374,
-   "comment_count": 131,
-   "age_hours": 10.7,
-   "points_per_hour": 34.8
-  },
-  {
-   "rank": 1,
+   "rank": 45,
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
    "domain": "simonwillison.net",
    "author": "bigwheels",
-   "score": 324,
-   "comment_count": 147,
-   "age_hours": 4.3,
-   "points_per_hour": 75.3
+   "score": 906,
+   "comment_count": 433,
+   "age_hours": 27.0,
+   "points_per_hour": 33.6
+  },
+  {
+   "rank": 4,
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "domain": "blog.comma.ai",
+   "author": "aghuang",
+   "score": 646,
+   "comment_count": 248,
+   "age_hours": 8.5,
+   "points_per_hour": 76.4
+  },
+  {
+   "rank": 36,
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": null,
+   "domain": null,
+   "author": "akapadia4",
+   "score": 584,
+   "comment_count": 425,
+   "age_hours": 12.3,
+   "points_per_hour": 47.6
+  },
+  {
+   "rank": 33,
+   "title": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "domain": "jonathannen.com",
+   "author": "goatley",
+   "score": 541,
+   "comment_count": 355,
+   "age_hours": 16.1,
+   "points_per_hour": 33.6
+  },
+  {
+   "rank": 7,
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "domain": "openintelligence.foundation",
+   "author": "blueSky1989",
+   "score": 417,
+   "comment_count": 192,
+   "age_hours": 3.1,
+   "points_per_hour": 135.2
+  },
+  {
+   "rank": 12,
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "domain": "go.dev",
+   "author": "technics256",
+   "score": 354,
+   "comment_count": 121,
+   "age_hours": 12.8,
+   "points_per_hour": 27.6
+  },
+  {
+   "rank": 3,
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "domain": "health100.com",
+   "author": "sklargh",
+   "score": 345,
+   "comment_count": 100,
+   "age_hours": 6.9,
+   "points_per_hour": 50.1
+  },
+  {
+   "rank": 1,
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "domain": "youtube.com",
+   "author": "zdw",
+   "score": 277,
+   "comment_count": 53,
+   "age_hours": 3.3,
+   "points_per_hour": 85.2
   }
  ],
- "rising_stories": [],
- "score_trajectories": [],
+ "rising_stories": [
+  {
+   "story_id": 50899404,
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "domain": "simonwillison.net",
+   "rank": 45,
+   "rank_change": -44,
+   "score": 906,
+   "score_gain": 582,
+   "comment_gain": 286,
+   "hours_between": 22.7,
+   "points_per_hour": 25.6,
+   "gain_since_first_seen": 582,
+   "first_seen": "2026-12-15T04:59:57Z"
+  },
+  {
+   "story_id": 50889013,
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "domain": "api-docs.deepseek.com",
+   "rank": 49,
+   "rank_change": -46,
+   "score": 2329,
+   "score_gain": 344,
+   "comment_gain": 139,
+   "hours_between": 22.7,
+   "points_per_hour": 15.2,
+   "gain_since_first_seen": 344,
+   "first_seen": "2026-12-15T04:59:57Z"
+  }
+ ],
+ "score_trajectories": [
+  {
+   "story_id": 50889013,
+   "ts": "2026-12-15T04:59:57Z",
+   "score": 1985,
+   "rank": 3
+  },
+  {
+   "story_id": 50889013,
+   "ts": "2026-12-16T03:42:00Z",
+   "score": 2329,
+   "rank": 49
+  },
+  {
+   "story_id": 50899404,
+   "ts": "2026-12-15T04:59:57Z",
+   "score": 324,
+   "rank": 1
+  },
+  {
+   "story_id": 50899404,
+   "ts": "2026-12-16T03:42:00Z",
+   "score": 906,
+   "rank": 45
+  }
+ ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 50,
-   "avg_score": 195.7,
+   "stories": 54,
+   "avg_score": 207.3,
    "median_score": 135.5
   },
   {
    "hour": 1,
-   "stories": 43,
-   "avg_score": 236.5,
-   "median_score": 195.0
+   "stories": 46,
+   "avg_score": 226.0,
+   "median_score": 176.5
   },
   {
    "hour": 2,
-   "stories": 39,
-   "avg_score": 264.6,
-   "median_score": 189.0
+   "stories": 40,
+   "avg_score": 258.1,
+   "median_score": 186.0
   },
   {
    "hour": 3,
-   "stories": 50,
-   "avg_score": 189.7,
-   "median_score": 133.5
+   "stories": 51,
+   "avg_score": 186.2,
+   "median_score": 126.0
   },
   {
    "hour": 4,
@@ -235,27 +291,27 @@
   },
   {
    "hour": 6,
-   "stories": 31,
-   "avg_score": 227.6,
-   "median_score": 126.0
+   "stories": 32,
+   "avg_score": 223.3,
+   "median_score": 112.5
   },
   {
    "hour": 7,
-   "stories": 18,
-   "avg_score": 271.6,
-   "median_score": 151.5
+   "stories": 19,
+   "avg_score": 257.6,
+   "median_score": 150.0
   },
   {
    "hour": 8,
-   "stories": 37,
-   "avg_score": 274.8,
-   "median_score": 183.0
+   "stories": 38,
+   "avg_score": 271.9,
+   "median_score": 180.0
   },
   {
    "hour": 9,
-   "stories": 31,
-   "avg_score": 170.2,
-   "median_score": 136.0
+   "stories": 32,
+   "avg_score": 168.8,
+   "median_score": 133.0
   },
   {
    "hour": 10,
@@ -265,201 +321,201 @@
   },
   {
    "hour": 11,
-   "stories": 52,
-   "avg_score": 294.1,
+   "stories": 54,
+   "avg_score": 293.5,
    "median_score": 140.5
   },
   {
    "hour": 12,
    "stories": 87,
-   "avg_score": 274.6,
+   "avg_score": 278.6,
    "median_score": 95.0
   },
   {
    "hour": 13,
-   "stories": 99,
-   "avg_score": 198.0,
-   "median_score": 117.0
+   "stories": 101,
+   "avg_score": 194.8,
+   "median_score": 112.0
   },
   {
    "hour": 14,
-   "stories": 124,
-   "avg_score": 205.5,
-   "median_score": 94.0
+   "stories": 127,
+   "avg_score": 204.9,
+   "median_score": 96.0
   },
   {
    "hour": 15,
-   "stories": 142,
-   "avg_score": 161.2,
-   "median_score": 84.0
+   "stories": 148,
+   "avg_score": 162.5,
+   "median_score": 91.0
   },
   {
    "hour": 16,
-   "stories": 112,
-   "avg_score": 178.3,
-   "median_score": 75.5
+   "stories": 117,
+   "avg_score": 189.7,
+   "median_score": 76.0
   },
   {
    "hour": 17,
-   "stories": 126,
-   "avg_score": 246.0,
-   "median_score": 124.0
+   "stories": 129,
+   "avg_score": 241.9,
+   "median_score": 123.0
   },
   {
    "hour": 18,
-   "stories": 121,
-   "avg_score": 238.2,
+   "stories": 123,
+   "avg_score": 237.1,
    "median_score": 122.0
   },
   {
    "hour": 19,
-   "stories": 101,
-   "avg_score": 201.1,
+   "stories": 104,
+   "avg_score": 202.8,
    "median_score": 86.0
   },
   {
    "hour": 20,
-   "stories": 73,
-   "avg_score": 223.6,
+   "stories": 75,
+   "avg_score": 222.9,
    "median_score": 110.0
   },
   {
    "hour": 21,
-   "stories": 85,
-   "avg_score": 218.8,
-   "median_score": 108.0
+   "stories": 89,
+   "avg_score": 215.4,
+   "median_score": 110.0
   },
   {
    "hour": 22,
-   "stories": 60,
-   "avg_score": 183.4,
+   "stories": 62,
+   "avg_score": 182.5,
    "median_score": 118.0
   },
   {
    "hour": 23,
-   "stories": 40,
-   "avg_score": 290.5,
+   "stories": 41,
+   "avg_score": 284.4,
    "median_score": 194.0
   }
  ],
  "keywords": [
   {
+   "word": "video",
+   "stories": 3,
+   "total_score": 1188
+  },
+  {
+   "word": "engineering",
+   "stories": 3,
+   "total_score": 600
+  },
+  {
+   "word": "astra",
+   "stories": 2,
+   "total_score": 911
+  },
+  {
+   "word": "gpt",
+   "stories": 2,
+   "total_score": 911
+  },
+  {
    "word": "open",
-   "stories": 4,
-   "total_score": 2389
-  },
-  {
-   "word": "agent",
-   "stories": 3,
-   "total_score": 716
-  },
-  {
-   "word": "models",
-   "stories": 3,
-   "total_score": 631
-  },
-  {
-   "word": "still",
    "stories": 2,
-   "total_score": 2277
+   "total_score": 895
   },
   {
-   "word": "deepseek",
+   "word": "getting",
    "stories": 2,
-   "total_score": 2156
+   "total_score": 795
   },
   {
-   "word": "flash",
+   "word": "weight",
    "stories": 2,
-   "total_score": 2156
-  },
-  {
-   "word": "v4.1",
-   "stories": 2,
-   "total_score": 2156
+   "total_score": 535
   },
   {
    "word": "source",
    "stories": 2,
-   "total_score": 1859
+   "total_score": 478
   },
   {
-   "word": "permission",
+   "word": "llm",
    "stories": 2,
-   "total_score": 771
+   "total_score": 407
   },
   {
-   "word": "after",
+   "word": "testing",
    "stories": 2,
-   "total_score": 766
+   "total_score": 332
+  },
+  {
+   "word": "tools",
+   "stories": 2,
+   "total_score": 263
+  },
+  {
+   "word": "bird",
+   "stories": 2,
+   "total_score": 245
   },
   {
    "word": "without",
    "stories": 2,
-   "total_score": 85
+   "total_score": 226
   },
   {
-   "word": "through",
+   "word": "memory",
    "stories": 2,
-   "total_score": 66
+   "total_score": 204
   },
   {
-   "word": "devs",
-   "stories": 1,
-   "total_score": 1682
+   "word": "evolving",
+   "stories": 2,
+   "total_score": 135
   },
   {
-   "word": "dollars",
-   "stories": 1,
-   "total_score": 1682
+   "word": "scientists",
+   "stories": 2,
+   "total_score": 129
   },
   {
-   "word": "github",
+   "word": "deepseek",
    "stories": 1,
-   "total_score": 1682
+   "total_score": 2329
   },
   {
-   "word": "paying",
+   "word": "flash",
    "stories": 1,
-   "total_score": 1682
+   "total_score": 2329
   },
   {
-   "word": "sponsors",
+   "word": "v4.1",
    "stories": 1,
-   "total_score": 1682
+   "total_score": 2329
   },
   {
-   "word": "thousands",
+   "word": "after",
    "stories": 1,
-   "total_score": 1682
-  },
-  {
-   "word": "skydive",
-   "stories": 1,
-   "total_score": 1220
-  },
-  {
-   "word": "arm",
-   "stories": 1,
-   "total_score": 749
+   "total_score": 1874
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 14
+   "stories": 10
   },
   {
    "bucket": "50-99",
-   "stories": 7
+   "stories": 15
   },
   {
    "bucket": "100-249",
-   "stories": 16
+   "stories": 13
   },
   {
    "bucket": "250-499",
-   "stories": 7
+   "stories": 6
   },
   {
    "bucket": "500+",
@@ -469,38 +525,38 @@
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 150,
-   "total_score": 29443
+   "stories": 155,
+   "total_score": 31959
   },
   {
    "domain": "twitter.com",
-   "stories": 31,
-   "total_score": 7439
+   "stories": 32,
+   "total_score": 7444
   },
   {
    "domain": "nytimes.com",
-   "stories": 14,
-   "total_score": 2435
+   "stories": 16,
+   "total_score": 2665
   },
   {
    "domain": "arxiv.org",
-   "stories": 13,
-   "total_score": 1756
+   "stories": 14,
+   "total_score": 1809
+  },
+  {
+   "domain": "blog.google",
+   "stories": 11,
+   "total_score": 4611
+  },
+  {
+   "domain": "youtube.com",
+   "stories": 11,
+   "total_score": 1646
   },
   {
    "domain": "reuters.com",
    "stories": 10,
    "total_score": 2518
-  },
-  {
-   "domain": "youtube.com",
-   "stories": 10,
-   "total_score": 1369
-  },
-  {
-   "domain": "blog.google",
-   "stories": 9,
-   "total_score": 4276
   },
   {
    "domain": "openai.com",
@@ -513,9 +569,9 @@
    "total_score": 2479
   },
   {
-   "domain": "theguardian.com",
+   "domain": "apnews.com",
    "stories": 7,
-   "total_score": 2323
+   "total_score": 4599
   }
  ],
  "top_authors": [
@@ -526,16 +582,22 @@
    "avg_score": 158.0
   },
   {
+   "author": "gmays",
+   "stories": 17,
+   "total_score": 2392,
+   "avg_score": 141.0
+  },
+  {
    "author": "speckx",
    "stories": 17,
    "total_score": 2090,
    "avg_score": 123.0
   },
   {
-   "author": "gmays",
+   "author": "zdw",
    "stories": 16,
-   "total_score": 2301,
-   "avg_score": 144.0
+   "total_score": 4376,
+   "avg_score": 274.0
   },
   {
    "author": "DeepLogin",
@@ -544,16 +606,16 @@
    "avg_score": 404.0
   },
   {
-   "author": "zdw",
-   "stories": 15,
-   "total_score": 4099,
-   "avg_score": 273.0
-  },
-  {
    "author": "theanonymousone",
    "stories": 15,
    "total_score": 3401,
    "avg_score": 227.0
+  },
+  {
+   "author": "tosh",
+   "stories": 13,
+   "total_score": 2324,
+   "avg_score": 179.0
   },
   {
    "author": "dverlaeckt80",
@@ -568,16 +630,10 @@
    "avg_score": 87.0
   },
   {
-   "author": "acossta",
-   "stories": 12,
-   "total_score": 2500,
-   "avg_score": 208.0
-  },
-  {
-   "author": "tosh",
-   "stories": 12,
-   "total_score": 2206,
-   "avg_score": 184.0
+   "author": "bookofjoe",
+   "stories": 13,
+   "total_score": 814,
+   "avg_score": 63.0
   }
  ],
  "daily_trend": [
@@ -802,6 +858,12 @@
    "stories": 50,
    "avg_score": 255.0,
    "rolling_7d_avg": 245.2
+  },
+  {
+   "day": "2026-12-16",
+   "stories": 50,
+   "avg_score": 238.0,
+   "rolling_7d_avg": 240.3
   }
  ]
 }
