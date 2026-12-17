@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-16T23:01:04.887889+00:00",
-  "duration_s": 0.51,
+  "finished_at": "2026-12-17T05:44:08.950438+00:00",
+  "duration_s": 0.43,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 8584,
+  "raw_bytes": 11185,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,378 +72,372 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-16T23:01:04+00:00",
-  "oldest_story": "2026-12-12T20:38:14+00:00",
-  "newest_story": "2026-12-16T22:16:33+00:00",
-  "total_points": 12498,
-  "unique_authors": 47,
-  "days_of_history": 38,
-  "stories_in_history": 1700,
-  "runs_observed": 81,
-  "parquet_bytes": 14313
+  "snapshot_ts": "2026-12-17T05:44:08+00:00",
+  "oldest_story": "2026-12-12T17:07:58+00:00",
+  "newest_story": "2026-12-17T04:20:49+00:00",
+  "total_points": 16671,
+  "unique_authors": 48,
+  "days_of_history": 39,
+  "stories_in_history": 1719,
+  "runs_observed": 82,
+  "parquet_bytes": 17294
  },
  "top_stories": [
   {
-   "rank": 41,
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "url": "https://github.com/lostfnm/hotd0g",
-   "domain": "github.com",
-   "author": "edent",
-   "score": 2475,
-   "comment_count": 1245,
-   "age_hours": 31.0,
-   "points_per_hour": 79.9
-  },
-  {
-   "rank": 1,
+   "rank": 2,
    "title": "The end of Anna's Archive",
    "url": "https://annas-archive.gl/",
    "domain": "annas-archive.gl",
    "author": "jarboot",
-   "score": 1810,
-   "comment_count": 401,
-   "age_hours": 4.0,
-   "points_per_hour": 448.0
+   "score": 2728,
+   "comment_count": 667,
+   "age_hours": 10.8,
+   "points_per_hour": 253.6
   },
   {
-   "rank": 44,
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "domain": "youtube.com",
-   "author": "zdw",
-   "score": 989,
-   "comment_count": 315,
-   "age_hours": 22.6,
-   "points_per_hour": 43.8
+   "rank": 47,
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "domain": "github.com",
+   "author": "edent",
+   "score": 2489,
+   "comment_count": 1259,
+   "age_hours": 37.7,
+   "points_per_hour": 66.1
   },
   {
-   "rank": 14,
+   "rank": 30,
+   "title": "I don't want your goddamn Claude output",
+   "url": null,
+   "domain": null,
+   "author": "pupppet",
+   "score": 1306,
+   "comment_count": 590,
+   "age_hours": 6.3,
+   "points_per_hour": 208.7
+  },
+  {
+   "rank": 1,
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "url": null,
+   "domain": null,
+   "author": "slopinthebag",
+   "score": 942,
+   "comment_count": 382,
+   "age_hours": 6.0,
+   "points_per_hour": 157.3
+  },
+  {
+   "rank": 3,
+   "title": "Own Your Phone",
+   "url": "https://www.ownyourphone.org/",
+   "domain": "ownyourphone.org",
+   "author": "todsacerdoti",
+   "score": 909,
+   "comment_count": 264,
+   "age_hours": 9.8,
+   "points_per_hour": 93.1
+  },
+  {
+   "rank": 27,
    "title": "Gemini Titanium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "domain": "blog.google",
    "author": "acossta",
-   "score": 600,
-   "comment_count": 287,
-   "age_hours": 7.0,
-   "points_per_hour": 86.2
+   "score": 671,
+   "comment_count": 310,
+   "age_hours": 13.7,
+   "points_per_hour": 49.1
   },
   {
-   "rank": 24,
+   "rank": 37,
    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "domain": "reuters.com",
    "author": "malshe",
-   "score": 526,
-   "comment_count": 210,
-   "age_hours": 7.1,
-   "points_per_hour": 74.1
+   "score": 583,
+   "comment_count": 227,
+   "age_hours": 13.8,
+   "points_per_hour": 42.2
   },
   {
-   "rank": 2,
-   "title": "Own Your Phone Initiative",
-   "url": "https://www.ownyourphone.org/",
-   "domain": "ownyourphone.org",
-   "author": "todsacerdoti",
-   "score": 445,
-   "comment_count": 149,
-   "age_hours": 3.0,
-   "points_per_hour": 146.2
-  },
-  {
-   "rank": 27,
-   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-   "url": "https://cloud-lab-lovis.vercel.app",
-   "domain": "cloud-lab-lovis.vercel.app",
-   "author": "Ericuka",
-   "score": 424,
-   "comment_count": 84,
-   "age_hours": 12.8,
-   "points_per_hour": 33.2
-  },
-  {
-   "rank": 9,
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "domain": "apple.com",
-   "author": "frizlab",
-   "score": 391,
-   "comment_count": 175,
-   "age_hours": 8.5,
-   "points_per_hour": 45.8
-  },
-  {
-   "rank": 11,
+   "rank": 18,
    "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
    "url": "https://github.com/saadkamal/opensky",
    "domain": "github.com",
    "author": "alfanick",
-   "score": 383,
-   "comment_count": 101,
-   "age_hours": 7.7,
-   "points_per_hour": 49.7
+   "score": 477,
+   "comment_count": 121,
+   "age_hours": 14.4,
+   "points_per_hour": 33.1
   },
   {
-   "rank": 15,
+   "rank": 21,
    "title": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://www.allstate.com/serviceupdate",
    "domain": "allstate.com",
    "author": "deroe",
-   "score": 375,
-   "comment_count": 286,
-   "age_hours": 6.7,
-   "points_per_hour": 56.4
+   "score": 469,
+   "comment_count": 351,
+   "age_hours": 13.4,
+   "points_per_hour": 35.1
+  },
+  {
+   "rank": 17,
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "domain": "apple.com",
+   "author": "frizlab",
+   "score": 457,
+   "comment_count": 209,
+   "age_hours": 15.2,
+   "points_per_hour": 30.0
   }
  ],
  "rising_stories": [
   {
-   "story_id": 50920167,
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "domain": "apple.com",
-   "rank": 9,
-   "rank_change": -2,
-   "score": 391,
-   "score_gain": 382,
-   "comment_gain": 174,
-   "hours_between": 7.67,
-   "points_per_hour": 49.8,
-   "gain_since_first_seen": 382,
-   "first_seen": "2026-12-16T15:20:37Z"
+   "story_id": 50924202,
+   "title": "The end of Anna's Archive",
+   "url": "https://annas-archive.gl/",
+   "domain": "annas-archive.gl",
+   "rank": 2,
+   "rank_change": -1,
+   "score": 2728,
+   "score_gain": 918,
+   "comment_gain": 266,
+   "hours_between": 6.72,
+   "points_per_hour": 136.7,
+   "gain_since_first_seen": 918,
+   "first_seen": "2026-12-16T23:01:04Z"
   },
   {
-   "story_id": 50918356,
-   "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-   "url": "https://blog.ui.com/article/introducing-unifi-remote",
-   "domain": "blog.ui.com",
-   "rank": 22,
-   "rank_change": -19,
-   "score": 267,
-   "score_gain": 158,
-   "comment_gain": 79,
-   "hours_between": 7.67,
-   "points_per_hour": 20.6,
-   "gain_since_first_seen": 158,
-   "first_seen": "2026-12-16T15:20:37Z"
+   "story_id": 50925154,
+   "title": "Own Your Phone",
+   "url": "https://www.ownyourphone.org/",
+   "domain": "ownyourphone.org",
+   "rank": 3,
+   "rank_change": -1,
+   "score": 909,
+   "score_gain": 464,
+   "comment_gain": 115,
+   "hours_between": 6.72,
+   "points_per_hour": 69.1,
+   "gain_since_first_seen": 464,
+   "first_seen": "2026-12-16T23:01:04Z"
   },
   {
-   "story_id": 50919789,
-   "title": "Decoupling the Unix Dynamic Linker from the C Library",
-   "url": "https://arxiv.org/abs/2612.23815",
-   "domain": "arxiv.org",
-   "rank": 21,
-   "rank_change": -20,
-   "score": 202,
-   "score_gain": 138,
-   "comment_gain": 64,
-   "hours_between": 7.67,
-   "points_per_hour": 18.0,
-   "gain_since_first_seen": 138,
-   "first_seen": "2026-12-16T15:20:37Z"
+   "story_id": 50926931,
+   "title": "Windscribe Is Leaving Canada",
+   "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+   "domain": "windscribe.com",
+   "rank": 6,
+   "rank_change": 32,
+   "score": 247,
+   "score_gain": 228,
+   "comment_gain": 27,
+   "hours_between": 6.72,
+   "points_per_hour": 33.9,
+   "gain_since_first_seen": 228,
+   "first_seen": "2026-12-16T23:01:04Z"
   },
   {
-   "story_id": 50917360,
-   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-   "url": "https://cloud-lab-lovis.vercel.app",
-   "domain": "cloud-lab-lovis.vercel.app",
-   "rank": 27,
-   "rank_change": -25,
-   "score": 424,
-   "score_gain": 137,
-   "comment_gain": 31,
-   "hours_between": 7.67,
-   "points_per_hour": 17.9,
-   "gain_since_first_seen": 137,
-   "first_seen": "2026-12-16T15:20:37Z"
-  },
-  {
-   "story_id": 50912948,
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "domain": "youtube.com",
-   "rank": 44,
-   "rank_change": -40,
-   "score": 989,
-   "score_gain": 111,
-   "comment_gain": 50,
-   "hours_between": 7.67,
-   "points_per_hour": 14.5,
-   "gain_since_first_seen": 712,
-   "first_seen": "2026-12-16T03:42:00Z"
-  },
-  {
-   "story_id": 50919046,
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-   "domain": "openai.com",
-   "rank": 37,
+   "story_id": 50924548,
+   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "domain": "dbg.re",
+   "rank": 8,
    "rank_change": -4,
-   "score": 98,
-   "score_gain": 95,
-   "comment_gain": 51,
-   "hours_between": 7.67,
-   "points_per_hour": 12.4,
-   "gain_since_first_seen": 95,
-   "first_seen": "2026-12-16T15:20:37Z"
+   "score": 393,
+   "score_gain": 141,
+   "comment_gain": 45,
+   "hours_between": 6.72,
+   "points_per_hour": 21.0,
+   "gain_since_first_seen": 141,
+   "first_seen": "2026-12-16T23:01:04Z"
   },
   {
-   "story_id": 50906571,
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "url": "https://github.com/lostfnm/hotd0g",
+   "story_id": 50921804,
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "domain": "fast.ai",
+   "rank": 15,
+   "rank_change": -7,
+   "score": 435,
+   "score_gain": 122,
+   "comment_gain": 65,
+   "hours_between": 6.72,
+   "points_per_hour": 18.2,
+   "gain_since_first_seen": 122,
+   "first_seen": "2026-12-16T23:01:04Z"
+  },
+  {
+   "story_id": 50923985,
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "domain": "redis.io",
+   "rank": 13,
+   "rank_change": -8,
+   "score": 317,
+   "score_gain": 120,
+   "comment_gain": 26,
+   "hours_between": 6.72,
+   "points_per_hour": 17.9,
+   "gain_since_first_seen": 120,
+   "first_seen": "2026-12-16T23:01:04Z"
+  },
+  {
+   "story_id": 50921498,
+   "title": "What's using all my System Data on iOS?",
+   "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+   "domain": "sebastian.io",
+   "rank": 26,
+   "rank_change": -10,
+   "score": 163,
+   "score_gain": 113,
+   "comment_gain": 43,
+   "hours_between": 6.72,
+   "points_per_hour": 16.8,
+   "gain_since_first_seen": 113,
+   "first_seen": "2026-12-16T23:01:04Z"
+  },
+  {
+   "story_id": 50925298,
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "domain": "blog.google",
+   "rank": 11,
+   "rank_change": -8,
+   "score": 276,
+   "score_gain": 99,
+   "comment_gain": 40,
+   "hours_between": 6.72,
+   "points_per_hour": 14.7,
+   "gain_since_first_seen": 99,
+   "first_seen": "2026-12-16T23:01:04Z"
+  },
+  {
+   "story_id": 50920909,
+   "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
    "domain": "github.com",
-   "rank": 41,
-   "rank_change": -36,
-   "score": 2475,
-   "score_gain": 92,
-   "comment_gain": 60,
-   "hours_between": 7.67,
-   "points_per_hour": 12.0,
-   "gain_since_first_seen": 601,
-   "first_seen": "2026-12-16T03:42:00Z"
+   "rank": 18,
+   "rank_change": -7,
+   "score": 477,
+   "score_gain": 94,
+   "comment_gain": 20,
+   "hours_between": 6.72,
+   "points_per_hour": 14.0,
+   "gain_since_first_seen": 94,
+   "first_seen": "2026-12-16T23:01:04Z"
   },
   {
-   "story_id": 50873515,
-   "title": "Myths of Maths: The Golden Ratio",
-   "url": "https://plus.maths.org/myths-maths-golden-ratio",
-   "domain": "plus.maths.org",
-   "rank": 39,
-   "rank_change": -30,
-   "score": 214,
-   "score_gain": 85,
-   "comment_gain": 37,
-   "hours_between": 7.67,
-   "points_per_hour": 11.1,
-   "gain_since_first_seen": 85,
-   "first_seen": "2026-12-16T15:20:37Z"
-  },
-  {
-   "story_id": 50914594,
-   "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-   "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-   "domain": "github.com",
-   "rank": 43,
-   "rank_change": -28,
-   "score": 256,
-   "score_gain": 72,
-   "comment_gain": 52,
-   "hours_between": 7.67,
-   "points_per_hour": 9.4,
-   "gain_since_first_seen": 72,
-   "first_seen": "2026-12-16T15:20:37Z"
-  },
-  {
-   "story_id": 50917420,
-   "title": "Pwned Rewind: Your Data Breach History in Review",
-   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-   "domain": "troyhunt.com",
-   "rank": 49,
-   "rank_change": -38,
-   "score": 110,
-   "score_gain": 45,
-   "comment_gain": 5,
-   "hours_between": 7.67,
-   "points_per_hour": 5.9,
-   "gain_since_first_seen": 45,
-   "first_seen": "2026-12-16T15:20:37Z"
+   "story_id": 50921788,
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "domain": "allstate.com",
+   "rank": 21,
+   "rank_change": -6,
+   "score": 469,
+   "score_gain": 94,
+   "comment_gain": 65,
+   "hours_between": 6.72,
+   "points_per_hour": 14.0,
+   "gain_since_first_seen": 94,
+   "first_seen": "2026-12-16T23:01:04Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50912948,
-   "ts": "2026-12-16T03:42:00Z",
-   "score": 277,
+   "story_id": 50921804,
+   "ts": "2026-12-16T23:01:04Z",
+   "score": 313,
+   "rank": 8
+  },
+  {
+   "story_id": 50921804,
+   "ts": "2026-12-17T05:44:08Z",
+   "score": 435,
+   "rank": 15
+  },
+  {
+   "story_id": 50924202,
+   "ts": "2026-12-16T23:01:04Z",
+   "score": 1810,
    "rank": 1
   },
   {
-   "story_id": 50912948,
-   "ts": "2026-12-16T15:20:37Z",
-   "score": 878,
-   "rank": 4
-  },
-  {
-   "story_id": 50912948,
-   "ts": "2026-12-16T23:01:04Z",
-   "score": 989,
-   "rank": 44
-  },
-  {
-   "story_id": 50917360,
-   "ts": "2026-12-16T15:20:37Z",
-   "score": 287,
+   "story_id": 50924202,
+   "ts": "2026-12-17T05:44:08Z",
+   "score": 2728,
    "rank": 2
   },
   {
-   "story_id": 50917360,
+   "story_id": 50924548,
    "ts": "2026-12-16T23:01:04Z",
-   "score": 424,
-   "rank": 27
+   "score": 252,
+   "rank": 4
   },
   {
-   "story_id": 50918356,
-   "ts": "2026-12-16T15:20:37Z",
-   "score": 109,
+   "story_id": 50924548,
+   "ts": "2026-12-17T05:44:08Z",
+   "score": 393,
+   "rank": 8
+  },
+  {
+   "story_id": 50925154,
+   "ts": "2026-12-16T23:01:04Z",
+   "score": 445,
+   "rank": 2
+  },
+  {
+   "story_id": 50925154,
+   "ts": "2026-12-17T05:44:08Z",
+   "score": 909,
    "rank": 3
   },
   {
-   "story_id": 50918356,
+   "story_id": 50926931,
    "ts": "2026-12-16T23:01:04Z",
-   "score": 267,
-   "rank": 22
+   "score": 19,
+   "rank": 38
   },
   {
-   "story_id": 50919789,
-   "ts": "2026-12-16T15:20:37Z",
-   "score": 64,
-   "rank": 1
-  },
-  {
-   "story_id": 50919789,
-   "ts": "2026-12-16T23:01:04Z",
-   "score": 202,
-   "rank": 21
-  },
-  {
-   "story_id": 50920167,
-   "ts": "2026-12-16T15:20:37Z",
-   "score": 9,
-   "rank": 7
-  },
-  {
-   "story_id": 50920167,
-   "ts": "2026-12-16T23:01:04Z",
-   "score": 391,
-   "rank": 9
+   "story_id": 50926931,
+   "ts": "2026-12-17T05:44:08Z",
+   "score": 247,
+   "rank": 6
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 51,
-   "avg_score": 211.3,
-   "median_score": 136.0
+   "stories": 52,
+   "avg_score": 212.1,
+   "median_score": 137.0
   },
   {
    "hour": 1,
-   "stories": 43,
-   "avg_score": 236.5,
-   "median_score": 195.0
+   "stories": 45,
+   "avg_score": 229.4,
+   "median_score": 178.0
   },
   {
    "hour": 2,
-   "stories": 39,
-   "avg_score": 264.6,
-   "median_score": 189.0
+   "stories": 40,
+   "avg_score": 258.6,
+   "median_score": 186.0
   },
   {
    "hour": 3,
    "stories": 52,
-   "avg_score": 187.8,
+   "avg_score": 188.1,
    "median_score": 133.5
   },
   {
    "hour": 4,
-   "stories": 39,
-   "avg_score": 201.2,
-   "median_score": 144.0
+   "stories": 42,
+   "avg_score": 188.6,
+   "median_score": 134.5
   },
   {
    "hour": 5,
@@ -465,9 +459,9 @@
   },
   {
    "hour": 8,
-   "stories": 37,
-   "avg_score": 274.8,
-   "median_score": 183.0
+   "stories": 38,
+   "avg_score": 269.6,
+   "median_score": 180.0
   },
   {
    "hour": 9,
@@ -478,7 +472,7 @@
   {
    "hour": 10,
    "stories": 51,
-   "avg_score": 275.1,
+   "avg_score": 275.6,
    "median_score": 178.0
   },
   {
@@ -490,7 +484,7 @@
   {
    "hour": 12,
    "stories": 89,
-   "avg_score": 271.6,
+   "avg_score": 271.8,
    "median_score": 95.0
   },
   {
@@ -501,62 +495,62 @@
   },
   {
    "hour": 14,
-   "stories": 129,
-   "avg_score": 203.3,
-   "median_score": 92.0
+   "stories": 131,
+   "avg_score": 201.6,
+   "median_score": 90.0
   },
   {
    "hour": 15,
    "stories": 144,
-   "avg_score": 165.3,
+   "avg_score": 166.4,
    "median_score": 90.0
   },
   {
    "hour": 16,
    "stories": 121,
-   "avg_score": 200.4,
-   "median_score": 76.0
+   "avg_score": 204.1,
+   "median_score": 78.0
   },
   {
    "hour": 17,
-   "stories": 130,
-   "avg_score": 240.2,
-   "median_score": 117.0
+   "stories": 132,
+   "avg_score": 240.1,
+   "median_score": 120.5
   },
   {
    "hour": 18,
    "stories": 125,
-   "avg_score": 248.3,
+   "avg_score": 256.6,
    "median_score": 127.0
   },
   {
    "hour": 19,
-   "stories": 109,
-   "avg_score": 197.8,
-   "median_score": 100.0
+   "stories": 110,
+   "avg_score": 204.4,
+   "median_score": 102.5
   },
   {
    "hour": 20,
-   "stories": 78,
-   "avg_score": 213.4,
-   "median_score": 107.5
+   "stories": 79,
+   "avg_score": 213.5,
+   "median_score": 109.0
   },
   {
    "hour": 21,
    "stories": 86,
-   "avg_score": 217.4,
-   "median_score": 106.5
+   "avg_score": 218.1,
+   "median_score": 109.0
   },
   {
    "hour": 22,
    "stories": 62,
-   "avg_score": 178.0,
-   "median_score": 113.0
+   "avg_score": 181.6,
+   "median_score": 118.0
   },
   {
    "hour": 23,
-   "stories": 40,
-   "avg_score": 290.5,
+   "stories": 45,
+   "avg_score": 314.7,
    "median_score": 194.0
   }
  ],
@@ -564,131 +558,131 @@
   {
    "word": "ios",
    "stories": 3,
-   "total_score": 2777
+   "total_score": 3045
+  },
+  {
+   "word": "open",
+   "stories": 3,
+   "total_score": 517
   },
   {
    "word": "apple",
    "stories": 2,
-   "total_score": 2866
+   "total_score": 2946
+  },
+  {
+   "word": "don",
+   "stories": 2,
+   "total_score": 1699
+  },
+  {
+   "word": "claude",
+   "stories": 2,
+   "total_score": 1451
   },
   {
    "word": "gemini",
    "stories": 2,
-   "total_score": 954
+   "total_score": 1223
   },
   {
-   "word": "time",
+   "word": "canada",
    "stories": 2,
-   "total_score": 680
+   "total_score": 1189
   },
   {
-   "word": "browser",
+   "word": "leaving",
    "stories": 2,
-   "total_score": 482
+   "total_score": 1189
+  },
+  {
+   "word": "bill",
+   "stories": 2,
+   "total_score": 965
+  },
+  {
+   "word": "own",
+   "stories": 2,
+   "total_score": 936
   },
   {
    "word": "alternative",
    "stories": 2,
-   "total_score": 480
+   "total_score": 631
+  },
+  {
+   "word": "browser",
+   "stories": 2,
+   "total_score": 571
+  },
+  {
+   "word": "decades",
+   "stories": 2,
+   "total_score": 498
   },
   {
    "word": "real",
    "stories": 2,
-   "total_score": 446
-  },
-  {
-   "word": "breach",
-   "stories": 2,
-   "total_score": 307
-  },
-  {
-   "word": "dynamic",
-   "stories": 2,
-   "total_score": 300
-  },
-  {
-   "word": "heat",
-   "stories": 2,
-   "total_score": 287
-  },
-  {
-   "word": "water",
-   "stories": 2,
-   "total_score": 239
+   "total_score": 491
   },
   {
    "word": "redis",
    "stories": 2,
-   "total_score": 230
+   "total_score": 367
   },
   {
-   "word": "number",
+   "word": "release",
    "stories": 2,
-   "total_score": 211
+   "total_score": 196
   },
   {
-   "word": "programming",
+   "word": "alp",
    "stories": 2,
-   "total_score": 165
+   "total_score": 191
   },
   {
-   "word": "data",
-   "stories": 2,
-   "total_score": 160
-  },
-  {
-   "word": "through",
-   "stories": 2,
-   "total_score": 32
-  },
-  {
-   "word": "after",
+   "word": "anna",
    "stories": 1,
-   "total_score": 2475
+   "total_score": 2728
   },
   {
-   "word": "day",
+   "word": "archive",
    "stories": 1,
-   "total_score": 2475
+   "total_score": 2728
   },
   {
-   "word": "releases",
+   "word": "end",
    "stories": 1,
-   "total_score": 2475
-  },
-  {
-   "word": "researcher",
-   "stories": 1,
-   "total_score": 2475
+   "total_score": 2728
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 13
+   "stories": 12
   },
   {
    "bucket": "50-99",
-   "stories": 10
+   "stories": 8
   },
   {
    "bucket": "100-249",
-   "stories": 13
+   "stories": 12
   },
   {
    "bucket": "250-499",
-   "stories": 9
+   "stories": 11
   },
   {
    "bucket": "500+",
-   "stories": 5
+   "stories": 7
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
    "stories": 156,
-   "total_score": 32717
+   "total_score": 32922
   },
   {
    "domain": "twitter.com",
@@ -696,29 +690,29 @@
    "total_score": 7439
   },
   {
+   "domain": "arxiv.org",
+   "stories": 15,
+   "total_score": 1996
+  },
+  {
    "domain": "nytimes.com",
    "stories": 14,
    "total_score": 2435
   },
   {
-   "domain": "arxiv.org",
-   "stories": 14,
-   "total_score": 1958
+   "domain": "youtube.com",
+   "stories": 12,
+   "total_score": 2415
   },
   {
    "domain": "blog.google",
    "stories": 11,
-   "total_score": 5053
+   "total_score": 5223
   },
   {
    "domain": "reuters.com",
    "stories": 11,
-   "total_score": 3044
-  },
-  {
-   "domain": "youtube.com",
-   "stories": 11,
-   "total_score": 2358
+   "total_score": 3101
   },
   {
    "domain": "openai.com",
@@ -752,8 +746,8 @@
   {
    "author": "zdw",
    "stories": 17,
-   "total_score": 5185,
-   "avg_score": 305.0
+   "total_score": 5242,
+   "avg_score": 308.0
   },
   {
    "author": "gmays",
@@ -768,16 +762,16 @@
    "avg_score": 404.0
   },
   {
+   "author": "acossta",
+   "stories": 15,
+   "total_score": 3469,
+   "avg_score": 231.0
+  },
+  {
    "author": "theanonymousone",
    "stories": 15,
    "total_score": 3401,
    "avg_score": 227.0
-  },
-  {
-   "author": "acossta",
-   "stories": 15,
-   "total_score": 3299,
-   "avg_score": 220.0
   },
   {
    "author": "rbanffy",
@@ -788,8 +782,8 @@
   {
    "author": "tosh",
    "stories": 13,
-   "total_score": 2235,
-   "avg_score": 172.0
+   "total_score": 2253,
+   "avg_score": 173.0
   },
   {
    "author": "dverlaeckt80",
@@ -1026,6 +1020,12 @@
    "stories": 50,
    "avg_score": 250.0,
    "rolling_7d_avg": 242.0
+  },
+  {
+   "day": "2026-12-17",
+   "stories": 50,
+   "avg_score": 333.4,
+   "rolling_7d_avg": 253.8
   }
  ]
 }
