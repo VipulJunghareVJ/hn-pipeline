@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-17T20:32:57.857178+00:00",
-  "duration_s": 0.66,
+  "finished_at": "2026-12-18T05:12:10.754416+00:00",
+  "duration_s": 0.55,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 13423,
+  "raw_bytes": 14490,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,38 +72,49 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-17T20:32:57+00:00",
-  "oldest_story": "2026-12-12T15:31:38+00:00",
-  "newest_story": "2026-12-17T19:32:04+00:00",
-  "total_points": 13629,
-  "unique_authors": 48,
-  "days_of_history": 39,
-  "stories_in_history": 1747,
-  "runs_observed": 84,
-  "parquet_bytes": 19772
+  "snapshot_ts": "2026-12-18T05:12:10+00:00",
+  "oldest_story": "2026-12-14T14:03:28+00:00",
+  "newest_story": "2026-12-18T03:46:18+00:00",
+  "total_points": 18789,
+  "unique_authors": 49,
+  "days_of_history": 40,
+  "stories_in_history": 1766,
+  "runs_observed": 85,
+  "parquet_bytes": 23696
  },
  "top_stories": [
   {
-   "rank": 40,
+   "rank": 33,
    "title": "The end of Anna's Archive",
    "url": "https://annas-archive.gl/",
    "domain": "annas-archive.gl",
    "author": "jarboot",
-   "score": 3826,
-   "comment_count": 1043,
-   "age_hours": 25.6,
-   "points_per_hour": 149.6
+   "score": 3876,
+   "comment_count": 1082,
+   "age_hours": 34.2,
+   "points_per_hour": 113.3
   },
   {
-   "rank": 30,
+   "rank": 6,
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "domain": "xkcd.com",
+   "author": "bergie",
+   "score": 2286,
+   "comment_count": 458,
+   "age_hours": 34.3,
+   "points_per_hour": 66.6
+  },
+  {
+   "rank": 18,
    "title": "Own Your Phone",
    "url": "https://www.ownyourphone.org/",
    "domain": "ownyourphone.org",
    "author": "todsacerdoti",
-   "score": 1683,
-   "comment_count": 480,
-   "age_hours": 24.6,
-   "points_per_hour": 68.5
+   "score": 1773,
+   "comment_count": 510,
+   "age_hours": 33.2,
+   "points_per_hour": 53.4
   },
   {
    "rank": 2,
@@ -111,54 +122,10 @@
    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
    "domain": "openmedia.org",
    "author": "laurex",
-   "score": 980,
-   "comment_count": 268,
-   "age_hours": 6.1,
-   "points_per_hour": 159.7
-  },
-  {
-   "rank": 15,
-   "title": "Internet Friends",
-   "url": "https://xkcd.com/3338/",
-   "domain": "xkcd.com",
-   "author": "bergie",
-   "score": 954,
-   "comment_count": 207,
-   "age_hours": 25.7,
-   "points_per_hour": 37.2
-  },
-  {
-   "rank": 3,
-   "title": "Goodbye Electron: Native desktop and web on Rune",
-   "url": "https://opencode.ai/changelog/v2.6.0",
-   "domain": "opencode.ai",
-   "author": "wondersky",
-   "score": 657,
-   "comment_count": 350,
-   "age_hours": 5.5,
-   "points_per_hour": 118.8
-  },
-  {
-   "rank": 23,
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-   "url": null,
-   "domain": null,
-   "author": "busssard",
-   "score": 632,
-   "comment_count": 298,
-   "age_hours": 11.2,
-   "points_per_hour": 56.2
-  },
-  {
-   "rank": 10,
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "url": null,
-   "domain": null,
-   "author": "natezwe",
-   "score": 516,
-   "comment_count": 196,
-   "age_hours": 6.1,
-   "points_per_hour": 84.1
+   "score": 1377,
+   "comment_count": 382,
+   "age_hours": 14.8,
+   "points_per_hour": 93.1
   },
   {
    "rank": 1,
@@ -166,184 +133,217 @@
    "url": "https://mistral.ai/news/mistral-5/",
    "domain": "mistral.ai",
    "author": "terramex",
-   "score": 382,
-   "comment_count": 156,
-   "age_hours": 2.0,
-   "points_per_hour": 192.6
+   "score": 1131,
+   "comment_count": 311,
+   "age_hours": 10.6,
+   "points_per_hour": 106.3
   },
   {
-   "rank": 36,
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "domain": "canarics.com",
-   "author": "attels33",
-   "score": 339,
-   "comment_count": 165,
-   "age_hours": 3.8,
-   "points_per_hour": 89.5
+   "rank": 5,
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "domain": "opencode.ai",
+   "author": "wondersky",
+   "score": 868,
+   "comment_count": 501,
+   "age_hours": 14.2,
+   "points_per_hour": 61.2
   },
   {
-   "rank": 4,
+   "rank": 17,
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "url": null,
+   "domain": null,
+   "author": "natezwe",
+   "score": 664,
+   "comment_count": 257,
+   "age_hours": 14.8,
+   "points_per_hour": 44.9
+  },
+  {
+   "rank": 11,
    "title": "Claude Conjectures",
    "url": "https://www.anthropic.com/conjectures",
    "domain": "anthropic.com",
    "author": "acossta",
-   "score": 311,
-   "comment_count": 156,
-   "age_hours": 3.5,
-   "points_per_hour": 90.0
+   "score": 540,
+   "comment_count": 316,
+   "age_hours": 12.1,
+   "points_per_hour": 44.6
+  },
+  {
+   "rank": 12,
+   "title": "Unshredding the Epstein Files",
+   "url": "https://thijs.net/posts/epstein-files-unshredded",
+   "domain": "thijs.net",
+   "author": "dvrp",
+   "score": 529,
+   "comment_count": 202,
+   "age_hours": 24.5,
+   "points_per_hour": 21.6
+  },
+  {
+   "rank": 19,
+   "title": "Reflections on xkcd's \u201cInternet Friends\u201d",
+   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+   "domain": "standingpad.org",
+   "author": "standingpad",
+   "score": 488,
+   "comment_count": 342,
+   "age_hours": 23.3,
+   "points_per_hour": 21.0
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 50924121,
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "domain": "xkcd.com",
+   "rank": 6,
+   "rank_change": 9,
+   "score": 2286,
+   "score_gain": 1332,
+   "comment_gain": 251,
+   "hours_between": 8.65,
+   "points_per_hour": 153.9,
+   "gain_since_first_seen": 2110,
+   "first_seen": "2026-12-16T23:01:04Z"
+  },
+  {
+   "story_id": 50940325,
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "domain": "mistral.ai",
+   "rank": 1,
+   "rank_change": 0,
+   "score": 1131,
+   "score_gain": 749,
+   "comment_gain": 155,
+   "hours_between": 8.65,
+   "points_per_hour": 86.6,
+   "gain_since_first_seen": 749,
+   "first_seen": "2026-12-17T20:32:57Z"
+  },
+  {
+   "story_id": 50930817,
+   "title": "Unshredding the Epstein Files",
+   "url": "https://thijs.net/posts/epstein-files-unshredded",
+   "domain": "thijs.net",
+   "rank": 12,
+   "rank_change": -6,
+   "score": 529,
+   "score_gain": 432,
+   "comment_gain": 182,
+   "hours_between": 8.65,
+   "points_per_hour": 49.9,
+   "gain_since_first_seen": 432,
+   "first_seen": "2026-12-17T20:32:57Z"
+  },
+  {
+   "story_id": 50928360,
+   "title": "Google Search now forcing login after 30 results",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "domain": "seroundtable.com",
+   "rank": 16,
+   "rank_change": -7,
+   "score": 431,
+   "score_gain": 400,
+   "comment_gain": 208,
+   "hours_between": 8.65,
+   "points_per_hour": 46.2,
+   "gain_since_first_seen": 400,
+   "first_seen": "2026-12-17T20:32:57Z"
+  },
   {
    "story_id": 50936183,
    "title": "Bill C-22's passage is a generational mistake",
    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
    "domain": "openmedia.org",
    "rank": 2,
-   "rank_change": -1,
-   "score": 980,
-   "score_gain": 848,
-   "comment_gain": 256,
-   "hours_between": 5.51,
-   "points_per_hour": 153.8,
-   "gain_since_first_seen": 848,
+   "rank_change": 0,
+   "score": 1377,
+   "score_gain": 397,
+   "comment_gain": 114,
+   "hours_between": 8.65,
+   "points_per_hour": 45.9,
+   "gain_since_first_seen": 1245,
    "first_seen": "2026-12-17T15:02:14Z"
   },
   {
-   "story_id": 50924202,
-   "title": "The end of Anna's Archive",
-   "url": "https://annas-archive.gl/",
-   "domain": "annas-archive.gl",
-   "rank": 40,
-   "rank_change": -36,
-   "score": 3826,
-   "score_gain": 233,
-   "comment_gain": 133,
-   "hours_between": 5.51,
-   "points_per_hour": 42.3,
-   "gain_since_first_seen": 2016,
-   "first_seen": "2026-12-16T23:01:04Z"
-  },
-  {
-   "story_id": 50933107,
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-   "url": null,
-   "domain": null,
-   "rank": 23,
-   "rank_change": -17,
-   "score": 632,
-   "score_gain": 219,
-   "comment_gain": 112,
-   "hours_between": 5.51,
-   "points_per_hour": 39.7,
-   "gain_since_first_seen": 219,
-   "first_seen": "2026-12-17T15:02:14Z"
-  },
-  {
-   "story_id": 50924121,
-   "title": "Internet Friends",
-   "url": "https://xkcd.com/3338/",
-   "domain": "xkcd.com",
-   "rank": 15,
-   "rank_change": 27,
-   "score": 954,
-   "score_gain": 778,
-   "comment_gain": 173,
-   "hours_between": 21.53,
-   "points_per_hour": 36.1,
-   "gain_since_first_seen": 778,
-   "first_seen": "2026-12-16T23:01:04Z"
-  },
-  {
-   "story_id": 50925154,
-   "title": "Own Your Phone",
-   "url": "https://www.ownyourphone.org/",
-   "domain": "ownyourphone.org",
-   "rank": 30,
-   "rank_change": -23,
-   "score": 1683,
-   "score_gain": 171,
-   "comment_gain": 52,
-   "hours_between": 5.51,
-   "points_per_hour": 31.0,
-   "gain_since_first_seen": 1238,
-   "first_seen": "2026-12-16T23:01:04Z"
-  },
-  {
-   "story_id": 50936130,
-   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
-   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-   "domain": "github.com",
-   "rank": 14,
-   "rank_change": -11,
-   "score": 194,
-   "score_gain": 154,
-   "comment_gain": 62,
-   "hours_between": 5.51,
-   "points_per_hour": 27.9,
-   "gain_since_first_seen": 154,
-   "first_seen": "2026-12-17T15:02:14Z"
-  },
-  {
-   "story_id": 50936068,
-   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-   "url": null,
-   "domain": null,
-   "rank": 43,
-   "rank_change": -34,
-   "score": 113,
-   "score_gain": 83,
-   "comment_gain": 29,
-   "hours_between": 5.51,
-   "points_per_hour": 15.1,
-   "gain_since_first_seen": 83,
-   "first_seen": "2026-12-17T15:02:14Z"
-  },
-  {
-   "story_id": 50877720,
-   "title": "2027 is prime year",
-   "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-   "domain": "community.wolfram.com",
-   "rank": 38,
-   "rank_change": -30,
-   "score": 308,
-   "score_gain": 80,
-   "comment_gain": 30,
-   "hours_between": 5.51,
-   "points_per_hour": 14.5,
-   "gain_since_first_seen": 80,
-   "first_seen": "2026-12-17T15:02:14Z"
-  },
-  {
-   "story_id": 50900902,
-   "title": "FreeBSD 15.2",
-   "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-   "domain": "freebsd.org",
-   "rank": 47,
-   "rank_change": -35,
-   "score": 246,
-   "score_gain": 53,
-   "comment_gain": 14,
-   "hours_between": 5.51,
-   "points_per_hour": 9.6,
-   "gain_since_first_seen": 240,
-   "first_seen": "2026-12-17T05:44:08Z"
+   "story_id": 50939439,
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "domain": "terra.security",
+   "rank": 9,
+   "rank_change": -4,
+   "score": 393,
+   "score_gain": 259,
+   "comment_gain": 117,
+   "hours_between": 8.65,
+   "points_per_hour": 29.9,
+   "gain_since_first_seen": 259,
+   "first_seen": "2026-12-17T20:32:57Z"
   },
   {
    "story_id": 50934614,
-   "title": "UK House of Lords to be replaced with elected Senate",
+   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
    "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
    "domain": "bbc.co.uk",
-   "rank": 19,
-   "rank_change": 28,
-   "score": 79,
-   "score_gain": 52,
-   "comment_gain": 53,
-   "hours_between": 5.51,
-   "points_per_hour": 9.4,
-   "gain_since_first_seen": 52,
+   "rank": 14,
+   "rank_change": 5,
+   "score": 318,
+   "score_gain": 239,
+   "comment_gain": 263,
+   "hours_between": 8.65,
+   "points_per_hour": 27.6,
+   "gain_since_first_seen": 291,
    "first_seen": "2026-12-17T15:02:14Z"
+  },
+  {
+   "story_id": 50938868,
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "domain": "anthropic.com",
+   "rank": 11,
+   "rank_change": -7,
+   "score": 540,
+   "score_gain": 229,
+   "comment_gain": 160,
+   "hours_between": 8.65,
+   "points_per_hour": 26.5,
+   "gain_since_first_seen": 229,
+   "first_seen": "2026-12-17T20:32:57Z"
+  },
+  {
+   "story_id": 50931374,
+   "title": "Reflections on xkcd's \u201cInternet Friends\u201d",
+   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+   "domain": "standingpad.org",
+   "rank": 19,
+   "rank_change": 10,
+   "score": 488,
+   "score_gain": 220,
+   "comment_gain": 129,
+   "hours_between": 8.65,
+   "points_per_hour": 25.4,
+   "gain_since_first_seen": 220,
+   "first_seen": "2026-12-17T20:32:57Z"
+  },
+  {
+   "story_id": 50936753,
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "domain": "opencode.ai",
+   "rank": 5,
+   "rank_change": -2,
+   "score": 868,
+   "score_gain": 211,
+   "comment_gain": 151,
+   "hours_between": 8.65,
+   "points_per_hour": 24.4,
+   "gain_since_first_seen": 211,
+   "first_seen": "2026-12-17T20:32:57Z"
   }
  ],
  "score_trajectories": [
@@ -360,64 +360,34 @@
    "rank": 15
   },
   {
-   "story_id": 50924202,
-   "ts": "2026-12-16T23:01:04Z",
-   "score": 1810,
-   "rank": 1
-  },
-  {
-   "story_id": 50924202,
-   "ts": "2026-12-17T05:44:08Z",
-   "score": 2728,
-   "rank": 2
-  },
-  {
-   "story_id": 50924202,
-   "ts": "2026-12-17T15:02:14Z",
-   "score": 3593,
-   "rank": 4
-  },
-  {
-   "story_id": 50924202,
-   "ts": "2026-12-17T20:32:57Z",
-   "score": 3826,
-   "rank": 40
-  },
-  {
-   "story_id": 50925154,
-   "ts": "2026-12-16T23:01:04Z",
-   "score": 445,
-   "rank": 2
-  },
-  {
-   "story_id": 50925154,
-   "ts": "2026-12-17T05:44:08Z",
-   "score": 909,
-   "rank": 3
-  },
-  {
-   "story_id": 50925154,
-   "ts": "2026-12-17T15:02:14Z",
-   "score": 1512,
-   "rank": 7
-  },
-  {
-   "story_id": 50925154,
-   "ts": "2026-12-17T20:32:57Z",
-   "score": 1683,
-   "rank": 30
-  },
-  {
-   "story_id": 50933107,
-   "ts": "2026-12-17T15:02:14Z",
-   "score": 413,
+   "story_id": 50924121,
+   "ts": "2026-12-18T05:12:10Z",
+   "score": 2286,
    "rank": 6
   },
   {
-   "story_id": 50933107,
+   "story_id": 50928360,
    "ts": "2026-12-17T20:32:57Z",
-   "score": 632,
-   "rank": 23
+   "score": 31,
+   "rank": 9
+  },
+  {
+   "story_id": 50928360,
+   "ts": "2026-12-18T05:12:10Z",
+   "score": 431,
+   "rank": 16
+  },
+  {
+   "story_id": 50930817,
+   "ts": "2026-12-17T20:32:57Z",
+   "score": 97,
+   "rank": 6
+  },
+  {
+   "story_id": 50930817,
+   "ts": "2026-12-18T05:12:10Z",
+   "score": 529,
+   "rank": 12
   },
   {
    "story_id": 50936183,
@@ -430,14 +400,32 @@
    "ts": "2026-12-17T20:32:57Z",
    "score": 980,
    "rank": 2
+  },
+  {
+   "story_id": 50936183,
+   "ts": "2026-12-18T05:12:10Z",
+   "score": 1377,
+   "rank": 2
+  },
+  {
+   "story_id": 50940325,
+   "ts": "2026-12-17T20:32:57Z",
+   "score": 382,
+   "rank": 1
+  },
+  {
+   "story_id": 50940325,
+   "ts": "2026-12-18T05:12:10Z",
+   "score": 1131,
+   "rank": 1
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 52,
-   "avg_score": 207.8,
-   "median_score": 135.5
+   "stories": 56,
+   "avg_score": 203.9,
+   "median_score": 129.5
   },
   {
    "hour": 1,
@@ -447,38 +435,38 @@
   },
   {
    "hour": 2,
-   "stories": 39,
-   "avg_score": 264.6,
-   "median_score": 189.0
+   "stories": 41,
+   "avg_score": 252.7,
+   "median_score": 183.0
   },
   {
    "hour": 3,
-   "stories": 52,
-   "avg_score": 187.8,
-   "median_score": 133.5
+   "stories": 53,
+   "avg_score": 184.3,
+   "median_score": 126.0
   },
   {
    "hour": 4,
    "stories": 41,
-   "avg_score": 199.8,
-   "median_score": 144.0
+   "avg_score": 210.3,
+   "median_score": 146.0
   },
   {
    "hour": 5,
    "stories": 44,
-   "avg_score": 185.0,
+   "avg_score": 190.0,
    "median_score": 147.5
   },
   {
    "hour": 6,
-   "stories": 31,
-   "avg_score": 227.6,
-   "median_score": 126.0
+   "stories": 32,
+   "avg_score": 225.5,
+   "median_score": 126.5
   },
   {
    "hour": 7,
    "stories": 20,
-   "avg_score": 258.4,
+   "avg_score": 261.4,
    "median_score": 151.5
   },
   {
@@ -508,205 +496,205 @@
   {
    "hour": 12,
    "stories": 90,
-   "avg_score": 269.4,
-   "median_score": 92.5
+   "avg_score": 272.1,
+   "median_score": 95.0
   },
   {
    "hour": 13,
    "stories": 103,
-   "avg_score": 193.1,
-   "median_score": 112.0
+   "avg_score": 193.9,
+   "median_score": 116.0
   },
   {
    "hour": 14,
    "stories": 137,
-   "avg_score": 206.4,
+   "avg_score": 212.6,
    "median_score": 96.0
   },
   {
    "hour": 15,
    "stories": 149,
-   "avg_score": 168.6,
+   "avg_score": 170.5,
    "median_score": 92.0
   },
   {
    "hour": 16,
    "stories": 124,
-   "avg_score": 199.1,
-   "median_score": 76.0
+   "avg_score": 199.9,
+   "median_score": 76.5
   },
   {
    "hour": 17,
    "stories": 137,
-   "avg_score": 233.3,
-   "median_score": 116.0
+   "avg_score": 237.8,
+   "median_score": 118.0
   },
   {
    "hour": 18,
    "stories": 127,
-   "avg_score": 270.1,
+   "avg_score": 286.9,
    "median_score": 127.0
   },
   {
    "hour": 19,
-   "stories": 112,
-   "avg_score": 204.1,
-   "median_score": 90.0
+   "stories": 113,
+   "avg_score": 204.2,
+   "median_score": 94.0
   },
   {
    "hour": 20,
-   "stories": 79,
-   "avg_score": 211.3,
-   "median_score": 106.0
+   "stories": 81,
+   "avg_score": 213.3,
+   "median_score": 109.0
   },
   {
    "hour": 21,
-   "stories": 88,
-   "avg_score": 213.9,
-   "median_score": 106.5
+   "stories": 91,
+   "avg_score": 210.0,
+   "median_score": 105.0
   },
   {
    "hour": 22,
-   "stories": 62,
-   "avg_score": 178.0,
-   "median_score": 113.0
+   "stories": 67,
+   "avg_score": 169.5,
+   "median_score": 109.0
   },
   {
    "hour": 23,
    "stories": 41,
-   "avg_score": 284.4,
+   "avg_score": 286.3,
    "median_score": 194.0
   }
  ],
  "keywords": [
   {
    "word": "google",
-   "stories": 4,
-   "total_score": 912
+   "stories": 3,
+   "total_score": 1516
   },
   {
-   "word": "release",
-   "stories": 3,
-   "total_score": 245
+   "word": "end",
+   "stories": 2,
+   "total_score": 3925
   },
   {
    "word": "friends",
    "stories": 2,
-   "total_score": 1222
+   "total_score": 2774
   },
   {
    "word": "internet",
    "stories": 2,
-   "total_score": 1222
+   "total_score": 2774
   },
   {
-   "word": "web",
+   "word": "own",
    "stories": 2,
-   "total_score": 723
+   "total_score": 1777
   },
   {
-   "word": "php",
+   "word": "desktop",
    "stories": 2,
-   "total_score": 307
+   "total_score": 880
+  },
+  {
+   "word": "bypass",
+   "stories": 2,
+   "total_score": 549
+  },
+  {
+   "word": "injection",
+   "stories": 2,
+   "total_score": 238
   },
   {
    "word": "life",
    "stories": 2,
-   "total_score": 105
+   "total_score": 180
   },
   {
-   "word": "success",
+   "word": "code",
    "stories": 2,
-   "total_score": 65
+   "total_score": 74
   },
   {
-   "word": "time",
+   "word": "red",
    "stories": 2,
-   "total_score": 45
+   "total_score": 69
+  },
+  {
+   "word": "harness",
+   "stories": 2,
+   "total_score": 56
   },
   {
    "word": "anna",
    "stories": 1,
-   "total_score": 3826
+   "total_score": 3876
   },
   {
    "word": "archive",
    "stories": 1,
-   "total_score": 3826
-  },
-  {
-   "word": "end",
-   "stories": 1,
-   "total_score": 3826
-  },
-  {
-   "word": "own",
-   "stories": 1,
-   "total_score": 1683
+   "total_score": 3876
   },
   {
    "word": "phone",
    "stories": 1,
-   "total_score": 1683
+   "total_score": 1773
   },
   {
    "word": "bill",
    "stories": 1,
-   "total_score": 980
+   "total_score": 1377
   },
   {
    "word": "generational",
    "stories": 1,
-   "total_score": 980
+   "total_score": 1377
   },
   {
    "word": "mistake",
    "stories": 1,
-   "total_score": 980
+   "total_score": 1377
   },
   {
    "word": "passage",
    "stories": 1,
-   "total_score": 980
+   "total_score": 1377
   },
   {
-   "word": "desktop",
+   "word": "flash",
    "stories": 1,
-   "total_score": 657
-  },
-  {
-   "word": "electron",
-   "stories": 1,
-   "total_score": 657
+   "total_score": 1131
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 17
+   "stories": 12
   },
   {
    "bucket": "50-99",
-   "stories": 11
+   "stories": 7
   },
   {
    "bucket": "100-249",
-   "stories": 10
+   "stories": 16
   },
   {
    "bucket": "250-499",
-   "stories": 5
+   "stories": 6
   },
   {
    "bucket": "500+",
-   "stories": 7
+   "stories": 9
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 159,
-   "total_score": 33061
+   "stories": 162,
+   "total_score": 33248
   },
   {
    "domain": "twitter.com",
@@ -714,14 +702,14 @@
    "total_score": 7439
   },
   {
+   "domain": "arxiv.org",
+   "stories": 16,
+   "total_score": 1990
+  },
+  {
    "domain": "nytimes.com",
    "stories": 14,
    "total_score": 2435
-  },
-  {
-   "domain": "arxiv.org",
-   "stories": 14,
-   "total_score": 1958
   },
   {
    "domain": "blog.google",
@@ -776,14 +764,14 @@
   {
    "author": "gmays",
    "stories": 17,
-   "total_score": 2342,
-   "avg_score": 138.0
+   "total_score": 2356,
+   "avg_score": 139.0
   },
   {
    "author": "acossta",
    "stories": 16,
-   "total_score": 3610,
-   "avg_score": 226.0
+   "total_score": 3839,
+   "avg_score": 240.0
   },
   {
    "author": "DeepLogin",
@@ -806,8 +794,8 @@
   {
    "author": "tosh",
    "stories": 14,
-   "total_score": 2309,
-   "avg_score": 165.0
+   "total_score": 2355,
+   "avg_score": 168.0
   },
   {
    "author": "dverlaeckt80",
@@ -1050,6 +1038,12 @@
    "stories": 50,
    "avg_score": 272.6,
    "rolling_7d_avg": 245.1
+  },
+  {
+   "day": "2026-12-18",
+   "stories": 50,
+   "avg_score": 375.8,
+   "rolling_7d_avg": 258.9
   }
  ]
 }
