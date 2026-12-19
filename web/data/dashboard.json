@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-19T19:48:15.616193+00:00",
-  "duration_s": 0.72,
+  "finished_at": "2026-12-19T22:58:58.935363+00:00",
+  "duration_s": 0.52,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 10903,
+  "raw_bytes": 12578,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,323 +72,281 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-19T19:48:14+00:00",
+  "snapshot_ts": "2026-12-19T22:58:58+00:00",
   "oldest_story": "2026-12-15T15:00:07+00:00",
-  "newest_story": "2026-12-19T19:26:41+00:00",
-  "total_points": 13576,
+  "newest_story": "2026-12-19T22:47:07+00:00",
+  "total_points": 12095,
   "unique_authors": 46,
   "days_of_history": 41,
-  "stories_in_history": 1830,
-  "runs_observed": 90,
-  "parquet_bytes": 16003
+  "stories_in_history": 1833,
+  "runs_observed": 91,
+  "parquet_bytes": 21879
  },
  "top_stories": [
   {
-   "rank": 37,
-   "title": "Anna's Archive Torrent Swarm Triage",
-   "url": "https://project-elyx.github.io/ATor/",
-   "domain": "project-elyx.github.io",
-   "author": "rendx",
-   "score": 1418,
-   "comment_count": 371,
-   "age_hours": 25.7,
-   "points_per_hour": 55.2
-  },
-  {
-   "rank": 4,
+   "rank": 10,
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "url": "https://twitter.com/mark_k/status/2134189805395120497",
    "domain": "twitter.com",
    "author": "fauigerzigerk",
-   "score": 1248,
-   "comment_count": 497,
-   "age_hours": 5.7,
-   "points_per_hour": 219.1
+   "score": 1784,
+   "comment_count": 658,
+   "age_hours": 8.9,
+   "points_per_hour": 201.0
   },
   {
-   "rank": 1,
+   "rank": 11,
    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
    "url": "https://github.com/the-shop/mitnc",
    "domain": "github.com",
    "author": "grej",
-   "score": 1006,
-   "comment_count": 277,
-   "age_hours": 3.6,
-   "points_per_hour": 282.9
+   "score": 1512,
+   "comment_count": 384,
+   "age_hours": 6.7,
+   "points_per_hour": 224.5
   },
   {
-   "rank": 7,
+   "rank": 47,
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "domain": "project-elyx.github.io",
+   "author": "rendx",
+   "score": 1434,
+   "comment_count": 377,
+   "age_hours": 28.9,
+   "points_per_hour": 49.6
+  },
+  {
+   "rank": 17,
    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
    "url": null,
    "domain": null,
    "author": "0-day",
-   "score": 905,
-   "comment_count": 276,
-   "age_hours": 11.7,
-   "points_per_hour": 77.2
+   "score": 1023,
+   "comment_count": 305,
+   "age_hours": 14.9,
+   "points_per_hour": 68.7
   },
   {
-   "rank": 20,
-   "title": "Muse Glimmer 1.5",
-   "url": "https://dev.meta.ai/models/muse-glimmer",
-   "domain": "dev.meta.ai",
-   "author": "giancarlostoro",
-   "score": 716,
-   "comment_count": 213,
-   "age_hours": 22.4,
-   "points_per_hour": 32.0
+   "rank": 1,
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "url": null,
+   "domain": null,
+   "author": "f6v",
+   "score": 871,
+   "comment_count": 297,
+   "age_hours": 4.5,
+   "points_per_hour": 193.9
   },
   {
-   "rank": 16,
+   "rank": 50,
    "title": "Expanding our safeguards on AI research",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "domain": "anthropic.com",
    "author": "surprisetalk",
-   "score": 669,
-   "comment_count": 720,
-   "age_hours": 18.0,
-   "points_per_hour": 37.1
+   "score": 744,
+   "comment_count": 759,
+   "age_hours": 21.2,
+   "points_per_hour": 35.0
   },
   {
-   "rank": 28,
-   "title": "GTA VI Now Playable at 30 FPS on Linux",
-   "url": "https://portwatch-vi.xyz/",
-   "domain": "portwatch-vi.xyz",
-   "author": "notfried",
-   "score": 666,
-   "comment_count": 626,
-   "age_hours": 22.0,
-   "points_per_hour": 30.3
+   "rank": 39,
+   "title": "The wastefulness of tech",
+   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "domain": "tadaima.bearblog.dev",
+   "author": "ExMachina73",
+   "score": 403,
+   "comment_count": 265,
+   "age_hours": 9.5,
+   "points_per_hour": 42.5
   },
   {
-   "rank": 42,
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "domain": "modulovalue.com",
-   "author": "modulovalue",
-   "score": 547,
-   "comment_count": 145,
-   "age_hours": 20.5,
-   "points_per_hour": 26.7
+   "rank": 49,
+   "title": "Ask HN: How can one help improve open models?",
+   "url": null,
+   "domain": null,
+   "author": "qwertyforce",
+   "score": 396,
+   "comment_count": 151,
+   "age_hours": 19.9,
+   "points_per_hour": 19.9
   },
   {
-   "rank": 44,
-   "title": "GPT\u2011Live\u20111.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "domain": "openai.com",
-   "author": "ilkkao",
-   "score": 465,
-   "comment_count": 204,
-   "age_hours": 27.7,
-   "points_per_hour": 16.8
+   "rank": 16,
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": null,
+   "domain": null,
+   "author": "neya",
+   "score": 289,
+   "comment_count": 47,
+   "age_hours": 3.7,
+   "points_per_hour": 78.6
   },
   {
-   "rank": 35,
-   "title": "New versions of CockroachDB are going to be closed source",
-   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-   "domain": "cockroachlabs.com",
-   "author": "aghuang",
-   "score": 439,
-   "comment_count": 267,
-   "age_hours": 23.0,
-   "points_per_hour": 19.1
+   "rank": 38,
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "domain": "about.gitlab.com",
+   "author": "kuahyeow",
+   "score": 285,
+   "comment_count": 41,
+   "age_hours": 19.4,
+   "points_per_hour": 14.7
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 50968353,
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "url": null,
+   "domain": null,
+   "rank": 1,
+   "rank_change": 1,
+   "score": 871,
+   "score_gain": 628,
+   "comment_gain": 209,
+   "hours_between": 3.18,
+   "points_per_hour": 197.6,
+   "gain_since_first_seen": 628,
+   "first_seen": "2026-12-19T19:48:14Z"
+  },
+  {
+   "story_id": 50965083,
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "domain": "twitter.com",
+   "rank": 10,
+   "rank_change": -6,
+   "score": 1784,
+   "score_gain": 536,
+   "comment_gain": 161,
+   "hours_between": 3.18,
+   "points_per_hour": 168.6,
+   "gain_since_first_seen": 536,
+   "first_seen": "2026-12-19T19:48:14Z"
+  },
+  {
+   "story_id": 50966598,
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "domain": "github.com",
+   "rank": 11,
+   "rank_change": -10,
+   "score": 1512,
+   "score_gain": 506,
+   "comment_gain": 107,
+   "hours_between": 3.18,
+   "points_per_hour": 159.2,
+   "gain_since_first_seen": 506,
+   "first_seen": "2026-12-19T19:48:14Z"
+  },
+  {
+   "story_id": 50965782,
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "domain": "theregister.com",
+   "rank": 12,
+   "rank_change": -4,
+   "score": 216,
+   "score_gain": 136,
+   "comment_gain": 131,
+   "hours_between": 3.18,
+   "points_per_hour": 42.8,
+   "gain_since_first_seen": 136,
+   "first_seen": "2026-12-19T19:48:14Z"
+  },
   {
    "story_id": 50962809,
    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
    "url": null,
    "domain": null,
-   "rank": 7,
-   "rank_change": -5,
-   "score": 905,
-   "score_gain": 401,
-   "comment_gain": 154,
-   "hours_between": 5.71,
-   "points_per_hour": 70.2,
-   "gain_since_first_seen": 401,
+   "rank": 17,
+   "rank_change": -10,
+   "score": 1023,
+   "score_gain": 118,
+   "comment_gain": 29,
+   "hours_between": 3.18,
+   "points_per_hour": 37.1,
+   "gain_since_first_seen": 519,
    "first_seen": "2026-12-19T14:05:37Z"
   },
   {
-   "story_id": 50964784,
-   "title": "The wastefulness of tech",
-   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-   "domain": "tadaima.bearblog.dev",
-   "rank": 18,
-   "rank_change": -17,
-   "score": 370,
-   "score_gain": 337,
-   "comment_gain": 229,
-   "hours_between": 5.71,
-   "points_per_hour": 59.0,
-   "gain_since_first_seen": 337,
-   "first_seen": "2026-12-19T14:05:37Z"
+   "story_id": 50968279,
+   "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+   "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+   "domain": "latimes.com",
+   "rank": 29,
+   "rank_change": -14,
+   "score": 146,
+   "score_gain": 96,
+   "comment_gain": 65,
+   "hours_between": 3.18,
+   "points_per_hour": 30.2,
+   "gain_since_first_seen": 96,
+   "first_seen": "2026-12-19T19:48:14Z"
   },
   {
-   "story_id": 50964854,
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "domain": "npr.org",
-   "rank": 50,
-   "rank_change": -26,
-   "score": 295,
-   "score_gain": 286,
-   "comment_gain": 185,
-   "hours_between": 5.71,
-   "points_per_hour": 50.1,
-   "gain_since_first_seen": 286,
-   "first_seen": "2026-12-19T14:05:37Z"
-  },
-  {
-   "story_id": 50955002,
-   "title": "Anna's Archive Torrent Swarm Triage",
-   "url": "https://project-elyx.github.io/ATor/",
-   "domain": "project-elyx.github.io",
-   "rank": 37,
-   "rank_change": -34,
-   "score": 1418,
-   "score_gain": 133,
-   "comment_gain": 26,
-   "hours_between": 5.71,
-   "points_per_hour": 23.3,
-   "gain_since_first_seen": 946,
-   "first_seen": "2026-12-18T20:29:45Z"
-  },
-  {
-   "story_id": 50957790,
-   "title": "GTA VI Now Playable at 30 FPS on Linux",
-   "url": "https://portwatch-vi.xyz/",
-   "domain": "portwatch-vi.xyz",
+   "story_id": 50969015,
+   "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+   "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+   "domain": "mcall.com",
    "rank": 28,
    "rank_change": -19,
-   "score": 666,
-   "score_gain": 117,
-   "comment_gain": 162,
-   "hours_between": 5.71,
-   "points_per_hour": 20.5,
-   "gain_since_first_seen": 366,
+   "score": 98,
+   "score_gain": 94,
+   "comment_gain": 22,
+   "hours_between": 3.18,
+   "points_per_hour": 29.6,
+   "gain_since_first_seen": 94,
+   "first_seen": "2026-12-19T19:48:14Z"
+  },
+  {
+   "story_id": 50966333,
+   "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+   "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+   "domain": "jeffgeerling.com",
+   "rank": 30,
+   "rank_change": -20,
+   "score": 269,
+   "score_gain": 80,
+   "comment_gain": 26,
+   "hours_between": 3.18,
+   "points_per_hour": 25.2,
+   "gain_since_first_seen": 80,
+   "first_seen": "2026-12-19T19:48:14Z"
+  },
+  {
+   "story_id": 50960304,
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "domain": "anthropic.com",
+   "rank": 50,
+   "rank_change": -34,
+   "score": 744,
+   "score_gain": 75,
+   "comment_gain": 39,
+   "hours_between": 3.18,
+   "points_per_hour": 23.6,
+   "gain_since_first_seen": 543,
    "first_seen": "2026-12-19T05:00:57Z"
   },
   {
-   "story_id": 50961089,
-   "title": "Gitlab.com now supports post-quantum SSH keys",
-   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-   "domain": "about.gitlab.com",
-   "rank": 25,
-   "rank_change": -15,
-   "score": 268,
-   "score_gain": 102,
-   "comment_gain": 18,
-   "hours_between": 5.71,
-   "points_per_hour": 17.9,
-   "gain_since_first_seen": 102,
-   "first_seen": "2026-12-19T14:05:37Z"
-  },
-  {
-   "story_id": 50957517,
-   "title": "Muse Glimmer 1.5",
-   "url": "https://dev.meta.ai/models/muse-glimmer",
-   "domain": "dev.meta.ai",
-   "rank": 20,
-   "rank_change": -15,
-   "score": 716,
-   "score_gain": 90,
-   "comment_gain": 30,
-   "hours_between": 5.71,
-   "points_per_hour": 15.8,
-   "gain_since_first_seen": 305,
-   "first_seen": "2026-12-19T05:00:57Z"
-  },
-  {
-   "story_id": 50960211,
-   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-   "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-   "domain": "weirdware.io",
-   "rank": 22,
-   "rank_change": -16,
-   "score": 402,
-   "score_gain": 88,
-   "comment_gain": 61,
-   "hours_between": 5.71,
-   "points_per_hour": 15.4,
-   "gain_since_first_seen": 291,
-   "first_seen": "2026-12-19T05:00:57Z"
-  },
-  {
-   "story_id": 50920154,
-   "title": "What Happened to 3dfx",
-   "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
-   "domain": "dfarq.homeip.net",
-   "rank": 17,
-   "rank_change": -13,
-   "score": 169,
-   "score_gain": 84,
-   "comment_gain": 51,
-   "hours_between": 5.71,
-   "points_per_hour": 14.7,
-   "gain_since_first_seen": 84,
-   "first_seen": "2026-12-19T14:05:37Z"
-  },
-  {
-   "story_id": 50919853,
-   "title": "The Missing IBM Slides",
-   "url": "https://mylesmarino.com/posts/ibm",
-   "domain": "mylesmarino.com",
-   "rank": 26,
-   "rank_change": -19,
-   "score": 195,
-   "score_gain": 83,
-   "comment_gain": 14,
-   "hours_between": 5.71,
-   "points_per_hour": 14.5,
-   "gain_since_first_seen": 83,
-   "first_seen": "2026-12-19T14:05:37Z"
+   "story_id": 50967977,
+   "title": "Brilliant computer chip Din\u00e9 weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "domain": "righto.com",
+   "rank": 9,
+   "rank_change": -6,
+   "score": 111,
+   "score_gain": 65,
+   "comment_gain": 5,
+   "hours_between": 3.18,
+   "points_per_hour": 20.4,
+   "gain_since_first_seen": 65,
+   "first_seen": "2026-12-19T19:48:14Z"
   }
  ],
  "score_trajectories": [
-  {
-   "story_id": 50955002,
-   "ts": "2026-12-18T20:29:45Z",
-   "score": 472,
-   "rank": 1
-  },
-  {
-   "story_id": 50955002,
-   "ts": "2026-12-19T05:00:57Z",
-   "score": 979,
-   "rank": 2
-  },
-  {
-   "story_id": 50955002,
-   "ts": "2026-12-19T14:05:37Z",
-   "score": 1285,
-   "rank": 3
-  },
-  {
-   "story_id": 50955002,
-   "ts": "2026-12-19T19:48:14Z",
-   "score": 1418,
-   "rank": 37
-  },
-  {
-   "story_id": 50957790,
-   "ts": "2026-12-19T05:00:57Z",
-   "score": 300,
-   "rank": 21
-  },
-  {
-   "story_id": 50957790,
-   "ts": "2026-12-19T14:05:37Z",
-   "score": 549,
-   "rank": 9
-  },
-  {
-   "story_id": 50957790,
-   "ts": "2026-12-19T19:48:14Z",
-   "score": 666,
-   "rank": 28
-  },
   {
    "story_id": 50962809,
    "ts": "2026-12-19T14:05:37Z",
@@ -402,54 +360,84 @@
    "rank": 7
   },
   {
-   "story_id": 50964784,
-   "ts": "2026-12-19T14:05:37Z",
-   "score": 33,
+   "story_id": 50962809,
+   "ts": "2026-12-19T22:58:58Z",
+   "score": 1023,
+   "rank": 17
+  },
+  {
+   "story_id": 50965083,
+   "ts": "2026-12-19T19:48:14Z",
+   "score": 1248,
+   "rank": 4
+  },
+  {
+   "story_id": 50965083,
+   "ts": "2026-12-19T22:58:58Z",
+   "score": 1784,
+   "rank": 10
+  },
+  {
+   "story_id": 50965782,
+   "ts": "2026-12-19T19:48:14Z",
+   "score": 80,
+   "rank": 8
+  },
+  {
+   "story_id": 50965782,
+   "ts": "2026-12-19T22:58:58Z",
+   "score": 216,
+   "rank": 12
+  },
+  {
+   "story_id": 50966598,
+   "ts": "2026-12-19T19:48:14Z",
+   "score": 1006,
    "rank": 1
   },
   {
-   "story_id": 50964784,
-   "ts": "2026-12-19T19:48:14Z",
-   "score": 370,
-   "rank": 18
+   "story_id": 50966598,
+   "ts": "2026-12-19T22:58:58Z",
+   "score": 1512,
+   "rank": 11
   },
   {
-   "story_id": 50964854,
-   "ts": "2026-12-19T14:05:37Z",
-   "score": 9,
-   "rank": 24
+   "story_id": 50968353,
+   "ts": "2026-12-19T19:48:14Z",
+   "score": 243,
+   "rank": 2
   },
   {
-   "story_id": 50964854,
-   "ts": "2026-12-19T19:48:14Z",
-   "score": 295,
-   "rank": 50
+   "story_id": 50968353,
+   "ts": "2026-12-19T22:58:58Z",
+   "score": 871,
+   "rank": 1
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
    "stories": 54,
-   "avg_score": 217.4,
+   "avg_score": 217.7,
    "median_score": 145.0
   },
   {
    "hour": 1,
    "stories": 46,
-   "avg_score": 245.3,
-   "median_score": 201.5
+   "avg_score": 239.9,
+   "median_score": 186.5
   },
   {
    "hour": 2,
-   "stories": 41,
-   "avg_score": 259.1,
-   "median_score": 188.0
+   "stories": 40,
+   "avg_score": 262.7,
+   "median_score": 188.5
   },
   {
    "hour": 3,
-   "stories": 55,
-   "avg_score": 194.7,
-   "median_score": 144.0
+   "stories": 56,
+   "avg_score": 193.5,
+   "median_score": 142.5
   },
   {
    "hour": 4,
@@ -459,15 +447,15 @@
   },
   {
    "hour": 5,
-   "stories": 47,
-   "avg_score": 193.9,
-   "median_score": 150.0
+   "stories": 46,
+   "avg_score": 195.8,
+   "median_score": 152.5
   },
   {
    "hour": 6,
-   "stories": 33,
-   "avg_score": 229.4,
-   "median_score": 126.0
+   "stories": 32,
+   "avg_score": 235.4,
+   "median_score": 126.5
   },
   {
    "hour": 7,
@@ -478,13 +466,13 @@
   {
    "hour": 8,
    "stories": 42,
-   "avg_score": 279.0,
+   "avg_score": 281.8,
    "median_score": 180.0
   },
   {
    "hour": 9,
    "stories": 34,
-   "avg_score": 175.5,
+   "avg_score": 175.6,
    "median_score": 133.0
   },
   {
@@ -495,217 +483,217 @@
   },
   {
    "hour": 11,
-   "stories": 54,
-   "avg_score": 291.6,
-   "median_score": 140.5
+   "stories": 55,
+   "avg_score": 287.3,
+   "median_score": 139.0
   },
   {
    "hour": 12,
-   "stories": 93,
-   "avg_score": 267.7,
-   "median_score": 95.0
+   "stories": 95,
+   "avg_score": 262.5,
+   "median_score": 90.0
   },
   {
    "hour": 13,
    "stories": 107,
-   "avg_score": 202.1,
+   "avg_score": 200.3,
    "median_score": 112.0
   },
   {
    "hour": 14,
-   "stories": 145,
-   "avg_score": 217.8,
-   "median_score": 99.0
+   "stories": 146,
+   "avg_score": 221.1,
+   "median_score": 100.0
   },
   {
    "hour": 15,
    "stories": 153,
-   "avg_score": 169.0,
-   "median_score": 91.0
+   "avg_score": 170.7,
+   "median_score": 96.0
   },
   {
    "hour": 16,
-   "stories": 133,
-   "avg_score": 204.8,
-   "median_score": 76.0
+   "stories": 132,
+   "avg_score": 208.8,
+   "median_score": 77.5
   },
   {
    "hour": 17,
-   "stories": 143,
-   "avg_score": 231.1,
-   "median_score": 110.0
+   "stories": 144,
+   "avg_score": 231.0,
+   "median_score": 112.0
   },
   {
    "hour": 18,
-   "stories": 140,
-   "avg_score": 289.2,
-   "median_score": 117.5
+   "stories": 139,
+   "avg_score": 295.7,
+   "median_score": 122.0
   },
   {
    "hour": 19,
-   "stories": 115,
-   "avg_score": 205.0,
-   "median_score": 86.0
+   "stories": 116,
+   "avg_score": 203.1,
+   "median_score": 90.0
   },
   {
    "hour": 20,
-   "stories": 84,
-   "avg_score": 224.3,
-   "median_score": 113.5
+   "stories": 83,
+   "avg_score": 213.3,
+   "median_score": 106.0
   },
   {
    "hour": 21,
-   "stories": 91,
-   "avg_score": 224.7,
-   "median_score": 108.0
+   "stories": 92,
+   "avg_score": 209.5,
+   "median_score": 104.0
   },
   {
    "hour": 22,
-   "stories": 63,
-   "avg_score": 180.0,
-   "median_score": 114.0
+   "stories": 66,
+   "avg_score": 172.8,
+   "median_score": 110.5
   },
   {
    "hour": 23,
-   "stories": 43,
-   "avg_score": 285.1,
+   "stories": 41,
+   "avg_score": 284.4,
    "median_score": 194.0
   }
  ],
  "keywords": [
   {
-   "word": "linux",
-   "stories": 4,
-   "total_score": 1173
-  },
-  {
-   "word": "anthropic",
+   "word": "claude",
    "stories": 3,
-   "total_score": 2090
+   "total_score": 1709
   },
   {
    "word": "open",
    "stories": 3,
-   "total_score": 484
-  },
-  {
-   "word": "anna",
-   "stories": 2,
-   "total_score": 1762
-  },
-  {
-   "word": "archive",
-   "stories": 2,
-   "total_score": 1762
-  },
-  {
-   "word": "playable",
-   "stories": 2,
-   "total_score": 1068
+   "total_score": 623
   },
   {
    "word": "license",
    "stories": 2,
-   "total_score": 1010
+   "total_score": 1610
   },
   {
-   "word": "source",
+   "word": "code",
    "stories": 2,
-   "total_score": 505
+   "total_score": 995
+  },
+  {
+   "word": "research",
+   "stories": 2,
+   "total_score": 913
   },
   {
    "word": "tech",
    "stories": 2,
-   "total_score": 431
-  },
-  {
-   "word": "breach",
-   "stories": 2,
-   "total_score": 427
+   "total_score": 487
   },
   {
    "word": "help",
    "stories": 2,
-   "total_score": 418
+   "total_score": 454
   },
   {
-   "word": "say",
+   "word": "woman",
    "stories": 2,
-   "total_score": 345
+   "total_score": 378
   },
   {
    "word": "still",
    "stories": 2,
-   "total_score": 291
+   "total_score": 313
   },
   {
-   "word": "computer",
+   "word": "ssh",
    "stories": 2,
-   "total_score": 135
+   "total_score": 289
+  },
+  {
+   "word": "linux",
+   "stories": 2,
+   "total_score": 257
+  },
+  {
+   "word": "years",
+   "stories": 2,
+   "total_score": 249
   },
   {
    "word": "cameras",
    "stories": 2,
-   "total_score": 54
+   "total_score": 244
   },
   {
-   "word": "against",
+   "word": "after",
    "stories": 2,
-   "total_score": 33
+   "total_score": 227
+  },
+  {
+   "word": "like",
+   "stories": 2,
+   "total_score": 227
+  },
+  {
+   "word": "computer",
+   "stories": 2,
+   "total_score": 216
   },
   {
    "word": "law",
    "stories": 2,
-   "total_score": 31
+   "total_score": 166
   },
   {
-   "word": "swarm",
-   "stories": 1,
-   "total_score": 1418
+   "word": "against",
+   "stories": 2,
+   "total_score": 156
   },
   {
-   "word": "torrent",
-   "stories": 1,
-   "total_score": 1418
+   "word": "encoder",
+   "stories": 2,
+   "total_score": 68
   },
   {
-   "word": "triage",
+   "word": "anthropic",
    "stories": 1,
-   "total_score": 1418
+   "total_score": 1784
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 15
+   "stories": 16
   },
   {
    "bucket": "50-99",
-   "stories": 9
+   "stories": 10
   },
   {
    "bucket": "100-249",
-   "stories": 6
-  },
-  {
-   "bucket": "250-499",
    "stories": 12
   },
   {
+   "bucket": "250-499",
+   "stories": 6
+  },
+  {
    "bucket": "500+",
-   "stories": 8
+   "stories": 6
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 168,
-   "total_score": 36368
+   "stories": 169,
+   "total_score": 36283
   },
   {
    "domain": "twitter.com",
-   "stories": 33,
-   "total_score": 8705
+   "stories": 32,
+   "total_score": 9223
   },
   {
    "domain": "arxiv.org",
@@ -725,17 +713,17 @@
   {
    "domain": "reuters.com",
    "stories": 12,
-   "total_score": 3129
+   "total_score": 3172
   },
   {
    "domain": "youtube.com",
    "stories": 12,
-   "total_score": 2383
+   "total_score": 2399
   },
   {
    "domain": "openai.com",
    "stories": 10,
-   "total_score": 6277
+   "total_score": 6119
   },
   {
    "domain": "apnews.com",
@@ -751,15 +739,15 @@
  "top_authors": [
   {
    "author": "surprisetalk",
-   "stories": 22,
-   "total_score": 3854,
-   "avg_score": 175.0
+   "stories": 23,
+   "total_score": 3957,
+   "avg_score": 172.0
   },
   {
    "author": "zdw",
-   "stories": 19,
-   "total_score": 5252,
-   "avg_score": 276.0
+   "stories": 18,
+   "total_score": 5215,
+   "avg_score": 290.0
   },
   {
    "author": "speckx",
@@ -1054,8 +1042,8 @@
   {
    "day": "2026-12-19",
    "stories": 50,
-   "avg_score": 271.5,
-   "rolling_7d_avg": 281.3
+   "avg_score": 241.9,
+   "rolling_7d_avg": 277.1
   }
  ]
 }
