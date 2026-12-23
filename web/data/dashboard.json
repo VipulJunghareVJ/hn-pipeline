@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-23T00:26:44.272822+00:00",
-  "duration_s": 0.46,
+  "finished_at": "2026-12-23T11:26:11.338657+00:00",
+  "duration_s": 0.51,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 11887,
+  "raw_bytes": 13493,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,299 +72,281 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-23T00:26:43+00:00",
-  "oldest_story": "2026-12-20T10:44:30+00:00",
-  "newest_story": "2026-12-23T00:08:06+00:00",
-  "total_points": 14558,
+  "snapshot_ts": "2026-12-23T11:26:10+00:00",
+  "oldest_story": "2026-12-16T14:11:47+00:00",
+  "newest_story": "2026-12-23T10:46:08+00:00",
+  "total_points": 17398,
   "unique_authors": 48,
   "days_of_history": 45,
-  "stories_in_history": 2001,
-  "runs_observed": 101,
-  "parquet_bytes": 17252
+  "stories_in_history": 2009,
+  "runs_observed": 102,
+  "parquet_bytes": 16498
  },
  "top_stories": [
   {
-   "rank": 44,
+   "rank": 47,
    "title": "\u201cI can't give you that tokenizer\u201d",
    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
    "domain": "claude.ai",
    "author": "ubutler",
-   "score": 2822,
-   "comment_count": 776,
-   "age_hours": 24.9,
-   "points_per_hour": 113.5
+   "score": 2859,
+   "comment_count": 791,
+   "age_hours": 35.9,
+   "points_per_hour": 79.7
   },
   {
-   "rank": 35,
+   "rank": 38,
    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
    "domain": "comentr.com",
    "author": "hoodied",
-   "score": 1673,
-   "comment_count": 508,
-   "age_hours": 18.4,
-   "points_per_hour": 91.1
+   "score": 1711,
+   "comment_count": 515,
+   "age_hours": 29.3,
+   "points_per_hour": 58.3
   },
   {
    "rank": 3,
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "domain": "mistral.ai",
-   "author": "notfried",
-   "score": 1258,
-   "comment_count": 256,
-   "age_hours": 8.5,
-   "points_per_hour": 148.4
-  },
-  {
-   "rank": 41,
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": null,
-   "domain": null,
-   "author": "fnoef",
-   "score": 1256,
-   "comment_count": 520,
-   "age_hours": 17.1,
-   "points_per_hour": 73.5
-  },
-  {
-   "rank": 1,
    "title": "Starship Caught",
    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
    "domain": "space.com",
    "author": "iamronaldo",
-   "score": 895,
-   "comment_count": 500,
-   "age_hours": 4.7,
-   "points_per_hour": 191.6
+   "score": 1538,
+   "comment_count": 800,
+   "age_hours": 15.7,
+   "points_per_hour": 98.2
+  },
+  {
+   "rank": 25,
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "domain": "mistral.ai",
+   "author": "notfried",
+   "score": 1511,
+   "comment_count": 310,
+   "age_hours": 19.5,
+   "points_per_hour": 77.6
+  },
+  {
+   "rank": 48,
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": null,
+   "domain": null,
+   "author": "fnoef",
+   "score": 1327,
+   "comment_count": 532,
+   "age_hours": 28.1,
+   "points_per_hour": 47.3
+  },
+  {
+   "rank": 4,
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": null,
+   "domain": null,
+   "author": "surprisetalk",
+   "score": 882,
+   "comment_count": 102,
+   "age_hours": 19.2,
+   "points_per_hour": 46.0
+  },
+  {
+   "rank": 26,
+   "title": "Clint Eastwood has died",
+   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "domain": "nytimes.com",
+   "author": "iamronaldo",
+   "score": 752,
+   "comment_count": 163,
+   "age_hours": 9.7,
+   "points_per_hour": 77.3
   },
   {
    "rank": 12,
-   "title": "Linux on Apple Silicon M1-M6",
-   "url": "https://aurorasilicon.org/",
-   "domain": "aurorasilicon.org",
-   "author": "jgoyvaerts",
-   "score": 721,
-   "comment_count": 618,
-   "age_hours": 10.8,
-   "points_per_hour": 66.7
-  },
-  {
-   "rank": 36,
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "domain": "claude.com",
-   "author": "borisjabes",
-   "score": 616,
-   "comment_count": 265,
-   "age_hours": 7.1,
-   "points_per_hour": 86.9
-  },
-  {
-   "rank": 17,
-   "title": "Endometriosis: A cancer-like phenomenon",
-   "url": "https://www.intechopen.com/chapters/1241764",
-   "domain": "intechopen.com",
-   "author": "Topfi",
-   "score": 482,
-   "comment_count": 155,
-   "age_hours": 10.3,
-   "points_per_hour": 46.8
-  },
-  {
-   "rank": 49,
-   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "url": null,
    "domain": null,
-   "author": "iamdamian",
-   "score": 471,
-   "comment_count": 472,
-   "age_hours": 6.2,
-   "points_per_hour": 75.8
+   "author": "brushfoot",
+   "score": 563,
+   "comment_count": 61,
+   "age_hours": 11.0,
+   "points_per_hour": 51.3
   },
   {
-   "rank": 22,
-   "title": "Bosch launches official heat pump APIs for local and remote access",
-   "url": "https://developer.bosch-homecomfortgroup.com/",
-   "domain": "developer.bosch-homecomfortgroup.com",
-   "author": "n03dic0de3",
-   "score": 460,
-   "comment_count": 244,
-   "age_hours": 12.8,
-   "points_per_hour": 35.8
+   "rank": 27,
+   "title": "The Blood programming language",
+   "url": "https://github.com/anomalyco/blood",
+   "domain": "github.com",
+   "author": "closetheloopdev",
+   "score": 509,
+   "comment_count": 258,
+   "age_hours": 14.8,
+   "points_per_hour": 34.4
+  },
+  {
+   "rank": 11,
+   "title": "Verified ZDR",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "domain": "openrouter.ai",
+   "author": "Seattle3503",
+   "score": 491,
+   "comment_count": 216,
+   "age_hours": 14.9,
+   "points_per_hour": 33.0
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 51012156,
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "domain": "space.com",
+   "rank": 3,
+   "rank_change": -2,
+   "score": 1538,
+   "score_gain": 643,
+   "comment_gain": 300,
+   "hours_between": 10.99,
+   "points_per_hour": 58.5,
+   "gain_since_first_seen": 643,
+   "first_seen": "2026-12-23T00:26:43Z"
+  },
+  {
+   "story_id": 51008888,
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": null,
+   "domain": null,
+   "rank": 4,
+   "rank_change": 0,
+   "score": 882,
+   "score_gain": 510,
+   "comment_gain": 57,
+   "hours_between": 10.99,
+   "points_per_hour": 46.4,
+   "gain_since_first_seen": 510,
+   "first_seen": "2026-12-23T00:26:43Z"
+  },
   {
    "story_id": 51008586,
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "url": "https://mistral.ai/news/mistral-discovery/",
    "domain": "mistral.ai",
-   "rank": 3,
-   "rank_change": -2,
-   "score": 1258,
-   "score_gain": 510,
-   "comment_gain": 110,
-   "hours_between": 5.19,
-   "points_per_hour": 98.2,
-   "gain_since_first_seen": 510,
+   "rank": 25,
+   "rank_change": -22,
+   "score": 1511,
+   "score_gain": 253,
+   "comment_gain": 54,
+   "hours_between": 10.99,
+   "points_per_hour": 23.0,
+   "gain_since_first_seen": 763,
    "first_seen": "2026-12-22T19:15:05Z"
   },
   {
-   "story_id": 51010756,
-   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "story_id": 51014479,
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "domain": "mistral.ai",
+   "rank": 13,
+   "rank_change": -6,
+   "score": 344,
+   "score_gain": 243,
+   "comment_gain": 72,
+   "hours_between": 10.99,
+   "points_per_hour": 22.1,
+   "gain_since_first_seen": 243,
+   "first_seen": "2026-12-23T00:26:43Z"
+  },
+  {
+   "story_id": 51013015,
+   "title": "The Blood programming language",
+   "url": "https://github.com/anomalyco/blood",
+   "domain": "github.com",
+   "rank": 27,
+   "rank_change": -19,
+   "score": 509,
+   "score_gain": 233,
+   "comment_gain": 123,
+   "hours_between": 10.99,
+   "points_per_hour": 21.2,
+   "gain_since_first_seen": 233,
+   "first_seen": "2026-12-23T00:26:43Z"
+  },
+  {
+   "story_id": 51008021,
+   "title": "Ask HN: Best book you read in 2026?",
    "url": null,
    "domain": null,
-   "rank": 49,
-   "rank_change": -45,
-   "score": 471,
-   "score_gain": 369,
-   "comment_gain": 419,
-   "hours_between": 5.19,
-   "points_per_hour": 71.0,
-   "gain_since_first_seen": 369,
-   "first_seen": "2026-12-22T19:15:05Z"
+   "rank": 21,
+   "rank_change": -6,
+   "score": 416,
+   "score_gain": 229,
+   "comment_gain": 294,
+   "hours_between": 10.99,
+   "points_per_hour": 20.8,
+   "gain_since_first_seen": 229,
+   "first_seen": "2026-12-23T00:26:43Z"
   },
   {
-   "story_id": 51010557,
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "url": null,
-   "domain": null,
-   "rank": 29,
-   "rank_change": -3,
-   "score": 266,
-   "score_gain": 254,
-   "comment_gain": 145,
-   "hours_between": 5.19,
-   "points_per_hour": 48.9,
-   "gain_since_first_seen": 254,
-   "first_seen": "2026-12-22T19:15:05Z"
+   "story_id": 51012173,
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "domain": "blog.google",
+   "rank": 14,
+   "rank_change": -4,
+   "score": 433,
+   "score_gain": 227,
+   "comment_gain": 140,
+   "hours_between": 10.99,
+   "points_per_hour": 20.7,
+   "gain_since_first_seen": 227,
+   "first_seen": "2026-12-23T00:26:43Z"
   },
   {
-   "story_id": 51002896,
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": null,
-   "domain": null,
-   "rank": 41,
-   "rank_change": -24,
-   "score": 1256,
-   "score_gain": 223,
-   "comment_gain": 75,
-   "hours_between": 5.19,
-   "points_per_hour": 42.9,
-   "gain_since_first_seen": 832,
-   "first_seen": "2026-12-22T11:28:45Z"
+   "story_id": 50998293,
+   "title": "New York governor vetoes threat to the open web",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "domain": "eff.org",
+   "rank": 16,
+   "rank_change": -10,
+   "score": 465,
+   "score_gain": 212,
+   "comment_gain": 64,
+   "hours_between": 10.99,
+   "points_per_hour": 19.3,
+   "gain_since_first_seen": 212,
+   "first_seen": "2026-12-23T00:26:43Z"
   },
   {
-   "story_id": 51009951,
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "domain": "claude.com",
-   "rank": 36,
-   "rank_change": -28,
-   "score": 616,
-   "score_gain": 218,
-   "comment_gain": 65,
-   "hours_between": 5.19,
-   "points_per_hour": 42.0,
-   "gain_since_first_seen": 218,
-   "first_seen": "2026-12-22T19:15:05Z"
+   "story_id": 51012951,
+   "title": "Verified ZDR",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "domain": "openrouter.ai",
+   "rank": 11,
+   "rank_change": -9,
+   "score": 491,
+   "score_gain": 176,
+   "comment_gain": 87,
+   "hours_between": 10.99,
+   "points_per_hour": 16.0,
+   "gain_since_first_seen": 176,
+   "first_seen": "2026-12-23T00:26:43Z"
   },
   {
-   "story_id": 51006486,
-   "title": "Linux on Apple Silicon M1-M6",
-   "url": "https://aurorasilicon.org/",
-   "domain": "aurorasilicon.org",
-   "rank": 12,
-   "rank_change": -3,
-   "score": 721,
-   "score_gain": 170,
-   "comment_gain": 189,
-   "hours_between": 5.19,
-   "points_per_hour": 32.7,
-   "gain_since_first_seen": 170,
-   "first_seen": "2026-12-22T19:15:05Z"
-  },
-  {
-   "story_id": 51002442,
-   "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "domain": "comentr.com",
-   "rank": 35,
-   "rank_change": -29,
-   "score": 1673,
-   "score_gain": 130,
-   "comment_gain": 44,
-   "hours_between": 5.19,
-   "points_per_hour": 25.0,
-   "gain_since_first_seen": 949,
-   "first_seen": "2026-12-22T11:28:45Z"
-  },
-  {
-   "story_id": 51009503,
-   "title": "You probably want to train your own decision model",
-   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-   "domain": "gradiated.com",
-   "rank": 31,
-   "rank_change": -20,
-   "score": 155,
-   "score_gain": 111,
-   "comment_gain": 34,
-   "hours_between": 5.19,
-   "points_per_hour": 21.4,
-   "gain_since_first_seen": 111,
-   "first_seen": "2026-12-22T19:15:05Z"
-  },
-  {
-   "story_id": 51006911,
-   "title": "Endometriosis: A cancer-like phenomenon",
-   "url": "https://www.intechopen.com/chapters/1241764",
-   "domain": "intechopen.com",
-   "rank": 17,
-   "rank_change": -12,
-   "score": 482,
-   "score_gain": 94,
-   "comment_gain": 48,
-   "hours_between": 5.19,
-   "points_per_hour": 18.1,
-   "gain_since_first_seen": 94,
-   "first_seen": "2026-12-22T19:15:05Z"
-  },
-  {
-   "story_id": 51005157,
-   "title": "Bosch launches official heat pump APIs for local and remote access",
-   "url": "https://developer.bosch-homecomfortgroup.com/",
-   "domain": "developer.bosch-homecomfortgroup.com",
-   "rank": 22,
-   "rank_change": -15,
-   "score": 460,
-   "score_gain": 91,
-   "comment_gain": 45,
-   "hours_between": 5.19,
-   "points_per_hour": 17.5,
-   "gain_since_first_seen": 91,
-   "first_seen": "2026-12-22T19:15:05Z"
+   "story_id": 51016173,
+   "title": "A woman who mapped the moon",
+   "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+   "domain": "themarginalian.org",
+   "rank": 28,
+   "rank_change": -17,
+   "score": 135,
+   "score_gain": 123,
+   "comment_gain": 8,
+   "hours_between": 10.99,
+   "points_per_hour": 11.2,
+   "gain_since_first_seen": 123,
+   "first_seen": "2026-12-23T00:26:43Z"
   }
  ],
  "score_trajectories": [
-  {
-   "story_id": 51002896,
-   "ts": "2026-12-22T11:28:45Z",
-   "score": 424,
-   "rank": 5
-  },
-  {
-   "story_id": 51002896,
-   "ts": "2026-12-22T19:15:05Z",
-   "score": 1033,
-   "rank": 17
-  },
-  {
-   "story_id": 51002896,
-   "ts": "2026-12-23T00:26:43Z",
-   "score": 1256,
-   "rank": 41
-  },
   {
    "story_id": 51008586,
    "ts": "2026-12-22T19:15:05Z",
@@ -378,114 +360,132 @@
    "rank": 3
   },
   {
-   "story_id": 51009951,
-   "ts": "2026-12-22T19:15:05Z",
-   "score": 398,
-   "rank": 8
+   "story_id": 51008586,
+   "ts": "2026-12-23T11:26:10Z",
+   "score": 1511,
+   "rank": 25
   },
   {
-   "story_id": 51009951,
+   "story_id": 51008888,
    "ts": "2026-12-23T00:26:43Z",
-   "score": 616,
-   "rank": 36
-  },
-  {
-   "story_id": 51010557,
-   "ts": "2026-12-22T19:15:05Z",
-   "score": 12,
-   "rank": 26
-  },
-  {
-   "story_id": 51010557,
-   "ts": "2026-12-23T00:26:43Z",
-   "score": 266,
-   "rank": 29
-  },
-  {
-   "story_id": 51010756,
-   "ts": "2026-12-22T19:15:05Z",
-   "score": 102,
+   "score": 372,
    "rank": 4
   },
   {
-   "story_id": 51010756,
+   "story_id": 51008888,
+   "ts": "2026-12-23T11:26:10Z",
+   "score": 882,
+   "rank": 4
+  },
+  {
+   "story_id": 51012156,
    "ts": "2026-12-23T00:26:43Z",
-   "score": 471,
-   "rank": 49
+   "score": 895,
+   "rank": 1
+  },
+  {
+   "story_id": 51012156,
+   "ts": "2026-12-23T11:26:10Z",
+   "score": 1538,
+   "rank": 3
+  },
+  {
+   "story_id": 51013015,
+   "ts": "2026-12-23T00:26:43Z",
+   "score": 276,
+   "rank": 8
+  },
+  {
+   "story_id": 51013015,
+   "ts": "2026-12-23T11:26:10Z",
+   "score": 509,
+   "rank": 27
+  },
+  {
+   "story_id": 51014479,
+   "ts": "2026-12-23T00:26:43Z",
+   "score": 101,
+   "rank": 7
+  },
+  {
+   "story_id": 51014479,
+   "ts": "2026-12-23T11:26:10Z",
+   "score": 344,
+   "rank": 13
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 64,
-   "avg_score": 215.3,
-   "median_score": 145.0
+   "stories": 65,
+   "avg_score": 223.6,
+   "median_score": 152.0
   },
   {
    "hour": 1,
-   "stories": 49,
-   "avg_score": 236.5,
-   "median_score": 186.0
+   "stories": 50,
+   "avg_score": 248.8,
+   "median_score": 192.5
   },
   {
    "hour": 2,
-   "stories": 48,
-   "avg_score": 273.5,
-   "median_score": 172.0
+   "stories": 49,
+   "avg_score": 271.9,
+   "median_score": 183.0
   },
   {
    "hour": 3,
    "stories": 59,
-   "avg_score": 194.9,
+   "avg_score": 195.5,
    "median_score": 144.0
   },
   {
    "hour": 4,
-   "stories": 43,
-   "avg_score": 211.6,
+   "stories": 45,
+   "avg_score": 208.7,
    "median_score": 144.0
   },
   {
    "hour": 5,
-   "stories": 47,
-   "avg_score": 197.1,
-   "median_score": 155.0
+   "stories": 48,
+   "avg_score": 193.8,
+   "median_score": 152.5
   },
   {
    "hour": 6,
-   "stories": 34,
-   "avg_score": 271.9,
-   "median_score": 126.5
+   "stories": 37,
+   "avg_score": 262.3,
+   "median_score": 127.0
   },
   {
    "hour": 7,
-   "stories": 26,
-   "avg_score": 282.0,
-   "median_score": 151.5
+   "stories": 30,
+   "avg_score": 256.4,
+   "median_score": 133.0
   },
   {
    "hour": 8,
-   "stories": 42,
-   "avg_score": 281.8,
-   "median_score": 180.0
+   "stories": 45,
+   "avg_score": 271.6,
+   "median_score": 177.0
   },
   {
    "hour": 9,
-   "stories": 40,
-   "avg_score": 232.1,
-   "median_score": 142.0
+   "stories": 42,
+   "avg_score": 222.3,
+   "median_score": 137.5
   },
   {
    "hour": 10,
-   "stories": 57,
-   "avg_score": 266.6,
-   "median_score": 194.0
+   "stories": 59,
+   "avg_score": 258.8,
+   "median_score": 178.0
   },
   {
    "hour": 11,
-   "stories": 60,
-   "avg_score": 285.1,
-   "median_score": 138.0
+   "stories": 62,
+   "avg_score": 276.4,
+   "median_score": 134.0
   },
   {
    "hour": 12,
@@ -496,199 +496,199 @@
   {
    "hour": 13,
    "stories": 115,
-   "avg_score": 205.2,
+   "avg_score": 203.4,
    "median_score": 121.0
   },
   {
    "hour": 14,
    "stories": 162,
-   "avg_score": 229.7,
+   "avg_score": 229.3,
    "median_score": 106.5
   },
   {
    "hour": 15,
-   "stories": 161,
-   "avg_score": 180.3,
+   "stories": 162,
+   "avg_score": 182.6,
    "median_score": 96.0
   },
   {
    "hour": 16,
    "stories": 140,
-   "avg_score": 203.4,
+   "avg_score": 207.1,
    "median_score": 76.5
   },
   {
    "hour": 17,
    "stories": 155,
-   "avg_score": 223.1,
+   "avg_score": 221.7,
    "median_score": 110.0
   },
   {
    "hour": 18,
-   "stories": 153,
-   "avg_score": 288.0,
-   "median_score": 113.0
+   "stories": 151,
+   "avg_score": 287.4,
+   "median_score": 110.0
   },
   {
    "hour": 19,
-   "stories": 125,
-   "avg_score": 225.8,
+   "stories": 123,
+   "avg_score": 234.1,
    "median_score": 100.0
   },
   {
    "hour": 20,
-   "stories": 91,
-   "avg_score": 204.7,
-   "median_score": 96.0
+   "stories": 90,
+   "avg_score": 210.6,
+   "median_score": 100.0
   },
   {
    "hour": 21,
-   "stories": 99,
-   "avg_score": 196.7,
-   "median_score": 96.0
+   "stories": 96,
+   "avg_score": 202.4,
+   "median_score": 100.5
   },
   {
    "hour": 22,
-   "stories": 80,
-   "avg_score": 163.5,
-   "median_score": 67.0
+   "stories": 74,
+   "avg_score": 183.6,
+   "median_score": 113.0
   },
   {
    "hour": 23,
-   "stories": 48,
-   "avg_score": 352.7,
+   "stories": 47,
+   "avg_score": 360.7,
    "median_score": 194.0
   }
  ],
  "keywords": [
   {
    "word": "claude",
-   "stories": 4,
-   "total_score": 4016
-  },
-  {
-   "word": "access",
-   "stories": 2,
-   "total_score": 2133
-  },
-  {
-   "word": "own",
-   "stories": 2,
-   "total_score": 1828
+   "stories": 3,
+   "total_score": 3297
   },
   {
    "word": "frontier",
    "stories": 2,
-   "total_score": 1464
+   "total_score": 1944
+  },
+  {
+   "word": "own",
+   "stories": 2,
+   "total_score": 1899
   },
   {
    "word": "mistral",
    "stories": 2,
-   "total_score": 1359
+   "total_score": 1855
   },
   {
-   "word": "linux",
+   "word": "without",
    "stories": 2,
-   "total_score": 760
+   "total_score": 1758
   },
   {
-   "word": "stop",
+   "word": "train",
    "stories": 2,
-   "total_score": 509
+   "total_score": 751
+  },
+  {
+   "word": "language",
+   "stories": 2,
+   "total_score": 555
   },
   {
    "word": "anthropic",
    "stories": 2,
-   "total_score": 405
+   "total_score": 356
   },
   {
-   "word": "web",
+   "word": "probably",
    "stories": 2,
-   "total_score": 273
+   "total_score": 281
   },
   {
    "word": "model",
    "stories": 2,
-   "total_score": 231
+   "total_score": 247
   },
   {
-   "word": "making",
+   "word": "still",
    "stories": 2,
-   "total_score": 122
+   "total_score": 209
   },
   {
-   "word": "space",
+   "word": "system",
    "stories": 2,
-   "total_score": 62
-  },
-  {
-   "word": "update",
-   "stories": 2,
-   "total_score": 45
+   "total_score": 189
   },
   {
    "word": "give",
    "stories": 1,
-   "total_score": 2822
+   "total_score": 2859
   },
   {
    "word": "tokenizer",
    "stories": 1,
-   "total_score": 2822
+   "total_score": 2859
+  },
+  {
+   "word": "access",
+   "stories": 1,
+   "total_score": 1711
   },
   {
    "word": "audit",
    "stories": 1,
-   "total_score": 1673
+   "total_score": 1711
   },
   {
    "word": "defense",
    "stories": 1,
-   "total_score": 1673
+   "total_score": 1711
   },
   {
    "word": "finish",
    "stories": 1,
-   "total_score": 1673
+   "total_score": 1711
   },
   {
    "word": "website",
    "stories": 1,
-   "total_score": 1673
+   "total_score": 1711
   },
   {
-   "word": "without",
+   "word": "won",
    "stories": 1,
-   "total_score": 1673
+   "total_score": 1711
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 20
+   "stories": 10
   },
   {
    "bucket": "50-99",
-   "stories": 6
+   "stories": 12
   },
   {
    "bucket": "100-249",
-   "stories": 8
+   "stories": 13
   },
   {
    "bucket": "250-499",
-   "stories": 9
+   "stories": 6
   },
   {
    "bucket": "500+",
-   "stories": 7
+   "stories": 9
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 183,
-   "total_score": 39468
+   "stories": 185,
+   "total_score": 40100
   },
   {
    "domain": "twitter.com",
@@ -696,19 +696,14 @@
    "total_score": 11453
   },
   {
-   "domain": "arxiv.org",
-   "stories": 18,
-   "total_score": 2364
-  },
-  {
    "domain": "nytimes.com",
-   "stories": 17,
-   "total_score": 2500
+   "stories": 19,
+   "total_score": 3261
   },
   {
-   "domain": "openai.com",
-   "stories": 14,
-   "total_score": 7266
+   "domain": "arxiv.org",
+   "stories": 16,
+   "total_score": 2306
   },
   {
    "domain": "youtube.com",
@@ -716,9 +711,14 @@
    "total_score": 2676
   },
   {
+   "domain": "openai.com",
+   "stories": 13,
+   "total_score": 7231
+  },
+  {
    "domain": "blog.google",
    "stories": 13,
-   "total_score": 5692
+   "total_score": 5919
   },
   {
    "domain": "reuters.com",
@@ -733,15 +733,15 @@
   {
    "domain": "theguardian.com",
    "stories": 9,
-   "total_score": 2805
+   "total_score": 2781
   }
  ],
  "top_authors": [
   {
    "author": "surprisetalk",
    "stories": 27,
-   "total_score": 4683,
-   "avg_score": 173.0
+   "total_score": 5193,
+   "avg_score": 192.0
   },
   {
    "author": "zdw",
@@ -756,16 +756,16 @@
    "avg_score": 265.0
   },
   {
+   "author": "gmays",
+   "stories": 18,
+   "total_score": 2538,
+   "avg_score": 141.0
+  },
+  {
    "author": "speckx",
    "stories": 18,
    "total_score": 2274,
    "avg_score": 126.0
-  },
-  {
-   "author": "gmays",
-   "stories": 17,
-   "total_score": 2342,
-   "avg_score": 138.0
   },
   {
    "author": "rbanffy",
@@ -786,16 +786,16 @@
    "avg_score": 215.0
   },
   {
-   "author": "tosh",
-   "stories": 16,
-   "total_score": 2397,
-   "avg_score": 150.0
-  },
-  {
    "author": "bookofjoe",
    "stories": 16,
    "total_score": 797,
    "avg_score": 50.0
+  },
+  {
+   "author": "tosh",
+   "stories": 15,
+   "total_score": 2438,
+   "avg_score": 163.0
   }
  ],
  "daily_trend": [
@@ -1066,8 +1066,8 @@
   {
    "day": "2026-12-23",
    "stories": 50,
-   "avg_score": 291.2,
-   "rolling_7d_avg": 317.2
+   "avg_score": 348.0,
+   "rolling_7d_avg": 325.3
   }
  ]
 }
