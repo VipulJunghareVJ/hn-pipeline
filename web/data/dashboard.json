@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-22T19:15:06.240246+00:00",
-  "duration_s": 0.62,
+  "finished_at": "2026-12-23T00:26:44.272822+00:00",
+  "duration_s": 0.46,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 13165,
+  "raw_bytes": 11887,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,323 +72,281 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-22T19:15:05+00:00",
-  "oldest_story": "2026-12-19T20:58:31+00:00",
-  "newest_story": "2026-12-22T18:57:14+00:00",
-  "total_points": 16998,
-  "unique_authors": 50,
-  "days_of_history": 44,
-  "stories_in_history": 1966,
-  "runs_observed": 100,
-  "parquet_bytes": 17856
+  "snapshot_ts": "2026-12-23T00:26:43+00:00",
+  "oldest_story": "2026-12-20T10:44:30+00:00",
+  "newest_story": "2026-12-23T00:08:06+00:00",
+  "total_points": 14558,
+  "unique_authors": 48,
+  "days_of_history": 45,
+  "stories_in_history": 2001,
+  "runs_observed": 101,
+  "parquet_bytes": 17252
  },
  "top_stories": [
   {
-   "rank": 22,
+   "rank": 44,
    "title": "\u201cI can't give you that tokenizer\u201d",
    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
    "domain": "claude.ai",
    "author": "ubutler",
-   "score": 2758,
-   "comment_count": 747,
-   "age_hours": 19.7,
-   "points_per_hour": 140.1
+   "score": 2822,
+   "comment_count": 776,
+   "age_hours": 24.9,
+   "points_per_hour": 113.5
   },
   {
-   "rank": 6,
+   "rank": 35,
    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
    "domain": "comentr.com",
    "author": "hoodied",
-   "score": 1543,
-   "comment_count": 464,
-   "age_hours": 13.2,
-   "points_per_hour": 117.2
+   "score": 1673,
+   "comment_count": 508,
+   "age_hours": 18.4,
+   "points_per_hour": 91.1
   },
   {
-   "rank": 41,
-   "title": "Opus 5.6 and Sonnet 5.6",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "domain": "anthropic.com",
-   "author": "_hmj",
-   "score": 1274,
-   "comment_count": 1364,
-   "age_hours": 23.7,
-   "points_per_hour": 53.9
-  },
-  {
-   "rank": 27,
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "url": null,
-   "domain": null,
-   "author": "pif",
-   "score": 1176,
-   "comment_count": 506,
-   "age_hours": 9.6,
-   "points_per_hour": 121.9
-  },
-  {
-   "rank": 25,
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "domain": "mutable.cc",
-   "author": "0xbadcafebee",
-   "score": 1147,
-   "comment_count": 581,
-   "age_hours": 16.9,
-   "points_per_hour": 67.7
-  },
-  {
-   "rank": 17,
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "url": null,
-   "domain": null,
-   "author": "fnoef",
-   "score": 1033,
-   "comment_count": 445,
-   "age_hours": 11.9,
-   "points_per_hour": 86.9
-  },
-  {
-   "rank": 49,
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "url": "https://commontraces.org/",
-   "domain": "commontraces.org",
-   "author": "MonLiH",
-   "score": 921,
-   "comment_count": 263,
-   "age_hours": 23.4,
-   "points_per_hour": 39.4
-  },
-  {
-   "rank": 35,
-   "title": "Kimi K3.2 Flash",
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "domain": "kimi.ai",
-   "author": "tocariimaa",
-   "score": 871,
-   "comment_count": 168,
-   "age_hours": 17.1,
-   "points_per_hour": 51.0
-  },
-  {
-   "rank": 1,
+   "rank": 3,
    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
    "url": "https://mistral.ai/news/mistral-discovery/",
    "domain": "mistral.ai",
    "author": "notfried",
-   "score": 748,
-   "comment_count": 146,
-   "age_hours": 3.3,
-   "points_per_hour": 227.9
+   "score": 1258,
+   "comment_count": 256,
+   "age_hours": 8.5,
+   "points_per_hour": 148.4
   },
   {
-   "rank": 43,
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "domain": "simonwillison.net",
-   "author": "acossta",
-   "score": 692,
-   "comment_count": 108,
-   "age_hours": 19.1,
-   "points_per_hour": 36.2
+   "rank": 41,
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": null,
+   "domain": null,
+   "author": "fnoef",
+   "score": 1256,
+   "comment_count": 520,
+   "age_hours": 17.1,
+   "points_per_hour": 73.5
+  },
+  {
+   "rank": 1,
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "domain": "space.com",
+   "author": "iamronaldo",
+   "score": 895,
+   "comment_count": 500,
+   "age_hours": 4.7,
+   "points_per_hour": 191.6
+  },
+  {
+   "rank": 12,
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "domain": "aurorasilicon.org",
+   "author": "jgoyvaerts",
+   "score": 721,
+   "comment_count": 618,
+   "age_hours": 10.8,
+   "points_per_hour": 66.7
+  },
+  {
+   "rank": 36,
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "domain": "claude.com",
+   "author": "borisjabes",
+   "score": 616,
+   "comment_count": 265,
+   "age_hours": 7.1,
+   "points_per_hour": 86.9
+  },
+  {
+   "rank": 17,
+   "title": "Endometriosis: A cancer-like phenomenon",
+   "url": "https://www.intechopen.com/chapters/1241764",
+   "domain": "intechopen.com",
+   "author": "Topfi",
+   "score": 482,
+   "comment_count": 155,
+   "age_hours": 10.3,
+   "points_per_hour": 46.8
+  },
+  {
+   "rank": 49,
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": null,
+   "domain": null,
+   "author": "iamdamian",
+   "score": 471,
+   "comment_count": 472,
+   "age_hours": 6.2,
+   "points_per_hour": 75.8
+  },
+  {
+   "rank": 22,
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "domain": "developer.bosch-homecomfortgroup.com",
+   "author": "n03dic0de3",
+   "score": 460,
+   "comment_count": 244,
+   "age_hours": 12.8,
+   "points_per_hour": 35.8
   }
  ],
  "rising_stories": [
   {
-   "story_id": 51004044,
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "url": null,
-   "domain": null,
-   "rank": 27,
-   "rank_change": -24,
-   "score": 1176,
-   "score_gain": 920,
-   "comment_gain": 408,
-   "hours_between": 7.77,
-   "points_per_hour": 118.4,
-   "gain_since_first_seen": 920,
-   "first_seen": "2026-12-22T11:28:45Z"
+   "story_id": 51008586,
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "domain": "mistral.ai",
+   "rank": 3,
+   "rank_change": -2,
+   "score": 1258,
+   "score_gain": 510,
+   "comment_gain": 110,
+   "hours_between": 5.19,
+   "points_per_hour": 98.2,
+   "gain_since_first_seen": 510,
+   "first_seen": "2026-12-22T19:15:05Z"
   },
   {
-   "story_id": 51002442,
-   "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "domain": "comentr.com",
-   "rank": 6,
-   "rank_change": -5,
-   "score": 1543,
-   "score_gain": 819,
-   "comment_gain": 279,
-   "hours_between": 7.77,
-   "points_per_hour": 105.4,
-   "gain_since_first_seen": 819,
-   "first_seen": "2026-12-22T11:28:45Z"
+   "story_id": 51010756,
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": null,
+   "domain": null,
+   "rank": 49,
+   "rank_change": -45,
+   "score": 471,
+   "score_gain": 369,
+   "comment_gain": 419,
+   "hours_between": 5.19,
+   "points_per_hour": 71.0,
+   "gain_since_first_seen": 369,
+   "first_seen": "2026-12-22T19:15:05Z"
+  },
+  {
+   "story_id": 51010557,
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": null,
+   "domain": null,
+   "rank": 29,
+   "rank_change": -3,
+   "score": 266,
+   "score_gain": 254,
+   "comment_gain": 145,
+   "hours_between": 5.19,
+   "points_per_hour": 48.9,
+   "gain_since_first_seen": 254,
+   "first_seen": "2026-12-22T19:15:05Z"
   },
   {
    "story_id": 51002896,
    "title": "Ask HN: Where did you move to from Claude Code",
    "url": null,
    "domain": null,
-   "rank": 17,
-   "rank_change": -12,
-   "score": 1033,
-   "score_gain": 609,
-   "comment_gain": 231,
-   "hours_between": 7.77,
-   "points_per_hour": 78.4,
-   "gain_since_first_seen": 609,
+   "rank": 41,
+   "rank_change": -24,
+   "score": 1256,
+   "score_gain": 223,
+   "comment_gain": 75,
+   "hours_between": 5.19,
+   "points_per_hour": 42.9,
+   "gain_since_first_seen": 832,
    "first_seen": "2026-12-22T11:28:45Z"
   },
   {
-   "story_id": 50999227,
-   "title": "\u201cI can't give you that tokenizer\u201d",
-   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "domain": "claude.ai",
-   "rank": 22,
-   "rank_change": -20,
-   "score": 2758,
-   "score_gain": 553,
-   "comment_gain": 110,
-   "hours_between": 7.77,
-   "points_per_hour": 71.2,
-   "gain_since_first_seen": 1968,
-   "first_seen": "2026-12-22T02:06:32Z"
+   "story_id": 51009951,
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "domain": "claude.com",
+   "rank": 36,
+   "rank_change": -28,
+   "score": 616,
+   "score_gain": 218,
+   "comment_gain": 65,
+   "hours_between": 5.19,
+   "points_per_hour": 42.0,
+   "gain_since_first_seen": 218,
+   "first_seen": "2026-12-22T19:15:05Z"
   },
   {
-   "story_id": 51000839,
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "domain": "mutable.cc",
-   "rank": 25,
-   "rank_change": -21,
-   "score": 1147,
-   "score_gain": 396,
-   "comment_gain": 252,
-   "hours_between": 7.77,
-   "points_per_hour": 51.0,
-   "gain_since_first_seen": 396,
-   "first_seen": "2026-12-22T11:28:45Z"
+   "story_id": 51006486,
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "domain": "aurorasilicon.org",
+   "rank": 12,
+   "rank_change": -3,
+   "score": 721,
+   "score_gain": 170,
+   "comment_gain": 189,
+   "hours_between": 5.19,
+   "points_per_hour": 32.7,
+   "gain_since_first_seen": 170,
+   "first_seen": "2026-12-22T19:15:05Z"
   },
   {
-   "story_id": 51000756,
-   "title": "Kimi K3.2 Flash",
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "domain": "kimi.ai",
+   "story_id": 51002442,
+   "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "domain": "comentr.com",
    "rank": 35,
    "rank_change": -29,
-   "score": 871,
-   "score_gain": 221,
-   "comment_gain": 39,
-   "hours_between": 7.77,
-   "points_per_hour": 28.4,
-   "gain_since_first_seen": 221,
+   "score": 1673,
+   "score_gain": 130,
+   "comment_gain": 44,
+   "hours_between": 5.19,
+   "points_per_hour": 25.0,
+   "gain_since_first_seen": 949,
    "first_seen": "2026-12-22T11:28:45Z"
   },
   {
-   "story_id": 50999634,
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "domain": "simonwillison.net",
-   "rank": 43,
-   "rank_change": -34,
-   "score": 692,
-   "score_gain": 197,
-   "comment_gain": 29,
-   "hours_between": 7.77,
-   "points_per_hour": 25.3,
-   "gain_since_first_seen": 613,
-   "first_seen": "2026-12-22T02:06:32Z"
-  },
-  {
-   "story_id": 50988579,
-   "title": "Simulated Violin",
-   "url": "https://www.virtu.is/p/simulated-violin",
-   "domain": "virtu.is",
-   "rank": 20,
-   "rank_change": -8,
-   "score": 198,
-   "score_gain": 186,
-   "comment_gain": 42,
-   "hours_between": 7.77,
-   "points_per_hour": 23.9,
-   "gain_since_first_seen": 186,
-   "first_seen": "2026-12-22T11:28:45Z"
-  },
-  {
-   "story_id": 51002321,
-   "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-   "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-   "domain": "colorado.edu",
-   "rank": 23,
-   "rank_change": -10,
-   "score": 257,
-   "score_gain": 166,
-   "comment_gain": 35,
-   "hours_between": 7.77,
+   "story_id": 51009503,
+   "title": "You probably want to train your own decision model",
+   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "domain": "gradiated.com",
+   "rank": 31,
+   "rank_change": -20,
+   "score": 155,
+   "score_gain": 111,
+   "comment_gain": 34,
+   "hours_between": 5.19,
    "points_per_hour": 21.4,
-   "gain_since_first_seen": 166,
-   "first_seen": "2026-12-22T11:28:45Z"
+   "gain_since_first_seen": 111,
+   "first_seen": "2026-12-22T19:15:05Z"
   },
   {
-   "story_id": 51002970,
-   "title": "Zotero 11",
-   "url": "https://www.zotero.org/blog/zotero-11/",
-   "domain": "zotero.org",
-   "rank": 33,
-   "rank_change": 9,
-   "score": 181,
-   "score_gain": 164,
-   "comment_gain": 18,
-   "hours_between": 7.77,
-   "points_per_hour": 21.1,
-   "gain_since_first_seen": 164,
-   "first_seen": "2026-12-22T11:28:45Z"
+   "story_id": 51006911,
+   "title": "Endometriosis: A cancer-like phenomenon",
+   "url": "https://www.intechopen.com/chapters/1241764",
+   "domain": "intechopen.com",
+   "rank": 17,
+   "rank_change": -12,
+   "score": 482,
+   "score_gain": 94,
+   "comment_gain": 48,
+   "hours_between": 5.19,
+   "points_per_hour": 18.1,
+   "gain_since_first_seen": 94,
+   "first_seen": "2026-12-22T19:15:05Z"
+  },
+  {
+   "story_id": 51005157,
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "domain": "developer.bosch-homecomfortgroup.com",
+   "rank": 22,
+   "rank_change": -15,
+   "score": 460,
+   "score_gain": 91,
+   "comment_gain": 45,
+   "hours_between": 5.19,
+   "points_per_hour": 17.5,
+   "gain_since_first_seen": 91,
+   "first_seen": "2026-12-22T19:15:05Z"
   }
  ],
  "score_trajectories": [
-  {
-   "story_id": 50999227,
-   "ts": "2026-12-22T02:06:32Z",
-   "score": 790,
-   "rank": 1
-  },
-  {
-   "story_id": 50999227,
-   "ts": "2026-12-22T11:28:45Z",
-   "score": 2205,
-   "rank": 2
-  },
-  {
-   "story_id": 50999227,
-   "ts": "2026-12-22T19:15:05Z",
-   "score": 2758,
-   "rank": 22
-  },
-  {
-   "story_id": 51000839,
-   "ts": "2026-12-22T11:28:45Z",
-   "score": 751,
-   "rank": 4
-  },
-  {
-   "story_id": 51000839,
-   "ts": "2026-12-22T19:15:05Z",
-   "score": 1147,
-   "rank": 25
-  },
-  {
-   "story_id": 51002442,
-   "ts": "2026-12-22T11:28:45Z",
-   "score": 724,
-   "rank": 1
-  },
-  {
-   "story_id": 51002442,
-   "ts": "2026-12-22T19:15:05Z",
-   "score": 1543,
-   "rank": 6
-  },
   {
    "story_id": 51002896,
    "ts": "2026-12-22T11:28:45Z",
@@ -402,30 +360,72 @@
    "rank": 17
   },
   {
-   "story_id": 51004044,
-   "ts": "2026-12-22T11:28:45Z",
-   "score": 256,
+   "story_id": 51002896,
+   "ts": "2026-12-23T00:26:43Z",
+   "score": 1256,
+   "rank": 41
+  },
+  {
+   "story_id": 51008586,
+   "ts": "2026-12-22T19:15:05Z",
+   "score": 748,
+   "rank": 1
+  },
+  {
+   "story_id": 51008586,
+   "ts": "2026-12-23T00:26:43Z",
+   "score": 1258,
    "rank": 3
   },
   {
-   "story_id": 51004044,
+   "story_id": 51009951,
    "ts": "2026-12-22T19:15:05Z",
-   "score": 1176,
-   "rank": 27
+   "score": 398,
+   "rank": 8
+  },
+  {
+   "story_id": 51009951,
+   "ts": "2026-12-23T00:26:43Z",
+   "score": 616,
+   "rank": 36
+  },
+  {
+   "story_id": 51010557,
+   "ts": "2026-12-22T19:15:05Z",
+   "score": 12,
+   "rank": 26
+  },
+  {
+   "story_id": 51010557,
+   "ts": "2026-12-23T00:26:43Z",
+   "score": 266,
+   "rank": 29
+  },
+  {
+   "story_id": 51010756,
+   "ts": "2026-12-22T19:15:05Z",
+   "score": 102,
+   "rank": 4
+  },
+  {
+   "story_id": 51010756,
+   "ts": "2026-12-23T00:26:43Z",
+   "score": 471,
+   "rank": 49
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 62,
-   "avg_score": 221.9,
-   "median_score": 159.5
+   "stories": 64,
+   "avg_score": 215.3,
+   "median_score": 145.0
   },
   {
    "hour": 1,
-   "stories": 47,
-   "avg_score": 242.7,
-   "median_score": 195.0
+   "stories": 49,
+   "avg_score": 236.5,
+   "median_score": 186.0
   },
   {
    "hour": 2,
@@ -435,9 +435,9 @@
   },
   {
    "hour": 3,
-   "stories": 58,
-   "avg_score": 197.3,
-   "median_score": 147.5
+   "stories": 59,
+   "avg_score": 194.9,
+   "median_score": 144.0
   },
   {
    "hour": 4,
@@ -453,14 +453,14 @@
   },
   {
    "hour": 6,
-   "stories": 33,
-   "avg_score": 275.0,
-   "median_score": 127.0
+   "stories": 34,
+   "avg_score": 271.9,
+   "median_score": 126.5
   },
   {
    "hour": 7,
    "stories": 26,
-   "avg_score": 273.5,
+   "avg_score": 282.0,
    "median_score": 151.5
   },
   {
@@ -478,13 +478,13 @@
   {
    "hour": 10,
    "stories": 57,
-   "avg_score": 265.7,
-   "median_score": 178.0
+   "avg_score": 266.6,
+   "median_score": 194.0
   },
   {
    "hour": 11,
    "stories": 60,
-   "avg_score": 283.6,
+   "avg_score": 285.1,
    "median_score": 138.0
   },
   {
@@ -496,199 +496,199 @@
   {
    "hour": 13,
    "stories": 115,
-   "avg_score": 203.4,
+   "avg_score": 205.2,
    "median_score": 121.0
   },
   {
    "hour": 14,
    "stories": 162,
-   "avg_score": 229.1,
+   "avg_score": 229.7,
    "median_score": 106.5
   },
   {
    "hour": 15,
-   "stories": 159,
-   "avg_score": 178.1,
+   "stories": 161,
+   "avg_score": 180.3,
    "median_score": 96.0
   },
   {
    "hour": 16,
-   "stories": 139,
-   "avg_score": 201.2,
-   "median_score": 76.0
+   "stories": 140,
+   "avg_score": 203.4,
+   "median_score": 76.5
   },
   {
    "hour": 17,
    "stories": 155,
-   "avg_score": 221.7,
+   "avg_score": 223.1,
    "median_score": 110.0
   },
   {
    "hour": 18,
-   "stories": 151,
-   "avg_score": 287.4,
-   "median_score": 110.0
+   "stories": 153,
+   "avg_score": 288.0,
+   "median_score": 113.0
   },
   {
    "hour": 19,
-   "stories": 120,
-   "avg_score": 221.8,
-   "median_score": 96.0
+   "stories": 125,
+   "avg_score": 225.8,
+   "median_score": 100.0
   },
   {
    "hour": 20,
-   "stories": 88,
-   "avg_score": 204.1,
-   "median_score": 94.5
+   "stories": 91,
+   "avg_score": 204.7,
+   "median_score": 96.0
   },
   {
    "hour": 21,
-   "stories": 95,
-   "avg_score": 203.2,
-   "median_score": 98.0
+   "stories": 99,
+   "avg_score": 196.7,
+   "median_score": 96.0
   },
   {
    "hour": 22,
-   "stories": 70,
-   "avg_score": 179.1,
-   "median_score": 110.5
+   "stories": 80,
+   "avg_score": 163.5,
+   "median_score": 67.0
   },
   {
    "hour": 23,
-   "stories": 46,
-   "avg_score": 366.2,
-   "median_score": 197.5
+   "stories": 48,
+   "avg_score": 352.7,
+   "median_score": 194.0
   }
  ],
  "keywords": [
   {
    "word": "claude",
-   "stories": 6,
-   "total_score": 3899
-  },
-  {
-   "word": "anthropic",
    "stories": 4,
-   "total_score": 2008
-  },
-  {
-   "word": "code",
-   "stories": 4,
-   "total_score": 1378
-  },
-  {
-   "word": "opus",
-   "stories": 3,
-   "total_score": 2364
-  },
-  {
-   "word": "apple",
-   "stories": 3,
-   "total_score": 811
-  },
-  {
-   "word": "sonnet",
-   "stories": 2,
-   "total_score": 1966
+   "total_score": 4016
   },
   {
    "word": "access",
    "stories": 2,
-   "total_score": 1912
-  },
-  {
-   "word": "finish",
-   "stories": 2,
-   "total_score": 1605
+   "total_score": 2133
   },
   {
    "word": "own",
    "stories": 2,
-   "total_score": 1587
+   "total_score": 1828
   },
   {
-   "word": "have",
+   "word": "frontier",
    "stories": 2,
-   "total_score": 1268
+   "total_score": 1464
   },
   {
-   "word": "open",
+   "word": "mistral",
    "stories": 2,
-   "total_score": 1078
-  },
-  {
-   "word": "source",
-   "stories": 2,
-   "total_score": 1078
-  },
-  {
-   "word": "work",
-   "stories": 2,
-   "total_score": 794
+   "total_score": 1359
   },
   {
    "word": "linux",
    "stories": 2,
-   "total_score": 564
-  },
-  {
-   "word": "tts",
-   "stories": 2,
-   "total_score": 262
-  },
-  {
-   "word": "language",
-   "stories": 2,
-   "total_score": 243
-  },
-  {
-   "word": "version",
-   "stories": 2,
-   "total_score": 155
-  },
-  {
-   "word": "model",
-   "stories": 2,
-   "total_score": 130
+   "total_score": 760
   },
   {
    "word": "stop",
    "stories": 2,
-   "total_score": 111
+   "total_score": 509
   },
   {
-   "word": "drivers",
+   "word": "anthropic",
    "stories": 2,
-   "total_score": 88
+   "total_score": 405
+  },
+  {
+   "word": "web",
+   "stories": 2,
+   "total_score": 273
+  },
+  {
+   "word": "model",
+   "stories": 2,
+   "total_score": 231
+  },
+  {
+   "word": "making",
+   "stories": 2,
+   "total_score": 122
+  },
+  {
+   "word": "space",
+   "stories": 2,
+   "total_score": 62
+  },
+  {
+   "word": "update",
+   "stories": 2,
+   "total_score": 45
+  },
+  {
+   "word": "give",
+   "stories": 1,
+   "total_score": 2822
+  },
+  {
+   "word": "tokenizer",
+   "stories": 1,
+   "total_score": 2822
+  },
+  {
+   "word": "audit",
+   "stories": 1,
+   "total_score": 1673
+  },
+  {
+   "word": "defense",
+   "stories": 1,
+   "total_score": 1673
+  },
+  {
+   "word": "finish",
+   "stories": 1,
+   "total_score": 1673
+  },
+  {
+   "word": "website",
+   "stories": 1,
+   "total_score": 1673
+  },
+  {
+   "word": "without",
+   "stories": 1,
+   "total_score": 1673
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 14
+   "stories": 20
   },
   {
    "bucket": "50-99",
-   "stories": 10
-  },
-  {
-   "bucket": "100-249",
-   "stories": 9
-  },
-  {
-   "bucket": "250-499",
    "stories": 6
   },
   {
+   "bucket": "100-249",
+   "stories": 8
+  },
+  {
+   "bucket": "250-499",
+   "stories": 9
+  },
+  {
    "bucket": "500+",
-   "stories": 11
+   "stories": 7
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 179,
-   "total_score": 39004
+   "stories": 183,
+   "total_score": 39468
   },
   {
    "domain": "twitter.com",
@@ -696,14 +696,19 @@
    "total_score": 11453
   },
   {
+   "domain": "arxiv.org",
+   "stories": 18,
+   "total_score": 2364
+  },
+  {
    "domain": "nytimes.com",
    "stories": 17,
    "total_score": 2500
   },
   {
-   "domain": "arxiv.org",
-   "stories": 16,
-   "total_score": 2306
+   "domain": "openai.com",
+   "stories": 14,
+   "total_score": 7266
   },
   {
    "domain": "youtube.com",
@@ -711,19 +716,14 @@
    "total_score": 2676
   },
   {
-   "domain": "openai.com",
+   "domain": "blog.google",
    "stories": 13,
-   "total_score": 7231
+   "total_score": 5692
   },
   {
    "domain": "reuters.com",
    "stories": 13,
    "total_score": 3193
-  },
-  {
-   "domain": "blog.google",
-   "stories": 12,
-   "total_score": 5486
   },
   {
    "domain": "apnews.com",
@@ -733,15 +733,15 @@
   {
    "domain": "theguardian.com",
    "stories": 9,
-   "total_score": 2781
+   "total_score": 2805
   }
  ],
  "top_authors": [
   {
    "author": "surprisetalk",
-   "stories": 26,
-   "total_score": 4311,
-   "avg_score": 166.0
+   "stories": 27,
+   "total_score": 4683,
+   "avg_score": 173.0
   },
   {
    "author": "zdw",
@@ -786,16 +786,16 @@
    "avg_score": 215.0
   },
   {
+   "author": "tosh",
+   "stories": 16,
+   "total_score": 2397,
+   "avg_score": 150.0
+  },
+  {
    "author": "bookofjoe",
    "stories": 16,
    "total_score": 797,
    "avg_score": 50.0
-  },
-  {
-   "author": "tosh",
-   "stories": 14,
-   "total_score": 2309,
-   "avg_score": 165.0
   }
  ],
  "daily_trend": [
@@ -1062,6 +1062,12 @@
    "stories": 50,
    "avg_score": 340.0,
    "rolling_7d_avg": 311.3
+  },
+  {
+   "day": "2026-12-23",
+   "stories": 50,
+   "avg_score": 291.2,
+   "rolling_7d_avg": 317.2
   }
  ]
 }
