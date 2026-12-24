@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-23T18:57:48.949171+00:00",
-  "duration_s": 0.53,
+  "finished_at": "2026-12-24T00:15:26.243309+00:00",
+  "duration_s": 0.36,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 11868,
+  "raw_bytes": 9606,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,347 +72,347 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-23T18:57:48+00:00",
+  "snapshot_ts": "2026-12-24T00:15:25+00:00",
   "oldest_story": "2026-12-16T14:11:47+00:00",
-  "newest_story": "2026-12-23T18:20:05+00:00",
-  "total_points": 13933,
-  "unique_authors": 48,
-  "days_of_history": 45,
-  "stories_in_history": 2014,
-  "runs_observed": 103,
-  "parquet_bytes": 16798
+  "newest_story": "2026-12-23T23:51:07+00:00",
+  "total_points": 9490,
+  "unique_authors": 46,
+  "days_of_history": 46,
+  "stories_in_history": 2041,
+  "runs_observed": 104,
+  "parquet_bytes": 16435
  },
  "top_stories": [
   {
-   "rank": 33,
+   "rank": 46,
    "title": "Starship Caught",
    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
    "domain": "space.com",
    "author": "iamronaldo",
-   "score": 1651,
-   "comment_count": 939,
-   "age_hours": 23.2,
-   "points_per_hour": 71.2
+   "score": 1669,
+   "comment_count": 995,
+   "age_hours": 28.5,
+   "points_per_hour": 58.6
   },
   {
-   "rank": 39,
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "domain": "mistral.ai",
-   "author": "notfried",
-   "score": 1548,
-   "comment_count": 324,
-   "age_hours": 27.0,
-   "points_per_hour": 57.3
-  },
-  {
-   "rank": 5,
-   "title": "Tell HN: Claude Is Stopping My Everything",
-   "url": null,
-   "domain": null,
-   "author": "cik",
-   "score": 1500,
-   "comment_count": 647,
-   "age_hours": 10.8,
-   "points_per_hour": 138.3
-  },
-  {
-   "rank": 36,
+   "rank": 48,
    "title": "Tell HN: Upvote interesting stories on /newest",
    "url": null,
    "domain": null,
    "author": "surprisetalk",
-   "score": 991,
-   "comment_count": 110,
-   "age_hours": 26.7,
-   "points_per_hour": 37.1
+   "score": 1007,
+   "comment_count": 118,
+   "age_hours": 32.0,
+   "points_per_hour": 31.5
   },
   {
-   "rank": 49,
-   "title": "Clint Eastwood has died",
-   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "domain": "nytimes.com",
-   "author": "iamronaldo",
-   "score": 870,
-   "comment_count": 205,
-   "age_hours": 17.3,
-   "points_per_hour": 50.4
+   "rank": 2,
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "domain": "eieio.games",
+   "author": "samwho",
+   "score": 886,
+   "comment_count": 128,
+   "age_hours": 7.0,
+   "points_per_hour": 126.1
   },
   {
-   "rank": 29,
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "url": null,
-   "domain": null,
-   "author": "brushfoot",
-   "score": 786,
-   "comment_count": 99,
-   "age_hours": 18.5,
-   "points_per_hour": 42.5
-  },
-  {
-   "rank": 42,
-   "title": "The Blood programming language",
-   "url": "https://github.com/anomalyco/blood",
-   "domain": "github.com",
-   "author": "closetheloopdev",
-   "score": 576,
-   "comment_count": 299,
-   "age_hours": 22.3,
-   "points_per_hour": 25.8
-  },
-  {
-   "rank": 9,
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "domain": "notebookcheck.net",
-   "author": "cromka",
-   "score": 520,
-   "comment_count": 155,
-   "age_hours": 5.6,
-   "points_per_hour": 92.2
-  },
-  {
-   "rank": 15,
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": null,
-   "domain": null,
-   "author": "fouc",
-   "score": 482,
-   "comment_count": 363,
-   "age_hours": 10.0,
-   "points_per_hour": 48.2
-  },
-  {
-   "rank": 11,
+   "rank": 33,
    "title": "Undocumented Hacker News Features",
    "url": "https://github.com/minimaxir/hacker-news-undocumented",
    "domain": "github.com",
    "author": "matheusmoreira",
-   "score": 414,
-   "comment_count": 130,
-   "age_hours": 5.7,
-   "points_per_hour": 73.2
+   "score": 532,
+   "comment_count": 159,
+   "age_hours": 10.9,
+   "points_per_hour": 48.6
+  },
+  {
+   "rank": 24,
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "domain": "platform.kimi.ai",
+   "author": "ma2kx",
+   "score": 471,
+   "comment_count": 157,
+   "age_hours": 17.8,
+   "points_per_hour": 26.5
+  },
+  {
+   "rank": 6,
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": null,
+   "domain": null,
+   "author": "stackghost",
+   "score": 343,
+   "comment_count": 153,
+   "age_hours": 4.8,
+   "points_per_hour": 71.2
+  },
+  {
+   "rank": 28,
+   "title": "Baldur's Gate II",
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "domain": "filfre.net",
+   "author": "doppp",
+   "score": 327,
+   "comment_count": 171,
+   "age_hours": 17.1,
+   "points_per_hour": 19.1
+  },
+  {
+   "rank": 3,
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "domain": "adriankrebs.ch",
+   "author": "hubraumhugo",
+   "score": 317,
+   "comment_count": 155,
+   "age_hours": 6.5,
+   "points_per_hour": 48.9
+  },
+  {
+   "rank": 30,
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+   "url": "https://yle.fi/a/74-20263893",
+   "domain": "yle.fi",
+   "author": "robotswantdata",
+   "score": 299,
+   "comment_count": 321,
+   "age_hours": 10.3,
+   "points_per_hour": 29.2
+  },
+  {
+   "rank": 16,
+   "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "domain": "github.com",
+   "author": "erfanzar",
+   "score": 293,
+   "comment_count": 86,
+   "age_hours": 10.5,
+   "points_per_hour": 27.8
   }
  ],
  "rising_stories": [
   {
-   "story_id": 51019938,
-   "title": "Tell HN: Claude Is Stopping My Everything",
-   "url": null,
-   "domain": null,
-   "rank": 5,
-   "rank_change": -3,
-   "score": 1500,
-   "score_gain": 1241,
-   "comment_gain": 560,
-   "hours_between": 7.53,
-   "points_per_hour": 164.9,
-   "gain_since_first_seen": 1241,
-   "first_seen": "2026-12-23T11:26:10Z"
+   "story_id": 51025885,
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "domain": "eieio.games",
+   "rank": 2,
+   "rank_change": -1,
+   "score": 886,
+   "score_gain": 547,
+   "comment_gain": 57,
+   "hours_between": 5.29,
+   "points_per_hour": 103.3,
+   "gain_since_first_seen": 547,
+   "first_seen": "2026-12-23T18:57:48Z"
   },
   {
-   "story_id": 51020354,
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": null,
-   "domain": null,
-   "rank": 15,
-   "rank_change": -9,
-   "score": 482,
-   "score_gain": 377,
-   "comment_gain": 294,
-   "hours_between": 7.53,
-   "points_per_hour": 50.1,
-   "gain_since_first_seen": 377,
-   "first_seen": "2026-12-23T11:26:10Z"
+   "story_id": 51026332,
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "domain": "adriankrebs.ch",
+   "rank": 3,
+   "rank_change": -1,
+   "score": 317,
+   "score_gain": 263,
+   "comment_gain": 136,
+   "hours_between": 5.29,
+   "points_per_hour": 49.7,
+   "gain_since_first_seen": 263,
+   "first_seen": "2026-12-23T18:57:48Z"
   },
   {
-   "story_id": 51016411,
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "url": null,
-   "domain": null,
-   "rank": 29,
-   "rank_change": -17,
-   "score": 786,
-   "score_gain": 223,
-   "comment_gain": 38,
-   "hours_between": 7.53,
-   "points_per_hour": 29.6,
-   "gain_since_first_seen": 223,
-   "first_seen": "2026-12-23T11:26:10Z"
+   "story_id": 51023153,
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+   "url": "https://yle.fi/a/74-20263893",
+   "domain": "yle.fi",
+   "rank": 30,
+   "rank_change": -6,
+   "score": 299,
+   "score_gain": 136,
+   "comment_gain": 189,
+   "hours_between": 5.29,
+   "points_per_hour": 25.7,
+   "gain_since_first_seen": 136,
+   "first_seen": "2026-12-23T18:57:48Z"
+  },
+  {
+   "story_id": 51025260,
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "domain": "vectorware.com",
+   "rank": 9,
+   "rank_change": -6,
+   "score": 279,
+   "score_gain": 127,
+   "comment_gain": 49,
+   "hours_between": 5.29,
+   "points_per_hour": 24.0,
+   "gain_since_first_seen": 127,
+   "first_seen": "2026-12-23T18:57:48Z"
+  },
+  {
+   "story_id": 51022690,
+   "title": "Undocumented Hacker News Features",
+   "url": "https://github.com/minimaxir/hacker-news-undocumented",
+   "domain": "github.com",
+   "rank": 33,
+   "rank_change": -22,
+   "score": 532,
+   "score_gain": 118,
+   "comment_gain": 29,
+   "hours_between": 5.29,
+   "points_per_hour": 22.3,
+   "gain_since_first_seen": 118,
+   "first_seen": "2026-12-23T18:57:48Z"
+  },
+  {
+   "story_id": 51026488,
+   "title": "What happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "domain": "quin.fyi",
+   "rank": 18,
+   "rank_change": -12,
+   "score": 116,
+   "score_gain": 88,
+   "comment_gain": 33,
+   "hours_between": 5.29,
+   "points_per_hour": 16.6,
+   "gain_since_first_seen": 88,
+   "first_seen": "2026-12-23T18:57:48Z"
   },
   {
    "story_id": 51019176,
    "title": "Moonshot Kimi 3.2 Flash",
    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
    "domain": "platform.kimi.ai",
-   "rank": 12,
-   "rank_change": -11,
-   "score": 398,
-   "score_gain": 203,
-   "comment_gain": 90,
-   "hours_between": 7.53,
-   "points_per_hour": 27.0,
-   "gain_since_first_seen": 203,
+   "rank": 24,
+   "rank_change": -12,
+   "score": 471,
+   "score_gain": 73,
+   "comment_gain": 25,
+   "hours_between": 5.29,
+   "points_per_hour": 13.8,
+   "gain_since_first_seen": 276,
    "first_seen": "2026-12-23T11:26:10Z"
   },
   {
-   "story_id": 51019482,
-   "title": "Baldur's Gate II",
-   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-   "domain": "filfre.net",
-   "rank": 19,
-   "rank_change": -10,
-   "score": 275,
-   "score_gain": 167,
-   "comment_gain": 87,
-   "hours_between": 7.53,
-   "points_per_hour": 22.2,
-   "gain_since_first_seen": 167,
-   "first_seen": "2026-12-23T11:26:10Z"
-  },
-  {
-   "story_id": 51018472,
-   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-   "domain": "github.com",
-   "rank": 20,
-   "rank_change": -15,
-   "score": 328,
-   "score_gain": 118,
-   "comment_gain": 29,
-   "hours_between": 7.53,
-   "points_per_hour": 15.7,
-   "gain_since_first_seen": 118,
-   "first_seen": "2026-12-23T11:26:10Z"
-  },
-  {
-   "story_id": 51017091,
-   "title": "Clint Eastwood has died",
-   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "domain": "nytimes.com",
-   "rank": 49,
-   "rank_change": -23,
-   "score": 870,
-   "score_gain": 118,
-   "comment_gain": 42,
-   "hours_between": 7.53,
-   "points_per_hour": 15.7,
-   "gain_since_first_seen": 118,
-   "first_seen": "2026-12-23T11:26:10Z"
-  },
-  {
-   "story_id": 51012156,
-   "title": "Starship Caught",
-   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-   "domain": "space.com",
-   "rank": 33,
-   "rank_change": -30,
-   "score": 1651,
-   "score_gain": 113,
-   "comment_gain": 139,
-   "hours_between": 7.53,
-   "points_per_hour": 15.0,
-   "gain_since_first_seen": 756,
-   "first_seen": "2026-12-23T00:26:43Z"
-  },
-  {
-   "story_id": 51008888,
-   "title": "Tell HN: Upvote interesting stories on /newest",
-   "url": null,
-   "domain": null,
-   "rank": 36,
-   "rank_change": -32,
-   "score": 991,
-   "score_gain": 109,
+   "story_id": 51025904,
+   "title": "Inference engineering for decision models",
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "domain": "baseten.co",
+   "rank": 21,
+   "rank_change": -14,
+   "score": 98,
+   "score_gain": 67,
    "comment_gain": 8,
-   "hours_between": 7.53,
-   "points_per_hour": 14.5,
-   "gain_since_first_seen": 619,
-   "first_seen": "2026-12-23T00:26:43Z"
+   "hours_between": 5.29,
+   "points_per_hour": 12.7,
+   "gain_since_first_seen": 67,
+   "first_seen": "2026-12-23T18:57:48Z"
   },
   {
-   "story_id": 51019777,
-   "title": "Microsoft's 1.4B Buildings",
-   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-   "domain": "tech.marksblogg.com",
-   "rank": 28,
-   "rank_change": -20,
-   "score": 182,
-   "score_gain": 106,
-   "comment_gain": 19,
-   "hours_between": 7.53,
-   "points_per_hour": 14.1,
-   "gain_since_first_seen": 106,
-   "first_seen": "2026-12-23T11:26:10Z"
+   "story_id": 51001215,
+   "title": "C Appreciation: Curl",
+   "url": "https://aartaka.me/curl.html",
+   "domain": "aartaka.me",
+   "rank": 29,
+   "rank_change": -12,
+   "score": 155,
+   "score_gain": 55,
+   "comment_gain": 22,
+   "hours_between": 5.29,
+   "points_per_hour": 10.4,
+   "gain_since_first_seen": 55,
+   "first_seen": "2026-12-23T18:57:48Z"
+  },
+  {
+   "story_id": 51022963,
+   "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "domain": "github.com",
+   "rank": 16,
+   "rank_change": -12,
+   "score": 293,
+   "score_gain": 52,
+   "comment_gain": 27,
+   "hours_between": 5.29,
+   "points_per_hour": 9.8,
+   "gain_since_first_seen": 52,
+   "first_seen": "2026-12-23T18:57:48Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 51016411,
-   "ts": "2026-12-23T11:26:10Z",
-   "score": 563,
-   "rank": 12
-  },
-  {
-   "story_id": 51016411,
+   "story_id": 51022690,
    "ts": "2026-12-23T18:57:48Z",
-   "score": 786,
-   "rank": 29
+   "score": 414,
+   "rank": 11
   },
   {
-   "story_id": 51019176,
-   "ts": "2026-12-23T11:26:10Z",
-   "score": 195,
-   "rank": 1
+   "story_id": 51022690,
+   "ts": "2026-12-24T00:15:25Z",
+   "score": 532,
+   "rank": 33
   },
   {
-   "story_id": 51019176,
+   "story_id": 51023153,
    "ts": "2026-12-23T18:57:48Z",
-   "score": 398,
-   "rank": 12
+   "score": 163,
+   "rank": 24
   },
   {
-   "story_id": 51019482,
-   "ts": "2026-12-23T11:26:10Z",
-   "score": 108,
+   "story_id": 51023153,
+   "ts": "2026-12-24T00:15:25Z",
+   "score": 299,
+   "rank": 30
+  },
+  {
+   "story_id": 51025260,
+   "ts": "2026-12-23T18:57:48Z",
+   "score": 152,
+   "rank": 3
+  },
+  {
+   "story_id": 51025260,
+   "ts": "2026-12-24T00:15:25Z",
+   "score": 279,
    "rank": 9
   },
   {
-   "story_id": 51019482,
+   "story_id": 51025885,
    "ts": "2026-12-23T18:57:48Z",
-   "score": 275,
-   "rank": 19
+   "score": 339,
+   "rank": 1
   },
   {
-   "story_id": 51019938,
-   "ts": "2026-12-23T11:26:10Z",
-   "score": 259,
+   "story_id": 51025885,
+   "ts": "2026-12-24T00:15:25Z",
+   "score": 886,
    "rank": 2
   },
   {
-   "story_id": 51019938,
+   "story_id": 51026332,
    "ts": "2026-12-23T18:57:48Z",
-   "score": 1500,
-   "rank": 5
+   "score": 54,
+   "rank": 2
   },
   {
-   "story_id": 51020354,
-   "ts": "2026-12-23T11:26:10Z",
-   "score": 105,
-   "rank": 6
-  },
-  {
-   "story_id": 51020354,
-   "ts": "2026-12-23T18:57:48Z",
-   "score": 482,
-   "rank": 15
+   "story_id": 51026332,
+   "ts": "2026-12-24T00:15:25Z",
+   "score": 317,
+   "rank": 3
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 64,
-   "avg_score": 229.9,
+   "stories": 66,
+   "avg_score": 227.4,
    "median_score": 166.5
   },
   {
@@ -430,8 +430,8 @@
   {
    "hour": 3,
    "stories": 59,
-   "avg_score": 195.6,
-   "median_score": 144.0
+   "avg_score": 196.5,
+   "median_score": 151.0
   },
   {
    "hour": 4,
@@ -442,25 +442,25 @@
   {
    "hour": 5,
    "stories": 49,
-   "avg_score": 193.1,
-   "median_score": 150.0
+   "avg_score": 194.2,
+   "median_score": 155.0
   },
   {
    "hour": 6,
    "stories": 35,
-   "avg_score": 274.0,
+   "avg_score": 276.1,
    "median_score": 127.0
   },
   {
    "hour": 7,
    "stories": 29,
-   "avg_score": 266.4,
+   "avg_score": 269.0,
    "median_score": 158.0
   },
   {
    "hour": 8,
    "stories": 45,
-   "avg_score": 308.1,
+   "avg_score": 308.9,
    "median_score": 183.0
   },
   {
@@ -478,182 +478,182 @@
   {
    "hour": 11,
    "stories": 62,
-   "avg_score": 277.6,
+   "avg_score": 278.3,
    "median_score": 138.0
   },
   {
    "hour": 12,
    "stories": 107,
-   "avg_score": 257.6,
-   "median_score": 93.0
+   "avg_score": 258.2,
+   "median_score": 95.0
   },
   {
    "hour": 13,
-   "stories": 120,
-   "avg_score": 205.5,
-   "median_score": 121.5
+   "stories": 121,
+   "avg_score": 206.3,
+   "median_score": 121.0
   },
   {
    "hour": 14,
-   "stories": 166,
-   "avg_score": 227.0,
-   "median_score": 106.5
+   "stories": 168,
+   "avg_score": 226.1,
+   "median_score": 105.0
   },
   {
    "hour": 15,
-   "stories": 160,
-   "avg_score": 182.5,
+   "stories": 161,
+   "avg_score": 181.6,
    "median_score": 96.0
   },
   {
    "hour": 16,
    "stories": 144,
-   "avg_score": 203.7,
+   "avg_score": 204.7,
    "median_score": 76.0
   },
   {
    "hour": 17,
    "stories": 160,
-   "avg_score": 217.6,
-   "median_score": 106.5
+   "avg_score": 223.7,
+   "median_score": 110.5
   },
   {
    "hour": 18,
-   "stories": 153,
-   "avg_score": 283.8,
+   "stories": 155,
+   "avg_score": 280.6,
    "median_score": 106.0
   },
   {
    "hour": 19,
-   "stories": 121,
-   "avg_score": 233.6,
-   "median_score": 98.0
+   "stories": 124,
+   "avg_score": 232.2,
+   "median_score": 98.5
   },
   {
    "hour": 20,
-   "stories": 89,
-   "avg_score": 208.2,
-   "median_score": 96.0
+   "stories": 97,
+   "avg_score": 196.4,
+   "median_score": 93.0
   },
   {
    "hour": 21,
-   "stories": 95,
-   "avg_score": 203.2,
-   "median_score": 98.0
+   "stories": 98,
+   "avg_score": 198.5,
+   "median_score": 96.5
   },
   {
    "hour": 22,
-   "stories": 70,
-   "avg_score": 179.1,
-   "median_score": 110.5
+   "stories": 71,
+   "avg_score": 177.0,
+   "median_score": 109.0
   },
   {
    "hour": 23,
-   "stories": 46,
-   "avg_score": 366.2,
-   "median_score": 197.5
+   "stories": 50,
+   "avg_score": 337.6,
+   "median_score": 186.0
   }
  ],
  "keywords": [
   {
-   "word": "claude",
-   "stories": 3,
-   "total_score": 2052
-  },
-  {
-   "word": "has",
-   "stories": 3,
-   "total_score": 891
+   "word": "models",
+   "stories": 4,
+   "total_score": 766
   },
   {
    "word": "rust",
+   "stories": 4,
+   "total_score": 727
+  },
+  {
+   "word": "engineering",
    "stories": 3,
-   "total_score": 467
+   "total_score": 257
   },
   {
-   "word": "language",
+   "word": "pdf",
+   "stories": 3,
+   "total_score": 204
+  },
+  {
+   "word": "air",
    "stories": 2,
-   "total_score": 669
+   "total_score": 339
   },
   {
-   "word": "anthropic",
+   "word": "learn",
    "stories": 2,
-   "total_score": 238
+   "total_score": 298
   },
   {
-   "word": "compression",
+   "word": "behind",
    "stories": 2,
-   "total_score": 154
+   "total_score": 210
   },
   {
-   "word": "crypto",
+   "word": "finding",
    "stories": 2,
-   "total_score": 100
+   "total_score": 122
   },
   {
-   "word": "models",
+   "word": "claude",
    "stories": 2,
    "total_score": 85
   },
   {
-   "word": "counting",
+   "word": "anthropic",
    "stories": 2,
-   "total_score": 48
+   "total_score": 69
   },
   {
    "word": "caught",
    "stories": 1,
-   "total_score": 1651
+   "total_score": 1669
   },
   {
    "word": "starship",
    "stories": 1,
-   "total_score": 1651
-  },
-  {
-   "word": "discovery",
-   "stories": 1,
-   "total_score": 1548
-  },
-  {
-   "word": "frontier",
-   "stories": 1,
-   "total_score": 1548
-  },
-  {
-   "word": "hands",
-   "stories": 1,
-   "total_score": 1548
-  },
-  {
-   "word": "mistral",
-   "stories": 1,
-   "total_score": 1548
-  },
-  {
-   "word": "scientists",
-   "stories": 1,
-   "total_score": 1548
-  },
-  {
-   "word": "everything",
-   "stories": 1,
-   "total_score": 1500
-  },
-  {
-   "word": "stopping",
-   "stories": 1,
-   "total_score": 1500
+   "total_score": 1669
   },
   {
    "word": "interesting",
    "stories": 1,
-   "total_score": 991
+   "total_score": 1007
   },
   {
    "word": "newest",
    "stories": 1,
-   "total_score": 991
+   "total_score": 1007
+  },
+  {
+   "word": "stories",
+   "stories": 1,
+   "total_score": 1007
+  },
+  {
+   "word": "upvote",
+   "stories": 1,
+   "total_score": 1007
+  },
+  {
+   "word": "shellvetica",
+   "stories": 1,
+   "total_score": 886
+  },
+  {
+   "word": "features",
+   "stories": 1,
+   "total_score": 532
+  },
+  {
+   "word": "hacker",
+   "stories": 1,
+   "total_score": 532
+  },
+  {
+   "word": "news",
+   "stories": 1,
+   "total_score": 532
   }
  ],
  "score_distribution": [
@@ -663,26 +663,26 @@
   },
   {
    "bucket": "50-99",
-   "stories": 10
+   "stories": 14
   },
   {
    "bucket": "100-249",
-   "stories": 12
+   "stories": 11
   },
   {
    "bucket": "250-499",
-   "stories": 7
+   "stories": 8
   },
   {
    "bucket": "500+",
-   "stories": 8
+   "stories": 4
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 184,
-   "total_score": 40656
+   "stories": 185,
+   "total_score": 40886
   },
   {
    "domain": "twitter.com",
@@ -734,8 +734,14 @@
   {
    "author": "surprisetalk",
    "stories": 27,
-   "total_score": 5302,
-   "avg_score": 196.0
+   "total_score": 5318,
+   "avg_score": 197.0
+  },
+  {
+   "author": "gmays",
+   "stories": 19,
+   "total_score": 2390,
+   "avg_score": 126.0
   },
   {
    "author": "zdw",
@@ -754,12 +760,6 @@
    "stories": 18,
    "total_score": 2274,
    "avg_score": 126.0
-  },
-  {
-   "author": "gmays",
-   "stories": 17,
-   "total_score": 2342,
-   "avg_score": 138.0
   },
   {
    "author": "rbanffy",
@@ -787,9 +787,9 @@
   },
   {
    "author": "todsacerdoti",
-   "stories": 14,
-   "total_score": 3055,
-   "avg_score": 218.0
+   "stories": 15,
+   "total_score": 3312,
+   "avg_score": 221.0
   }
  ],
  "daily_trend": [
@@ -1062,6 +1062,12 @@
    "stories": 50,
    "avg_score": 278.7,
    "rolling_7d_avg": 315.4
+  },
+  {
+   "day": "2026-12-24",
+   "stories": 50,
+   "avg_score": 189.8,
+   "rolling_7d_avg": 303.5
   }
  ]
 }
