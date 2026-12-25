@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-25T00:10:14.851205+00:00",
-  "duration_s": 0.92,
+  "finished_at": "2026-12-25T05:52:35.442655+00:00",
+  "duration_s": 0.53,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 12348,
+  "raw_bytes": 13609,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,38 +72,27 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-25T00:10:13+00:00",
+  "snapshot_ts": "2026-12-25T05:52:34+00:00",
   "oldest_story": "2026-12-21T14:59:51+00:00",
-  "newest_story": "2026-12-24T22:37:23+00:00",
-  "total_points": 10164,
-  "unique_authors": 46,
+  "newest_story": "2026-12-25T05:34:38+00:00",
+  "total_points": 12824,
+  "unique_authors": 47,
   "days_of_history": 47,
-  "stories_in_history": 2076,
-  "runs_observed": 107,
-  "parquet_bytes": 17733
+  "stories_in_history": 2081,
+  "runs_observed": 108,
+  "parquet_bytes": 18219
  },
  "top_stories": [
   {
-   "rank": 18,
+   "rank": 13,
    "title": "Shellvetica",
    "url": "https://eieio.games/shellvetica/",
    "domain": "eieio.games",
    "author": "samwho",
-   "score": 1331,
-   "comment_count": 164,
-   "age_hours": 30.9,
-   "points_per_hour": 43.0
-  },
-  {
-   "rank": 21,
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "domain": "vectorwire.ai",
-   "author": "theanonymousone",
-   "score": 1057,
-   "comment_count": 642,
-   "age_hours": 12.6,
-   "points_per_hour": 83.8
+   "score": 1364,
+   "comment_count": 165,
+   "age_hours": 36.6,
+   "points_per_hour": 37.2
   },
   {
    "rank": 1,
@@ -111,87 +100,98 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "domain": "semafor.com",
    "author": "jorispeeters",
-   "score": 870,
-   "comment_count": 318,
-   "age_hours": 28.9,
-   "points_per_hour": 30.1
+   "score": 1307,
+   "comment_count": 453,
+   "age_hours": 34.6,
+   "points_per_hour": 37.8
   },
   {
-   "rank": 25,
+   "rank": 21,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "domain": "vectorwire.ai",
+   "author": "theanonymousone",
+   "score": 1151,
+   "comment_count": 705,
+   "age_hours": 18.3,
+   "points_per_hour": 62.8
+  },
+  {
+   "rank": 7,
    "title": "Tell HN: Merry Christmas",
    "url": null,
    "domain": null,
    "author": "Bluestein",
-   "score": 763,
-   "comment_count": 246,
-   "age_hours": 8.2,
-   "points_per_hour": 93.1
+   "score": 1132,
+   "comment_count": 358,
+   "age_hours": 13.9,
+   "points_per_hour": 81.4
   },
   {
-   "rank": 40,
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "url": "https://www.fermionresearch.com/research/neutrino-2/",
-   "domain": "fermionresearch.com",
-   "author": "thrtythreeforty",
-   "score": 702,
-   "comment_count": 324,
-   "age_hours": 18.1,
-   "points_per_hour": 38.7
-  },
-  {
-   "rank": 7,
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "domain": "reuters.com",
-   "author": "jacquesm",
-   "score": 634,
-   "comment_count": 989,
-   "age_hours": 12.8,
-   "points_per_hour": 49.6
-  },
-  {
-   "rank": 2,
+   "rank": 3,
    "title": "Getting Started with Open Models",
    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
    "domain": "gist.github.com",
    "author": "abalashov",
-   "score": 582,
-   "comment_count": 80,
-   "age_hours": 81.2,
-   "points_per_hour": 7.2
+   "score": 890,
+   "comment_count": 125,
+   "age_hours": 86.9,
+   "points_per_hour": 10.2
   },
   {
-   "rank": 28,
+   "rank": 9,
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "domain": "reuters.com",
+   "author": "jacquesm",
+   "score": 747,
+   "comment_count": 1055,
+   "age_hours": 18.5,
+   "points_per_hour": 40.4
+  },
+  {
+   "rank": 38,
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "domain": "fermionresearch.com",
+   "author": "thrtythreeforty",
+   "score": 721,
+   "comment_count": 330,
+   "age_hours": 23.8,
+   "points_per_hour": 30.2
+  },
+  {
+   "rank": 43,
    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
    "url": "https://github.com/openai/codex/issues/70477",
    "domain": "github.com",
    "author": "zacalot",
-   "score": 433,
-   "comment_count": 183,
-   "age_hours": 4.1,
-   "points_per_hour": 104.8
+   "score": 473,
+   "comment_count": 206,
+   "age_hours": 9.8,
+   "points_per_hour": 48.1
   },
   {
-   "rank": 5,
+   "rank": 8,
    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
    "domain": "jeffgeerling.com",
    "author": "trollied",
-   "score": 387,
-   "comment_count": 186,
-   "age_hours": 8.5,
-   "points_per_hour": 45.8
+   "score": 465,
+   "comment_count": 214,
+   "age_hours": 14.2,
+   "points_per_hour": 32.8
   },
   {
-   "rank": 3,
+   "rank": 4,
    "title": "Backdoor in upstream anacron since Dec 2025",
    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
    "domain": "openwall.com",
    "author": "amlweems",
-   "score": 236,
-   "comment_count": 45,
-   "age_hours": 4.4,
-   "points_per_hour": 54.0
+   "score": 438,
+   "comment_count": 117,
+   "age_hours": 10.1,
+   "points_per_hour": 43.5
   }
  ],
  "rising_stories": [
@@ -201,28 +201,13 @@
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "domain": "semafor.com",
    "rank": 1,
-   "rank_change": 1,
-   "score": 870,
-   "score_gain": 806,
-   "comment_gain": 311,
-   "hours_between": 5.47,
-   "points_per_hour": 147.4,
-   "gain_since_first_seen": 806,
-   "first_seen": "2026-12-24T18:42:05Z"
-  },
-  {
-   "story_id": 50991550,
-   "title": "Getting Started with Open Models",
-   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-   "domain": "gist.github.com",
-   "rank": 2,
-   "rank_change": 3,
-   "score": 582,
-   "score_gain": 560,
-   "comment_gain": 76,
-   "hours_between": 5.47,
-   "points_per_hour": 102.4,
-   "gain_since_first_seen": 560,
+   "rank_change": 0,
+   "score": 1307,
+   "score_gain": 437,
+   "comment_gain": 135,
+   "hours_between": 5.71,
+   "points_per_hour": 76.6,
+   "gain_since_first_seen": 1243,
    "first_seen": "2026-12-24T18:42:05Z"
   },
   {
@@ -230,29 +215,89 @@
    "title": "Tell HN: Merry Christmas",
    "url": null,
    "domain": null,
-   "rank": 25,
-   "rank_change": -17,
-   "score": 763,
-   "score_gain": 366,
-   "comment_gain": 129,
-   "hours_between": 5.47,
-   "points_per_hour": 66.9,
-   "gain_since_first_seen": 366,
+   "rank": 7,
+   "rank_change": 18,
+   "score": 1132,
+   "score_gain": 369,
+   "comment_gain": 112,
+   "hours_between": 5.71,
+   "points_per_hour": 64.7,
+   "gain_since_first_seen": 735,
    "first_seen": "2026-12-24T18:42:05Z"
+  },
+  {
+   "story_id": 50991550,
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "domain": "gist.github.com",
+   "rank": 3,
+   "rank_change": -1,
+   "score": 890,
+   "score_gain": 308,
+   "comment_gain": 45,
+   "hours_between": 5.71,
+   "points_per_hour": 54.0,
+   "gain_since_first_seen": 868,
+   "first_seen": "2026-12-24T18:42:05Z"
+  },
+  {
+   "story_id": 51041924,
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "domain": "openwall.com",
+   "rank": 4,
+   "rank_change": -1,
+   "score": 438,
+   "score_gain": 202,
+   "comment_gain": 72,
+   "hours_between": 5.71,
+   "points_per_hour": 35.4,
+   "gain_since_first_seen": 202,
+   "first_seen": "2026-12-25T00:10:13Z"
+  },
+  {
+   "story_id": 51043296,
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "domain": "rewirenewsgroup.com",
+   "rank": 25,
+   "rank_change": -6,
+   "score": 254,
+   "score_gain": 168,
+   "comment_gain": 58,
+   "hours_between": 5.71,
+   "points_per_hour": 29.4,
+   "gain_since_first_seen": 168,
+   "first_seen": "2026-12-25T00:10:13Z"
+  },
+  {
+   "story_id": 51043148,
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "url": "https://calif.io/research/airdrop",
+   "domain": "calif.io",
+   "rank": 6,
+   "rank_change": -2,
+   "score": 231,
+   "score_gain": 150,
+   "comment_gain": 56,
+   "hours_between": 5.71,
+   "points_per_hour": 26.3,
+   "gain_since_first_seen": 150,
+   "first_seen": "2026-12-25T00:10:13Z"
   },
   {
    "story_id": 51036098,
    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
    "domain": "reuters.com",
-   "rank": 7,
-   "rank_change": -3,
-   "score": 634,
-   "score_gain": 244,
-   "comment_gain": 130,
-   "hours_between": 5.47,
-   "points_per_hour": 44.6,
-   "gain_since_first_seen": 244,
+   "rank": 9,
+   "rank_change": -2,
+   "score": 747,
+   "score_gain": 113,
+   "comment_gain": 66,
+   "hours_between": 5.71,
+   "points_per_hour": 19.8,
+   "gain_since_first_seen": 357,
    "first_seen": "2026-12-24T18:42:05Z"
   },
   {
@@ -261,28 +306,13 @@
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "domain": "vectorwire.ai",
    "rank": 21,
-   "rank_change": -14,
-   "score": 1057,
-   "score_gain": 193,
-   "comment_gain": 131,
-   "hours_between": 5.47,
-   "points_per_hour": 35.3,
-   "gain_since_first_seen": 193,
-   "first_seen": "2026-12-24T18:42:05Z"
-  },
-  {
-   "story_id": 51039008,
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "domain": "jeffgeerling.com",
-   "rank": 5,
-   "rank_change": -4,
-   "score": 387,
-   "score_gain": 147,
-   "comment_gain": 79,
-   "hours_between": 5.47,
-   "points_per_hour": 26.9,
-   "gain_since_first_seen": 147,
+   "rank_change": 0,
+   "score": 1151,
+   "score_gain": 94,
+   "comment_gain": 63,
+   "hours_between": 5.71,
+   "points_per_hour": 16.5,
+   "gain_since_first_seen": 287,
    "first_seen": "2026-12-24T18:42:05Z"
   },
   {
@@ -290,59 +320,29 @@
    "title": "The hard problem of consciousness doesn't correlate with anything",
    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
    "domain": "astralcodexten.com",
-   "rank": 9,
-   "rank_change": 14,
-   "score": 146,
-   "score_gain": 133,
-   "comment_gain": 239,
-   "hours_between": 5.47,
-   "points_per_hour": 24.3,
-   "gain_since_first_seen": 133,
-   "first_seen": "2026-12-24T18:42:05Z"
-  },
-  {
-   "story_id": 51028540,
-   "title": "Show HN: Say Sans \u2013 see how English sounds",
-   "url": "https://adam.am/saysans/",
-   "domain": "adam.am",
    "rank": 10,
-   "rank_change": 2,
-   "score": 149,
-   "score_gain": 129,
-   "comment_gain": 73,
-   "hours_between": 5.47,
-   "points_per_hour": 23.6,
-   "gain_since_first_seen": 129,
+   "rank_change": -1,
+   "score": 230,
+   "score_gain": 84,
+   "comment_gain": 155,
+   "hours_between": 5.71,
+   "points_per_hour": 14.7,
+   "gain_since_first_seen": 217,
    "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51040075,
-   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-   "domain": "nsarchive.gwu.edu",
-   "rank": 6,
+   "story_id": 51039008,
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "domain": "jeffgeerling.com",
+   "rank": 8,
    "rank_change": -3,
-   "score": 175,
-   "score_gain": 115,
-   "comment_gain": 69,
-   "hours_between": 5.47,
-   "points_per_hour": 21.0,
-   "gain_since_first_seen": 115,
-   "first_seen": "2026-12-24T18:42:05Z"
-  },
-  {
-   "story_id": 51032936,
-   "title": "The IBM mainframe: How it runs and why it survives (2023)",
-   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-   "domain": "arstechnica.com",
-   "rank": 16,
-   "rank_change": -6,
-   "score": 108,
-   "score_gain": 96,
-   "comment_gain": 38,
-   "hours_between": 5.47,
-   "points_per_hour": 17.6,
-   "gain_since_first_seen": 96,
+   "score": 465,
+   "score_gain": 78,
+   "comment_gain": 28,
+   "hours_between": 5.71,
+   "points_per_hour": 13.7,
+   "gain_since_first_seen": 225,
    "first_seen": "2026-12-24T18:42:05Z"
   }
  ],
@@ -360,6 +360,12 @@
    "rank": 2
   },
   {
+   "story_id": 50991550,
+   "ts": "2026-12-25T05:52:34Z",
+   "score": 890,
+   "rank": 3
+  },
+  {
    "story_id": 51027595,
    "ts": "2026-12-24T18:42:05Z",
    "score": 64,
@@ -372,28 +378,10 @@
    "rank": 1
   },
   {
-   "story_id": 51036098,
-   "ts": "2026-12-24T18:42:05Z",
-   "score": 390,
-   "rank": 4
-  },
-  {
-   "story_id": 51036098,
-   "ts": "2026-12-25T00:10:13Z",
-   "score": 634,
-   "rank": 7
-  },
-  {
-   "story_id": 51036170,
-   "ts": "2026-12-24T18:42:05Z",
-   "score": 864,
-   "rank": 7
-  },
-  {
-   "story_id": 51036170,
-   "ts": "2026-12-25T00:10:13Z",
-   "score": 1057,
-   "rank": 21
+   "story_id": 51027595,
+   "ts": "2026-12-25T05:52:34Z",
+   "score": 1307,
+   "rank": 1
   },
   {
    "story_id": 51039205,
@@ -406,79 +394,109 @@
    "ts": "2026-12-25T00:10:13Z",
    "score": 763,
    "rank": 25
+  },
+  {
+   "story_id": 51039205,
+   "ts": "2026-12-25T05:52:34Z",
+   "score": 1132,
+   "rank": 7
+  },
+  {
+   "story_id": 51041924,
+   "ts": "2026-12-25T00:10:13Z",
+   "score": 236,
+   "rank": 3
+  },
+  {
+   "story_id": 51041924,
+   "ts": "2026-12-25T05:52:34Z",
+   "score": 438,
+   "rank": 4
+  },
+  {
+   "story_id": 51043296,
+   "ts": "2026-12-25T00:10:13Z",
+   "score": 86,
+   "rank": 19
+  },
+  {
+   "story_id": 51043296,
+   "ts": "2026-12-25T05:52:34Z",
+   "score": 254,
+   "rank": 25
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 67,
-   "avg_score": 234.8,
-   "median_score": 166.0
+   "stories": 68,
+   "avg_score": 232.0,
+   "median_score": 159.0
   },
   {
    "hour": 1,
-   "stories": 49,
-   "avg_score": 252.4,
-   "median_score": 195.0
+   "stories": 50,
+   "avg_score": 248.3,
+   "median_score": 190.5
   },
   {
    "hour": 2,
-   "stories": 48,
-   "avg_score": 273.5,
-   "median_score": 172.0
+   "stories": 50,
+   "avg_score": 265.3,
+   "median_score": 160.5
   },
   {
    "hour": 3,
-   "stories": 60,
-   "avg_score": 194.2,
-   "median_score": 142.5
-  },
-  {
-   "hour": 4,
-   "stories": 45,
-   "avg_score": 210.4,
+   "stories": 61,
+   "avg_score": 191.9,
    "median_score": 144.0
   },
   {
+   "hour": 4,
+   "stories": 46,
+   "avg_score": 206.3,
+   "median_score": 143.5
+  },
+  {
    "hour": 5,
-   "stories": 50,
-   "avg_score": 190.1,
-   "median_score": 147.5
+   "stories": 52,
+   "avg_score": 183.4,
+   "median_score": 134.5
   },
   {
    "hour": 6,
    "stories": 36,
-   "avg_score": 285.9,
+   "avg_score": 286.4,
    "median_score": 133.0
   },
   {
    "hour": 7,
-   "stories": 33,
-   "avg_score": 240.4,
-   "median_score": 150.0
+   "stories": 32,
+   "avg_score": 247.0,
+   "median_score": 151.5
   },
   {
    "hour": 8,
    "stories": 47,
-   "avg_score": 301.7,
+   "avg_score": 301.9,
    "median_score": 183.0
   },
   {
    "hour": 9,
    "stories": 41,
-   "avg_score": 231.1,
+   "avg_score": 231.4,
    "median_score": 145.0
   },
   {
    "hour": 10,
    "stories": 62,
-   "avg_score": 252.3,
+   "avg_score": 253.9,
    "median_score": 168.0
   },
   {
    "hour": 11,
    "stories": 65,
-   "avg_score": 293.9,
+   "avg_score": 297.7,
    "median_score": 142.0
   },
   {
@@ -490,19 +508,19 @@
   {
    "hour": 13,
    "stories": 122,
-   "avg_score": 203.8,
+   "avg_score": 203.7,
    "median_score": 121.5
   },
   {
    "hour": 14,
    "stories": 169,
-   "avg_score": 227.6,
-   "median_score": 108.0
+   "avg_score": 229.8,
+   "median_score": 111.0
   },
   {
    "hour": 15,
    "stories": 164,
-   "avg_score": 185.8,
+   "avg_score": 188.6,
    "median_score": 96.5
   },
   {
@@ -514,164 +532,164 @@
   {
    "hour": 17,
    "stories": 166,
-   "avg_score": 217.8,
-   "median_score": 98.0
+   "avg_score": 218.6,
+   "median_score": 100.5
   },
   {
    "hour": 18,
    "stories": 156,
-   "avg_score": 279.6,
-   "median_score": 104.0
+   "avg_score": 279.4,
+   "median_score": 106.0
   },
   {
    "hour": 19,
    "stories": 125,
-   "avg_score": 237.7,
+   "avg_score": 243.0,
    "median_score": 103.0
   },
   {
    "hour": 20,
    "stories": 95,
-   "avg_score": 208.7,
-   "median_score": 106.0
+   "avg_score": 210.7,
+   "median_score": 109.0
   },
   {
    "hour": 21,
-   "stories": 102,
-   "avg_score": 195.3,
-   "median_score": 96.5
+   "stories": 101,
+   "avg_score": 200.2,
+   "median_score": 103.0
   },
   {
    "hour": 22,
-   "stories": 73,
-   "avg_score": 172.7,
-   "median_score": 93.0
+   "stories": 72,
+   "avg_score": 175.3,
+   "median_score": 101.0
   },
   {
    "hour": 23,
    "stories": 50,
-   "avg_score": 362.6,
-   "median_score": 197.5
+   "avg_score": 364.3,
+   "median_score": 205.0
   }
  ],
  "keywords": [
   {
    "word": "sans",
    "stories": 3,
-   "total_score": 310
-  },
-  {
-   "word": "frontier",
-   "stories": 2,
-   "total_score": 1759
+   "total_score": 418
   },
   {
    "word": "open",
    "stories": 2,
-   "total_score": 1452
+   "total_score": 2197
+  },
+  {
+   "word": "frontier",
+   "stories": 2,
+   "total_score": 1872
   },
   {
    "word": "model",
    "stories": 2,
-   "total_score": 1272
+   "total_score": 1382
   },
   {
-   "word": "huang",
+   "word": "source",
    "stories": 2,
-   "total_score": 1072
+   "total_score": 1317
   },
   {
-   "word": "nvidia",
+   "word": "christmas",
    "stories": 2,
-   "total_score": 1072
+   "total_score": 1171
   },
   {
-   "word": "arm",
+   "word": "merry",
    "stories": 2,
-   "total_score": 437
+   "total_score": 1171
+  },
+  {
+   "word": "meta",
+   "stories": 2,
+   "total_score": 788
+  },
+  {
+   "word": "code",
+   "stories": 2,
+   "total_score": 483
   },
   {
    "word": "mexico",
    "stories": 2,
-   "total_score": 282
+   "total_score": 389
+  },
+  {
+   "word": "full",
+   "stories": 2,
+   "total_score": 237
   },
   {
    "word": "files",
    "stories": 2,
-   "total_score": 144
+   "total_score": 185
   },
   {
    "word": "browser",
    "stories": 2,
-   "total_score": 50
+   "total_score": 106
+  },
+  {
+   "word": "data",
+   "stories": 2,
+   "total_score": 65
   },
   {
    "word": "shellvetica",
    "stories": 1,
-   "total_score": 1331
-  },
-  {
-   "word": "company",
-   "stories": 1,
-   "total_score": 1057
-  },
-  {
-   "word": "jensen",
-   "stories": 1,
-   "total_score": 1057
-  },
-  {
-   "word": "says",
-   "stories": 1,
-   "total_score": 1057
+   "total_score": 1364
   },
   {
    "word": "backers",
    "stories": 1,
-   "total_score": 870
+   "total_score": 1307
   },
   {
    "word": "fight",
    "stories": 1,
-   "total_score": 870
+   "total_score": 1307
   },
   {
    "word": "organizing",
    "stories": 1,
-   "total_score": 870
-  },
-  {
-   "word": "source",
-   "stories": 1,
-   "total_score": 870
+   "total_score": 1307
   },
   {
    "word": "washington",
    "stories": 1,
-   "total_score": 870
+   "total_score": 1307
   },
   {
-   "word": "christmas",
+   "word": "company",
    "stories": 1,
-   "total_score": 763
+   "total_score": 1151
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 16
-  },
-  {
-   "bucket": "50-99",
    "stories": 12
   },
   {
+   "bucket": "50-99",
+   "stories": 11
+  },
+  {
    "bucket": "100-249",
-   "stories": 13
+   "stories": 16
   },
   {
    "bucket": "250-499",
-   "stories": 2
+   "stories": 4
   },
   {
    "bucket": "500+",
@@ -681,18 +699,18 @@
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 189,
-   "total_score": 41237
+   "stories": 190,
+   "total_score": 41278
   },
   {
    "domain": "twitter.com",
-   "stories": 33,
-   "total_score": 11453
+   "stories": 34,
+   "total_score": 11459
   },
   {
    "domain": "nytimes.com",
    "stories": 20,
-   "total_score": 3502
+   "total_score": 3542
   },
   {
    "domain": "arxiv.org",
@@ -702,7 +720,7 @@
   {
    "domain": "reuters.com",
    "stories": 14,
-   "total_score": 3827
+   "total_score": 3940
   },
   {
    "domain": "youtube.com",
@@ -764,14 +782,14 @@
   {
    "author": "DeepLogin",
    "stories": 17,
-   "total_score": 6156,
-   "avg_score": 362.0
+   "total_score": 6324,
+   "avg_score": 372.0
   },
   {
    "author": "theanonymousone",
    "stories": 17,
-   "total_score": 4493,
-   "avg_score": 264.0
+   "total_score": 4587,
+   "avg_score": 270.0
   },
   {
    "author": "rbanffy",
@@ -1072,8 +1090,8 @@
   {
    "day": "2026-12-25",
    "stories": 50,
-   "avg_score": 203.3,
-   "rolling_7d_avg": 257.5
+   "avg_score": 256.5,
+   "rolling_7d_avg": 265.1
   }
  ]
 }
