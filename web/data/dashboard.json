@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-24T18:42:06.593992+00:00",
-  "duration_s": 0.64,
+  "finished_at": "2026-12-25T00:10:14.851205+00:00",
+  "duration_s": 0.92,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 13145,
+  "raw_bytes": 12348,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,371 +72,353 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-24T18:42:05+00:00",
+  "snapshot_ts": "2026-12-25T00:10:13+00:00",
   "oldest_story": "2026-12-21T14:59:51+00:00",
-  "newest_story": "2026-12-24T18:29:22+00:00",
-  "total_points": 9297,
-  "unique_authors": 47,
-  "days_of_history": 46,
-  "stories_in_history": 2061,
-  "runs_observed": 106,
-  "parquet_bytes": 18474
+  "newest_story": "2026-12-24T22:37:23+00:00",
+  "total_points": 10164,
+  "unique_authors": 46,
+  "days_of_history": 47,
+  "stories_in_history": 2076,
+  "runs_observed": 107,
+  "parquet_bytes": 17733
  },
  "top_stories": [
   {
-   "rank": 11,
+   "rank": 18,
    "title": "Shellvetica",
    "url": "https://eieio.games/shellvetica/",
    "domain": "eieio.games",
    "author": "samwho",
-   "score": 1275,
-   "comment_count": 163,
-   "age_hours": 25.5,
-   "points_per_hour": 50.1
+   "score": 1331,
+   "comment_count": 164,
+   "age_hours": 30.9,
+   "points_per_hour": 43.0
   },
   {
-   "rank": 7,
+   "rank": 21,
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "domain": "vectorwire.ai",
    "author": "theanonymousone",
-   "score": 864,
-   "comment_count": 511,
-   "age_hours": 7.1,
-   "points_per_hour": 120.9
+   "score": 1057,
+   "comment_count": 642,
+   "age_hours": 12.6,
+   "points_per_hour": 83.8
   },
   {
-   "rank": 47,
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "domain": "borischerny.com",
-   "author": "carnevalem",
-   "score": 863,
-   "comment_count": 1245,
-   "age_hours": 66.3,
-   "points_per_hour": 13.0
+   "rank": 1,
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "domain": "semafor.com",
+   "author": "jorispeeters",
+   "score": 870,
+   "comment_count": 318,
+   "age_hours": 28.9,
+   "points_per_hour": 30.1
   },
   {
-   "rank": 27,
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "url": "https://www.fermionresearch.com/research/neutrino-2/",
-   "domain": "fermionresearch.com",
-   "author": "thrtythreeforty",
-   "score": 641,
-   "comment_count": 297,
-   "age_hours": 12.7,
-   "points_per_hour": 50.6
-  },
-  {
-   "rank": 40,
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "domain": "micjm.com",
-   "author": "seizethecheese",
-   "score": 616,
-   "comment_count": 281,
-   "age_hours": 18.8,
-   "points_per_hour": 32.7
-  },
-  {
-   "rank": 31,
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "url": "https://devin.ai/blog/neon-vs-opus",
-   "domain": "devin.ai",
-   "author": "gmays",
-   "score": 486,
-   "comment_count": 176,
-   "age_hours": 18.8,
-   "points_per_hour": 25.8
-  },
-  {
-   "rank": 46,
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "domain": "vectorware.com",
-   "author": "solaarphunk",
-   "score": 411,
-   "comment_count": 148,
-   "age_hours": 26.2,
-   "points_per_hour": 15.7
-  },
-  {
-   "rank": 8,
+   "rank": 25,
    "title": "Tell HN: Merry Christmas",
    "url": null,
    "domain": null,
    "author": "Bluestein",
-   "score": 397,
-   "comment_count": 117,
-   "age_hours": 2.7,
-   "points_per_hour": 145.6
+   "score": 763,
+   "comment_count": 246,
+   "age_hours": 8.2,
+   "points_per_hour": 93.1
   },
   {
-   "rank": 4,
+   "rank": 40,
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "domain": "fermionresearch.com",
+   "author": "thrtythreeforty",
+   "score": 702,
+   "comment_count": 324,
+   "age_hours": 18.1,
+   "points_per_hour": 38.7
+  },
+  {
+   "rank": 7,
    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
    "domain": "reuters.com",
    "author": "jacquesm",
-   "score": 390,
-   "comment_count": 859,
-   "age_hours": 7.3,
-   "points_per_hour": 53.3
+   "score": 634,
+   "comment_count": 989,
+   "age_hours": 12.8,
+   "points_per_hour": 49.6
   },
   {
-   "rank": 49,
-   "title": "Paged Out Issue #10 [pdf]",
-   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-   "domain": "pagedout.institute",
-   "author": "todsacerdoti",
-   "score": 309,
-   "comment_count": 28,
-   "age_hours": 21.7,
-   "points_per_hour": 14.2
+   "rank": 2,
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "domain": "gist.github.com",
+   "author": "abalashov",
+   "score": 582,
+   "comment_count": 80,
+   "age_hours": 81.2,
+   "points_per_hour": 7.2
+  },
+  {
+   "rank": 28,
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "domain": "github.com",
+   "author": "zacalot",
+   "score": 433,
+   "comment_count": 183,
+   "age_hours": 4.1,
+   "points_per_hour": 104.8
+  },
+  {
+   "rank": 5,
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "domain": "jeffgeerling.com",
+   "author": "trollied",
+   "score": 387,
+   "comment_count": 186,
+   "age_hours": 8.5,
+   "points_per_hour": 45.8
+  },
+  {
+   "rank": 3,
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "domain": "openwall.com",
+   "author": "amlweems",
+   "score": 236,
+   "comment_count": 45,
+   "age_hours": 4.4,
+   "points_per_hour": 54.0
   }
  ],
  "rising_stories": [
   {
-   "story_id": 51033885,
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "url": "https://www.fermionresearch.com/research/neutrino-2/",
-   "domain": "fermionresearch.com",
-   "rank": 27,
-   "rank_change": -26,
-   "score": 641,
-   "score_gain": 249,
-   "comment_gain": 114,
-   "hours_between": 7.27,
-   "points_per_hour": 34.2,
-   "gain_since_first_seen": 249,
-   "first_seen": "2026-12-24T11:25:36Z"
+   "story_id": 51027595,
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "domain": "semafor.com",
+   "rank": 1,
+   "rank_change": 1,
+   "score": 870,
+   "score_gain": 806,
+   "comment_gain": 311,
+   "hours_between": 5.47,
+   "points_per_hour": 147.4,
+   "gain_since_first_seen": 806,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51034783,
-   "title": "Samsung moves SmartThings API access behind paywall",
-   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-   "domain": "community.smartthings.com",
-   "rank": 37,
-   "rank_change": -34,
-   "score": 246,
-   "score_gain": 186,
-   "comment_gain": 68,
-   "hours_between": 7.27,
-   "points_per_hour": 25.6,
-   "gain_since_first_seen": 186,
-   "first_seen": "2026-12-24T11:25:36Z"
+   "story_id": 50991550,
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "domain": "gist.github.com",
+   "rank": 2,
+   "rank_change": 3,
+   "score": 582,
+   "score_gain": 560,
+   "comment_gain": 76,
+   "hours_between": 5.47,
+   "points_per_hour": 102.4,
+   "gain_since_first_seen": 560,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51035653,
-   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-   "domain": "conductorshare.nd.edu",
-   "rank": 14,
-   "rank_change": -10,
-   "score": 164,
-   "score_gain": 142,
-   "comment_gain": 66,
-   "hours_between": 7.27,
-   "points_per_hour": 19.5,
-   "gain_since_first_seen": 142,
-   "first_seen": "2026-12-24T11:25:36Z"
+   "story_id": 51039205,
+   "title": "Tell HN: Merry Christmas",
+   "url": null,
+   "domain": null,
+   "rank": 25,
+   "rank_change": -17,
+   "score": 763,
+   "score_gain": 366,
+   "comment_gain": 129,
+   "hours_between": 5.47,
+   "points_per_hour": 66.9,
+   "gain_since_first_seen": 366,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 50999769,
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "domain": "borischerny.com",
-   "rank": 47,
-   "rank_change": -42,
-   "score": 863,
-   "score_gain": 120,
-   "comment_gain": 179,
-   "hours_between": 7.27,
-   "points_per_hour": 16.5,
-   "gain_since_first_seen": 571,
-   "first_seen": "2026-12-24T00:15:25Z"
+   "story_id": 51036098,
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "domain": "reuters.com",
+   "rank": 7,
+   "rank_change": -3,
+   "score": 634,
+   "score_gain": 244,
+   "comment_gain": 130,
+   "hours_between": 5.47,
+   "points_per_hour": 44.6,
+   "gain_since_first_seen": 244,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51025885,
-   "title": "Shellvetica",
-   "url": "https://eieio.games/shellvetica/",
-   "domain": "eieio.games",
-   "rank": 11,
-   "rank_change": -9,
-   "score": 1275,
-   "score_gain": 118,
-   "comment_gain": 10,
-   "hours_between": 7.27,
-   "points_per_hour": 16.2,
-   "gain_since_first_seen": 936,
-   "first_seen": "2026-12-23T18:57:48Z"
+   "story_id": 51036170,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "domain": "vectorwire.ai",
+   "rank": 21,
+   "rank_change": -14,
+   "score": 1057,
+   "score_gain": 193,
+   "comment_gain": 131,
+   "hours_between": 5.47,
+   "points_per_hour": 35.3,
+   "gain_since_first_seen": 193,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51030873,
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "domain": "micjm.com",
-   "rank": 40,
-   "rank_change": -28,
-   "score": 616,
-   "score_gain": 116,
-   "comment_gain": 33,
-   "hours_between": 7.27,
-   "points_per_hour": 15.9,
-   "gain_since_first_seen": 116,
-   "first_seen": "2026-12-24T11:25:36Z"
+   "story_id": 51039008,
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "domain": "jeffgeerling.com",
+   "rank": 5,
+   "rank_change": -4,
+   "score": 387,
+   "score_gain": 147,
+   "comment_gain": 79,
+   "hours_between": 5.47,
+   "points_per_hour": 26.9,
+   "gain_since_first_seen": 147,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51030851,
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "url": "https://devin.ai/blog/neon-vs-opus",
-   "domain": "devin.ai",
-   "rank": 31,
-   "rank_change": -23,
-   "score": 486,
-   "score_gain": 111,
-   "comment_gain": 48,
-   "hours_between": 7.27,
-   "points_per_hour": 15.3,
-   "gain_since_first_seen": 477,
-   "first_seen": "2026-12-24T00:15:25Z"
+   "story_id": 51030842,
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "domain": "astralcodexten.com",
+   "rank": 9,
+   "rank_change": 14,
+   "score": 146,
+   "score_gain": 133,
+   "comment_gain": 239,
+   "hours_between": 5.47,
+   "points_per_hour": 24.3,
+   "gain_since_first_seen": 133,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51011477,
-   "title": "New Inkling Interaction Model",
-   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-   "domain": "thinkingmachines.ai",
-   "rank": 30,
-   "rank_change": -24,
-   "score": 182,
-   "score_gain": 88,
-   "comment_gain": 19,
-   "hours_between": 7.27,
-   "points_per_hour": 12.1,
-   "gain_since_first_seen": 88,
-   "first_seen": "2026-12-24T11:25:36Z"
+   "story_id": 51028540,
+   "title": "Show HN: Say Sans \u2013 see how English sounds",
+   "url": "https://adam.am/saysans/",
+   "domain": "adam.am",
+   "rank": 10,
+   "rank_change": 2,
+   "score": 149,
+   "score_gain": 129,
+   "comment_gain": 73,
+   "hours_between": 5.47,
+   "points_per_hour": 23.6,
+   "gain_since_first_seen": 129,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51034426,
-   "title": "A Clinical Trial Nightmare",
-   "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-   "domain": "science.org",
-   "rank": 45,
-   "rank_change": -34,
+   "story_id": 51040075,
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "domain": "nsarchive.gwu.edu",
+   "rank": 6,
+   "rank_change": -3,
+   "score": 175,
+   "score_gain": 115,
+   "comment_gain": 69,
+   "hours_between": 5.47,
+   "points_per_hour": 21.0,
+   "gain_since_first_seen": 115,
+   "first_seen": "2026-12-24T18:42:05Z"
+  },
+  {
+   "story_id": 51032936,
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "domain": "arstechnica.com",
+   "rank": 16,
+   "rank_change": -6,
    "score": 108,
-   "score_gain": 67,
-   "comment_gain": 36,
-   "hours_between": 7.27,
-   "points_per_hour": 9.2,
-   "gain_since_first_seen": 67,
-   "first_seen": "2026-12-24T11:25:36Z"
-  },
-  {
-   "story_id": 51028780,
-   "title": "Paged Out Issue #10 [pdf]",
-   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-   "domain": "pagedout.institute",
-   "rank": 49,
-   "rank_change": -30,
-   "score": 309,
-   "score_gain": 56,
-   "comment_gain": 7,
-   "hours_between": 7.27,
-   "points_per_hour": 7.7,
-   "gain_since_first_seen": 195,
-   "first_seen": "2026-12-24T00:15:25Z"
+   "score_gain": 96,
+   "comment_gain": 38,
+   "hours_between": 5.47,
+   "points_per_hour": 17.6,
+   "gain_since_first_seen": 96,
+   "first_seen": "2026-12-24T18:42:05Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 50999769,
-   "ts": "2026-12-24T00:15:25Z",
-   "score": 292,
-   "rank": 1
-  },
-  {
-   "story_id": 50999769,
-   "ts": "2026-12-24T11:25:36Z",
-   "score": 743,
+   "story_id": 50991550,
+   "ts": "2026-12-24T18:42:05Z",
+   "score": 22,
    "rank": 5
   },
   {
-   "story_id": 50999769,
-   "ts": "2026-12-24T18:42:05Z",
-   "score": 863,
-   "rank": 47
-  },
-  {
-   "story_id": 51025885,
-   "ts": "2026-12-23T18:57:48Z",
-   "score": 339,
-   "rank": 1
-  },
-  {
-   "story_id": 51025885,
-   "ts": "2026-12-24T00:15:25Z",
-   "score": 886,
+   "story_id": 50991550,
+   "ts": "2026-12-25T00:10:13Z",
+   "score": 582,
    "rank": 2
   },
   {
-   "story_id": 51025885,
-   "ts": "2026-12-24T11:25:36Z",
-   "score": 1157,
+   "story_id": 51027595,
+   "ts": "2026-12-24T18:42:05Z",
+   "score": 64,
    "rank": 2
   },
   {
-   "story_id": 51025885,
-   "ts": "2026-12-24T18:42:05Z",
-   "score": 1275,
-   "rank": 11
-  },
-  {
-   "story_id": 51033885,
-   "ts": "2026-12-24T11:25:36Z",
-   "score": 392,
+   "story_id": 51027595,
+   "ts": "2026-12-25T00:10:13Z",
+   "score": 870,
    "rank": 1
   },
   {
-   "story_id": 51033885,
+   "story_id": 51036098,
    "ts": "2026-12-24T18:42:05Z",
-   "score": 641,
-   "rank": 27
-  },
-  {
-   "story_id": 51034783,
-   "ts": "2026-12-24T11:25:36Z",
-   "score": 60,
-   "rank": 3
-  },
-  {
-   "story_id": 51034783,
-   "ts": "2026-12-24T18:42:05Z",
-   "score": 246,
-   "rank": 37
-  },
-  {
-   "story_id": 51035653,
-   "ts": "2026-12-24T11:25:36Z",
-   "score": 22,
+   "score": 390,
    "rank": 4
   },
   {
-   "story_id": 51035653,
+   "story_id": 51036098,
+   "ts": "2026-12-25T00:10:13Z",
+   "score": 634,
+   "rank": 7
+  },
+  {
+   "story_id": 51036170,
    "ts": "2026-12-24T18:42:05Z",
-   "score": 164,
-   "rank": 14
+   "score": 864,
+   "rank": 7
+  },
+  {
+   "story_id": 51036170,
+   "ts": "2026-12-25T00:10:13Z",
+   "score": 1057,
+   "rank": 21
+  },
+  {
+   "story_id": 51039205,
+   "ts": "2026-12-24T18:42:05Z",
+   "score": 397,
+   "rank": 8
+  },
+  {
+   "story_id": 51039205,
+   "ts": "2026-12-25T00:10:13Z",
+   "score": 763,
+   "rank": 25
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
    "stories": 67,
-   "avg_score": 234.3,
+   "avg_score": 234.8,
    "median_score": 166.0
   },
   {
    "hour": 1,
    "stories": 49,
-   "avg_score": 252.0,
+   "avg_score": 252.4,
    "median_score": 195.0
   },
   {
@@ -448,55 +430,55 @@
   {
    "hour": 3,
    "stories": 60,
-   "avg_score": 192.6,
+   "avg_score": 194.2,
    "median_score": 142.5
   },
   {
    "hour": 4,
-   "stories": 44,
-   "avg_score": 214.3,
-   "median_score": 145.0
+   "stories": 45,
+   "avg_score": 210.4,
+   "median_score": 144.0
   },
   {
    "hour": 5,
    "stories": 50,
-   "avg_score": 189.4,
+   "avg_score": 190.1,
    "median_score": 147.5
   },
   {
    "hour": 6,
    "stories": 36,
-   "avg_score": 284.2,
+   "avg_score": 285.9,
    "median_score": 133.0
   },
   {
    "hour": 7,
-   "stories": 32,
-   "avg_score": 245.2,
-   "median_score": 151.5
+   "stories": 33,
+   "avg_score": 240.4,
+   "median_score": 150.0
   },
   {
    "hour": 8,
    "stories": 47,
-   "avg_score": 301.4,
+   "avg_score": 301.7,
    "median_score": 183.0
   },
   {
    "hour": 9,
    "stories": 41,
-   "avg_score": 230.6,
+   "avg_score": 231.1,
    "median_score": 145.0
   },
   {
    "hour": 10,
-   "stories": 61,
-   "avg_score": 253.7,
-   "median_score": 166.0
+   "stories": 62,
+   "avg_score": 252.3,
+   "median_score": 168.0
   },
   {
    "hour": 11,
    "stories": 65,
-   "avg_score": 286.3,
+   "avg_score": 293.9,
    "median_score": 142.0
   },
   {
@@ -508,20 +490,20 @@
   {
    "hour": 13,
    "stories": 122,
-   "avg_score": 203.7,
+   "avg_score": 203.8,
    "median_score": 121.5
   },
   {
    "hour": 14,
-   "stories": 168,
-   "avg_score": 225.3,
-   "median_score": 106.5
+   "stories": 169,
+   "avg_score": 227.6,
+   "median_score": 108.0
   },
   {
    "hour": 15,
-   "stories": 163,
-   "avg_score": 183.6,
-   "median_score": 97.0
+   "stories": 164,
+   "avg_score": 185.8,
+   "median_score": 96.5
   },
   {
    "hour": 16,
@@ -532,156 +514,156 @@
   {
    "hour": 17,
    "stories": 166,
-   "avg_score": 216.2,
-   "median_score": 97.5
+   "avg_score": 217.8,
+   "median_score": 98.0
   },
   {
    "hour": 18,
-   "stories": 155,
-   "avg_score": 280.4,
-   "median_score": 106.0
+   "stories": 156,
+   "avg_score": 279.6,
+   "median_score": 104.0
   },
   {
    "hour": 19,
-   "stories": 124,
-   "avg_score": 230.8,
-   "median_score": 99.0
+   "stories": 125,
+   "avg_score": 237.7,
+   "median_score": 103.0
   },
   {
    "hour": 20,
-   "stories": 93,
-   "avg_score": 205.4,
-   "median_score": 96.0
+   "stories": 95,
+   "avg_score": 208.7,
+   "median_score": 106.0
   },
   {
    "hour": 21,
-   "stories": 98,
-   "avg_score": 200.9,
-   "median_score": 100.5
+   "stories": 102,
+   "avg_score": 195.3,
+   "median_score": 96.5
   },
   {
    "hour": 22,
-   "stories": 71,
-   "avg_score": 176.8,
-   "median_score": 109.0
+   "stories": 73,
+   "avg_score": 172.7,
+   "median_score": 93.0
   },
   {
    "hour": 23,
    "stories": 50,
-   "avg_score": 359.6,
+   "avg_score": 362.6,
    "median_score": 197.5
   }
  ],
  "keywords": [
   {
-   "word": "model",
+   "word": "sans",
    "stories": 3,
-   "total_score": 1662
-  },
-  {
-   "word": "opus",
-   "stories": 2,
-   "total_score": 1718
+   "total_score": 310
   },
   {
    "word": "frontier",
    "stories": 2,
-   "total_score": 1505
-  },
-  {
-   "word": "software",
-   "stories": 2,
-   "total_score": 870
-  },
-  {
-   "word": "christmas",
-   "stories": 2,
-   "total_score": 618
-  },
-  {
-   "word": "rust",
-   "stories": 2,
-   "total_score": 559
-  },
-  {
-   "word": "meta",
-   "stories": 2,
-   "total_score": 409
-  },
-  {
-   "word": "arm",
-   "stories": 2,
-   "total_score": 275
-  },
-  {
-   "word": "engineering",
-   "stories": 2,
-   "total_score": 222
-  },
-  {
-   "word": "sans",
-   "stories": 2,
-   "total_score": 94
+   "total_score": 1759
   },
   {
    "word": "open",
    "stories": 2,
-   "total_score": 86
+   "total_score": 1452
+  },
+  {
+   "word": "model",
+   "stories": 2,
+   "total_score": 1272
+  },
+  {
+   "word": "huang",
+   "stories": 2,
+   "total_score": 1072
+  },
+  {
+   "word": "nvidia",
+   "stories": 2,
+   "total_score": 1072
+  },
+  {
+   "word": "arm",
+   "stories": 2,
+   "total_score": 437
   },
   {
    "word": "mexico",
    "stories": 2,
-   "total_score": 81
+   "total_score": 282
+  },
+  {
+   "word": "files",
+   "stories": 2,
+   "total_score": 144
+  },
+  {
+   "word": "browser",
+   "stories": 2,
+   "total_score": 50
   },
   {
    "word": "shellvetica",
    "stories": 1,
-   "total_score": 1275
+   "total_score": 1331
   },
   {
    "word": "company",
    "stories": 1,
-   "total_score": 864
-  },
-  {
-   "word": "huang",
-   "stories": 1,
-   "total_score": 864
+   "total_score": 1057
   },
   {
    "word": "jensen",
    "stories": 1,
-   "total_score": 864
-  },
-  {
-   "word": "nvidia",
-   "stories": 1,
-   "total_score": 864
+   "total_score": 1057
   },
   {
    "word": "says",
    "stories": 1,
-   "total_score": 864
+   "total_score": 1057
   },
   {
-   "word": "entering",
+   "word": "backers",
    "stories": 1,
-   "total_score": 863
+   "total_score": 870
   },
   {
-   "word": "singularity",
+   "word": "fight",
    "stories": 1,
-   "total_score": 863
+   "total_score": 870
+  },
+  {
+   "word": "organizing",
+   "stories": 1,
+   "total_score": 870
+  },
+  {
+   "word": "source",
+   "stories": 1,
+   "total_score": 870
+  },
+  {
+   "word": "washington",
+   "stories": 1,
+   "total_score": 870
+  },
+  {
+   "word": "christmas",
+   "stories": 1,
+   "total_score": 763
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 20
+   "stories": 16
   },
   {
    "bucket": "50-99",
-   "stories": 6
+   "stories": 12
   },
   {
    "bucket": "100-249",
@@ -689,18 +671,18 @@
   },
   {
    "bucket": "250-499",
-   "stories": 6
+   "stories": 2
   },
   {
    "bucket": "500+",
-   "stories": 5
+   "stories": 7
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 187,
-   "total_score": 40723
+   "stories": 189,
+   "total_score": 41237
   },
   {
    "domain": "twitter.com",
@@ -710,7 +692,7 @@
   {
    "domain": "nytimes.com",
    "stories": 20,
-   "total_score": 3403
+   "total_score": 3502
   },
   {
    "domain": "arxiv.org",
@@ -720,7 +702,7 @@
   {
    "domain": "reuters.com",
    "stories": 14,
-   "total_score": 3583
+   "total_score": 3827
   },
   {
    "domain": "youtube.com",
@@ -780,22 +762,22 @@
    "avg_score": 126.0
   },
   {
+   "author": "DeepLogin",
+   "stories": 17,
+   "total_score": 6156,
+   "avg_score": 362.0
+  },
+  {
    "author": "theanonymousone",
    "stories": 17,
-   "total_score": 4300,
-   "avg_score": 253.0
+   "total_score": 4493,
+   "avg_score": 264.0
   },
   {
    "author": "rbanffy",
    "stories": 17,
    "total_score": 1272,
    "avg_score": 75.0
-  },
-  {
-   "author": "DeepLogin",
-   "stories": 16,
-   "total_score": 6070,
-   "avg_score": 379.0
   },
   {
    "author": "bookofjoe",
@@ -1086,6 +1068,12 @@
    "stories": 50,
    "avg_score": 185.9,
    "rolling_7d_avg": 303.0
+  },
+  {
+   "day": "2026-12-25",
+   "stories": 50,
+   "avg_score": 203.3,
+   "rolling_7d_avg": 257.5
   }
  ]
 }
