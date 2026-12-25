@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-25T15:40:45.067749+00:00",
-  "duration_s": 0.66,
+  "finished_at": "2026-12-25T21:17:21.264545+00:00",
+  "duration_s": 0.34,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 12548,
+  "raw_bytes": 9513,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,371 +72,281 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-25T15:40:44+00:00",
+  "snapshot_ts": "2026-12-25T21:17:20+00:00",
   "oldest_story": "2026-12-21T14:59:51+00:00",
-  "newest_story": "2026-12-25T15:34:21+00:00",
-  "total_points": 15895,
-  "unique_authors": 48,
+  "newest_story": "2026-12-25T20:26:59+00:00",
+  "total_points": 10982,
+  "unique_authors": 44,
   "days_of_history": 47,
-  "stories_in_history": 2094,
-  "runs_observed": 109,
-  "parquet_bytes": 17174
+  "stories_in_history": 2108,
+  "runs_observed": 110,
+  "parquet_bytes": 16189
  },
  "top_stories": [
   {
-   "rank": 6,
+   "rank": 36,
    "title": "Open-source AI backers are organizing for a Washington fight",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "domain": "semafor.com",
    "author": "jorispeeters",
-   "score": 1794,
-   "comment_count": 630,
-   "age_hours": 44.4,
-   "points_per_hour": 40.4
+   "score": 1885,
+   "comment_count": 667,
+   "age_hours": 50.0,
+   "points_per_hour": 37.7
   },
   {
-   "rank": 22,
-   "title": "Tell HN: Merry Christmas",
-   "url": null,
-   "domain": null,
-   "author": "Bluestein",
-   "score": 1548,
-   "comment_count": 440,
-   "age_hours": 23.7,
-   "points_per_hour": 65.3
-  },
-  {
-   "rank": 27,
+   "rank": 40,
    "title": "Shellvetica",
    "url": "https://eieio.games/shellvetica/",
    "domain": "eieio.games",
    "author": "samwho",
-   "score": 1420,
+   "score": 1442,
    "comment_count": 168,
-   "age_hours": 46.4,
-   "points_per_hour": 30.6
+   "age_hours": 52.1,
+   "points_per_hour": 27.7
   },
   {
-   "rank": 9,
-   "title": "Getting Started with Open Models",
-   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-   "domain": "gist.github.com",
-   "author": "abalashov",
-   "score": 1295,
-   "comment_count": 172,
-   "age_hours": 96.7,
-   "points_per_hour": 13.4
-  },
-  {
-   "rank": 41,
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "domain": "vectorwire.ai",
-   "author": "theanonymousone",
-   "score": 1245,
-   "comment_count": 743,
-   "age_hours": 28.1,
-   "points_per_hour": 44.3
-  },
-  {
-   "rank": 12,
+   "rank": 30,
    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
    "domain": "twitter.com",
    "author": "pr337h4m",
-   "score": 1138,
+   "score": 1388,
+   "comment_count": 429,
+   "age_hours": 15.7,
+   "points_per_hour": 88.3
+  },
+  {
+   "rank": 43,
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "domain": "gist.github.com",
+   "author": "abalashov",
+   "score": 1370,
+   "comment_count": 186,
+   "age_hours": 102.3,
+   "points_per_hour": 13.4
+  },
+  {
+   "rank": 41,
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "domain": "twitter.com",
+   "author": "kyzo",
+   "score": 772,
    "comment_count": 350,
-   "age_hours": 10.1,
-   "points_per_hour": 112.7
+   "age_hours": 8.5,
+   "points_per_hour": 90.5
   },
   {
-   "rank": 24,
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "domain": "reuters.com",
-   "author": "jacquesm",
-   "score": 933,
-   "comment_count": 1118,
-   "age_hours": 28.3,
-   "points_per_hour": 33.0
+   "rank": 8,
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "domain": "grugbrain.dev",
+   "author": "tosh",
+   "score": 513,
+   "comment_count": 175,
+   "age_hours": 7.7,
+   "points_per_hour": 66.7
   },
   {
-   "rank": 14,
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "domain": "openwall.com",
-   "author": "amlweems",
-   "score": 646,
-   "comment_count": 247,
-   "age_hours": 19.9,
-   "points_per_hour": 32.5
+   "rank": 5,
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "domain": "discourse.nixos.org",
+   "author": "aendruk",
+   "score": 440,
+   "comment_count": 338,
+   "age_hours": 6.3,
+   "points_per_hour": 69.8
   },
   {
-   "rank": 25,
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "domain": "jeffgeerling.com",
-   "author": "trollied",
-   "score": 528,
-   "comment_count": 235,
-   "age_hours": 24.0,
-   "points_per_hour": 22.0
+   "rank": 1,
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "domain": "freenet.org",
+   "author": "theanonymousone",
+   "score": 342,
+   "comment_count": 105,
+   "age_hours": 3.3,
+   "points_per_hour": 105.0
   },
   {
-   "rank": 21,
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "url": "https://calif.io/research/airdrop",
-   "domain": "calif.io",
-   "author": "tech234a",
-   "score": 391,
-   "comment_count": 113,
-   "age_hours": 18.0,
-   "points_per_hour": 21.8
+   "rank": 37,
+   "title": "Anacron was backdoored, what now",
+   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "domain": "codon.org.uk",
+   "author": "todsacerdoti",
+   "score": 244,
+   "comment_count": 153,
+   "age_hours": 18.2,
+   "points_per_hour": 13.4
+  },
+  {
+   "rank": 29,
+   "title": "Coinbase Hack \u2013 $80M+ Stolen",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "domain": "crypto.news",
+   "author": "frostbyte64",
+   "score": 240,
+   "comment_count": 66,
+   "age_hours": 6.9,
+   "points_per_hour": 34.9
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 51048937,
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "domain": "twitter.com",
+   "rank": 41,
+   "rank_change": -36,
+   "score": 772,
+   "score_gain": 390,
+   "comment_gain": 223,
+   "hours_between": 5.61,
+   "points_per_hour": 69.5,
+   "gain_since_first_seen": 390,
+   "first_seen": "2026-12-25T15:40:44Z"
+  },
+  {
+   "story_id": 51050196,
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "domain": "discourse.nixos.org",
+   "rank": 5,
+   "rank_change": -3,
+   "score": 440,
+   "score_gain": 368,
+   "comment_gain": 334,
+   "hours_between": 5.61,
+   "points_per_hour": 65.6,
+   "gain_since_first_seen": 368,
+   "first_seen": "2026-12-25T15:40:44Z"
+  },
+  {
+   "story_id": 51049398,
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "domain": "grugbrain.dev",
+   "rank": 8,
+   "rank_change": -7,
+   "score": 513,
+   "score_gain": 268,
+   "comment_gain": 105,
+   "hours_between": 5.61,
+   "points_per_hour": 47.8,
+   "gain_since_first_seen": 268,
+   "first_seen": "2026-12-25T15:40:44Z"
+  },
   {
    "story_id": 51046440,
    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
    "domain": "twitter.com",
-   "rank": 12,
-   "rank_change": 17,
-   "score": 1138,
-   "score_gain": 1132,
-   "comment_gain": 350,
-   "hours_between": 9.8,
-   "points_per_hour": 115.5,
-   "gain_since_first_seen": 1132,
+   "rank": 30,
+   "rank_change": -18,
+   "score": 1388,
+   "score_gain": 250,
+   "comment_gain": 79,
+   "hours_between": 5.61,
+   "points_per_hour": 44.6,
+   "gain_since_first_seen": 1382,
    "first_seen": "2026-12-25T05:52:34Z"
+  },
+  {
+   "story_id": 51050528,
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": null,
+   "domain": null,
+   "rank": 9,
+   "rank_change": 9,
+   "score": 206,
+   "score_gain": 202,
+   "comment_gain": 141,
+   "hours_between": 5.61,
+   "points_per_hour": 36.0,
+   "gain_since_first_seen": 202,
+   "first_seen": "2026-12-25T15:40:44Z"
+  },
+  {
+   "story_id": 51049880,
+   "title": "Coinbase Hack \u2013 $80M+ Stolen",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "domain": "crypto.news",
+   "rank": 29,
+   "rank_change": -18,
+   "score": 240,
+   "score_gain": 190,
+   "comment_gain": 58,
+   "hours_between": 5.61,
+   "points_per_hour": 33.9,
+   "gain_since_first_seen": 190,
+   "first_seen": "2026-12-25T15:40:44Z"
+  },
+  {
+   "story_id": 51048999,
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "domain": "hol.org",
+   "rank": 38,
+   "rank_change": -31,
+   "score": 143,
+   "score_gain": 114,
+   "comment_gain": 38,
+   "hours_between": 5.61,
+   "points_per_hour": 20.3,
+   "gain_since_first_seen": 114,
+   "first_seen": "2026-12-25T15:40:44Z"
+  },
+  {
+   "story_id": 51048325,
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "domain": "japan.kfc.co.jp",
+   "rank": 35,
+   "rank_change": -31,
+   "score": 223,
+   "score_gain": 106,
+   "comment_gain": 97,
+   "hours_between": 5.61,
+   "points_per_hour": 18.9,
+   "gain_since_first_seen": 106,
+   "first_seen": "2026-12-25T15:40:44Z"
   },
   {
    "story_id": 51027595,
    "title": "Open-source AI backers are organizing for a Washington fight",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "domain": "semafor.com",
-   "rank": 6,
-   "rank_change": -5,
-   "score": 1794,
-   "score_gain": 487,
-   "comment_gain": 177,
-   "hours_between": 9.8,
-   "points_per_hour": 49.7,
-   "gain_since_first_seen": 1730,
-   "first_seen": "2026-12-24T18:42:05Z"
-  },
-  {
-   "story_id": 51039205,
-   "title": "Tell HN: Merry Christmas",
-   "url": null,
-   "domain": null,
-   "rank": 22,
-   "rank_change": -15,
-   "score": 1548,
-   "score_gain": 416,
-   "comment_gain": 82,
-   "hours_between": 9.8,
-   "points_per_hour": 42.4,
-   "gain_since_first_seen": 1151,
-   "first_seen": "2026-12-24T18:42:05Z"
-  },
-  {
-   "story_id": 50991550,
-   "title": "Getting Started with Open Models",
-   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-   "domain": "gist.github.com",
-   "rank": 9,
-   "rank_change": -6,
-   "score": 1295,
-   "score_gain": 405,
-   "comment_gain": 47,
-   "hours_between": 9.8,
-   "points_per_hour": 41.3,
-   "gain_since_first_seen": 1273,
-   "first_seen": "2026-12-24T18:42:05Z"
-  },
-  {
-   "story_id": 51041924,
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "domain": "openwall.com",
-   "rank": 14,
-   "rank_change": -10,
-   "score": 646,
-   "score_gain": 208,
-   "comment_gain": 130,
-   "hours_between": 9.8,
-   "points_per_hour": 21.2,
-   "gain_since_first_seen": 410,
-   "first_seen": "2026-12-25T00:10:13Z"
-  },
-  {
-   "story_id": 51036098,
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "domain": "reuters.com",
-   "rank": 24,
-   "rank_change": -15,
-   "score": 933,
-   "score_gain": 186,
-   "comment_gain": 63,
-   "hours_between": 9.8,
-   "points_per_hour": 19.0,
-   "gain_since_first_seen": 543,
-   "first_seen": "2026-12-24T18:42:05Z"
-  },
-  {
-   "story_id": 51043148,
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "url": "https://calif.io/research/airdrop",
-   "domain": "calif.io",
-   "rank": 21,
-   "rank_change": -15,
-   "score": 391,
-   "score_gain": 160,
-   "comment_gain": 44,
-   "hours_between": 9.8,
-   "points_per_hour": 16.3,
-   "gain_since_first_seen": 310,
-   "first_seen": "2026-12-25T00:10:13Z"
-  },
-  {
-   "story_id": 51045612,
-   "title": "What's New in Ruby 4.1",
-   "url": "https://nithinbekal.com/posts/ruby-4-1/",
-   "domain": "nithinbekal.com",
-   "rank": 15,
-   "rank_change": -13,
-   "score": 237,
-   "score_gain": 158,
-   "comment_gain": 74,
-   "hours_between": 9.8,
-   "points_per_hour": 16.1,
-   "gain_since_first_seen": 158,
-   "first_seen": "2026-12-25T05:52:34Z"
-  },
-  {
-   "story_id": 51046210,
-   "title": "Windows 3.1 source code from OS/2 leaked",
-   "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-   "domain": "archive.org",
-   "rank": 43,
-   "rank_change": -10,
-   "score": 136,
-   "score_gain": 126,
+   "rank": 36,
+   "rank_change": -30,
+   "score": 1885,
+   "score_gain": 91,
    "comment_gain": 37,
-   "hours_between": 9.8,
-   "points_per_hour": 12.9,
-   "gain_since_first_seen": 126,
-   "first_seen": "2026-12-25T05:52:34Z"
+   "hours_between": 5.61,
+   "points_per_hour": 16.2,
+   "gain_since_first_seen": 1821,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
-   "story_id": 51045551,
-   "title": "Zerotier Data Security Incident",
-   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-   "domain": "status.zerotier.com",
-   "rank": 26,
-   "rank_change": -21,
-   "score": 158,
-   "score_gain": 99,
+   "story_id": 51045657,
+   "title": "Anacron was backdoored, what now",
+   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "domain": "codon.org.uk",
+   "rank": 37,
+   "rank_change": -17,
+   "score": 244,
+   "score_gain": 83,
    "comment_gain": 38,
-   "hours_between": 9.8,
-   "points_per_hour": 10.1,
-   "gain_since_first_seen": 99,
-   "first_seen": "2026-12-25T05:52:34Z"
+   "hours_between": 5.61,
+   "points_per_hour": 14.8,
+   "gain_since_first_seen": 83,
+   "first_seen": "2026-12-25T15:40:44Z"
   }
  ],
  "score_trajectories": [
-  {
-   "story_id": 50991550,
-   "ts": "2026-12-24T18:42:05Z",
-   "score": 22,
-   "rank": 5
-  },
-  {
-   "story_id": 50991550,
-   "ts": "2026-12-25T00:10:13Z",
-   "score": 582,
-   "rank": 2
-  },
-  {
-   "story_id": 50991550,
-   "ts": "2026-12-25T05:52:34Z",
-   "score": 890,
-   "rank": 3
-  },
-  {
-   "story_id": 50991550,
-   "ts": "2026-12-25T15:40:44Z",
-   "score": 1295,
-   "rank": 9
-  },
-  {
-   "story_id": 51027595,
-   "ts": "2026-12-24T18:42:05Z",
-   "score": 64,
-   "rank": 2
-  },
-  {
-   "story_id": 51027595,
-   "ts": "2026-12-25T00:10:13Z",
-   "score": 870,
-   "rank": 1
-  },
-  {
-   "story_id": 51027595,
-   "ts": "2026-12-25T05:52:34Z",
-   "score": 1307,
-   "rank": 1
-  },
-  {
-   "story_id": 51027595,
-   "ts": "2026-12-25T15:40:44Z",
-   "score": 1794,
-   "rank": 6
-  },
-  {
-   "story_id": 51039205,
-   "ts": "2026-12-24T18:42:05Z",
-   "score": 397,
-   "rank": 8
-  },
-  {
-   "story_id": 51039205,
-   "ts": "2026-12-25T00:10:13Z",
-   "score": 763,
-   "rank": 25
-  },
-  {
-   "story_id": 51039205,
-   "ts": "2026-12-25T05:52:34Z",
-   "score": 1132,
-   "rank": 7
-  },
-  {
-   "story_id": 51039205,
-   "ts": "2026-12-25T15:40:44Z",
-   "score": 1548,
-   "rank": 22
-  },
-  {
-   "story_id": 51041924,
-   "ts": "2026-12-25T00:10:13Z",
-   "score": 236,
-   "rank": 3
-  },
-  {
-   "story_id": 51041924,
-   "ts": "2026-12-25T05:52:34Z",
-   "score": 438,
-   "rank": 4
-  },
-  {
-   "story_id": 51041924,
-   "ts": "2026-12-25T15:40:44Z",
-   "score": 646,
-   "rank": 14
-  },
   {
    "story_id": 51046440,
    "ts": "2026-12-25T05:52:34Z",
@@ -448,6 +358,60 @@
    "ts": "2026-12-25T15:40:44Z",
    "score": 1138,
    "rank": 12
+  },
+  {
+   "story_id": 51046440,
+   "ts": "2026-12-25T21:17:20Z",
+   "score": 1388,
+   "rank": 30
+  },
+  {
+   "story_id": 51048937,
+   "ts": "2026-12-25T15:40:44Z",
+   "score": 382,
+   "rank": 5
+  },
+  {
+   "story_id": 51048937,
+   "ts": "2026-12-25T21:17:20Z",
+   "score": 772,
+   "rank": 41
+  },
+  {
+   "story_id": 51049398,
+   "ts": "2026-12-25T15:40:44Z",
+   "score": 245,
+   "rank": 1
+  },
+  {
+   "story_id": 51049398,
+   "ts": "2026-12-25T21:17:20Z",
+   "score": 513,
+   "rank": 8
+  },
+  {
+   "story_id": 51050196,
+   "ts": "2026-12-25T15:40:44Z",
+   "score": 72,
+   "rank": 2
+  },
+  {
+   "story_id": 51050196,
+   "ts": "2026-12-25T21:17:20Z",
+   "score": 440,
+   "rank": 5
+  },
+  {
+   "story_id": 51050528,
+   "ts": "2026-12-25T15:40:44Z",
+   "score": 4,
+   "rank": 18
+  },
+  {
+   "story_id": 51050528,
+   "ts": "2026-12-25T21:17:20Z",
+   "score": 206,
+   "rank": 9
   }
  ],
  "score_by_hour": [
@@ -465,32 +429,32 @@
   },
   {
    "hour": 2,
-   "stories": 50,
-   "avg_score": 270.4,
-   "median_score": 172.0
+   "stories": 49,
+   "avg_score": 271.7,
+   "median_score": 183.0
   },
   {
    "hour": 3,
    "stories": 61,
-   "avg_score": 195.4,
-   "median_score": 151.0
+   "avg_score": 193.4,
+   "median_score": 144.0
   },
   {
    "hour": 4,
    "stories": 45,
-   "avg_score": 212.5,
+   "avg_score": 210.0,
    "median_score": 144.0
   },
   {
    "hour": 5,
    "stories": 52,
-   "avg_score": 205.8,
+   "avg_score": 211.0,
    "median_score": 147.5
   },
   {
    "hour": 6,
    "stories": 37,
-   "avg_score": 278.2,
+   "avg_score": 278.5,
    "median_score": 127.0
   },
   {
@@ -507,81 +471,81 @@
   },
   {
    "hour": 9,
-   "stories": 41,
-   "avg_score": 230.6,
-   "median_score": 145.0
+   "stories": 42,
+   "avg_score": 226.4,
+   "median_score": 142.0
   },
   {
    "hour": 10,
    "stories": 62,
-   "avg_score": 254.3,
-   "median_score": 168.0
+   "avg_score": 249.8,
+   "median_score": 165.0
   },
   {
    "hour": 11,
-   "stories": 69,
-   "avg_score": 288.1,
-   "median_score": 137.0
+   "stories": 66,
+   "avg_score": 285.4,
+   "median_score": 143.0
   },
   {
    "hour": 12,
    "stories": 112,
-   "avg_score": 250.6,
-   "median_score": 90.5
+   "avg_score": 255.5,
+   "median_score": 92.0
   },
   {
    "hour": 13,
    "stories": 124,
-   "avg_score": 203.4,
-   "median_score": 122.0
+   "avg_score": 204.7,
+   "median_score": 121.5
   },
   {
    "hour": 14,
-   "stories": 176,
-   "avg_score": 224.3,
-   "median_score": 103.5
+   "stories": 173,
+   "avg_score": 231.5,
+   "median_score": 108.0
   },
   {
    "hour": 15,
-   "stories": 164,
-   "avg_score": 191.3,
-   "median_score": 96.5
+   "stories": 166,
+   "avg_score": 183.3,
+   "median_score": 98.0
   },
   {
    "hour": 16,
-   "stories": 144,
-   "avg_score": 205.5,
+   "stories": 147,
+   "avg_score": 202.4,
    "median_score": 76.0
   },
   {
    "hour": 17,
-   "stories": 166,
-   "avg_score": 219.3,
-   "median_score": 100.5
+   "stories": 172,
+   "avg_score": 210.3,
+   "median_score": 93.0
   },
   {
    "hour": 18,
-   "stories": 156,
-   "avg_score": 279.5,
-   "median_score": 106.0
+   "stories": 161,
+   "avg_score": 272.9,
+   "median_score": 102.0
   },
   {
    "hour": 19,
-   "stories": 125,
-   "avg_score": 248.7,
-   "median_score": 103.0
+   "stories": 129,
+   "avg_score": 237.8,
+   "median_score": 94.0
   },
   {
    "hour": 20,
-   "stories": 94,
-   "avg_score": 209.3,
-   "median_score": 107.5
+   "stories": 95,
+   "avg_score": 201.6,
+   "median_score": 93.0
   },
   {
    "hour": 21,
-   "stories": 99,
-   "avg_score": 202.8,
-   "median_score": 103.0
+   "stories": 98,
+   "avg_score": 200.9,
+   "median_score": 100.5
   },
   {
    "hour": 22,
@@ -592,149 +556,149 @@
   {
    "hour": 23,
    "stories": 50,
-   "avg_score": 365.4,
-   "median_score": 205.0
+   "avg_score": 359.6,
+   "median_score": 197.5
   }
  ],
  "keywords": [
   {
+   "word": "data",
+   "stories": 4,
+   "total_score": 1680
+  },
+  {
+   "word": "christmas",
+   "stories": 4,
+   "total_score": 179
+  },
+  {
    "word": "open",
    "stories": 3,
-   "total_score": 3147
+   "total_score": 3287
   },
   {
-   "word": "source",
+   "word": "opus",
    "stories": 3,
-   "total_score": 1988
-  },
-  {
-   "word": "ruby",
-   "stories": 3,
-   "total_score": 390
+   "total_score": 2234
   },
   {
    "word": "full",
    "stories": 2,
-   "total_score": 1529
+   "total_score": 1404
   },
   {
-   "word": "opus",
+   "word": "models",
    "stories": 2,
-   "total_score": 1520
-  },
-  {
-   "word": "model",
-   "stories": 2,
-   "total_score": 1488
-  },
-  {
-   "word": "data",
-   "stories": 2,
-   "total_score": 1296
-  },
-  {
-   "word": "glasses",
-   "stories": 2,
-   "total_score": 946
-  },
-  {
-   "word": "anacron",
-   "stories": 2,
-   "total_score": 807
-  },
-  {
-   "word": "backdoor",
-   "stories": 2,
-   "total_score": 718
-  },
-  {
-   "word": "mexico",
-   "stories": 2,
-   "total_score": 479
-  },
-  {
-   "word": "sans",
-   "stories": 2,
-   "total_score": 409
-  },
-  {
-   "word": "app",
-   "stories": 2,
-   "total_score": 269
+   "total_score": 1402
   },
   {
    "word": "brained",
    "stories": 2,
-   "total_score": 250
+   "total_score": 577
   },
   {
    "word": "developer",
    "stories": 2,
-   "total_score": 250
+   "total_score": 577
   },
   {
    "word": "grug",
    "stories": 2,
-   "total_score": 250
+   "total_score": 577
   },
   {
-   "word": "files",
+   "word": "anthropic",
    "stories": 2,
-   "total_score": 246
+   "total_score": 280
+  },
+  {
+   "word": "confirms",
+   "stories": 2,
+   "total_score": 217
+  },
+  {
+   "word": "linux",
+   "stories": 2,
+   "total_score": 80
+  },
+  {
+   "word": "flash",
+   "stories": 2,
+   "total_score": 58
+  },
+  {
+   "word": "mcp",
+   "stories": 2,
+   "total_score": 57
+  },
+  {
+   "word": "language",
+   "stories": 2,
+   "total_score": 55
+  },
+  {
+   "word": "have",
+   "stories": 2,
+   "total_score": 18
   },
   {
    "word": "backers",
    "stories": 1,
-   "total_score": 1794
+   "total_score": 1885
   },
   {
    "word": "fight",
    "stories": 1,
-   "total_score": 1794
+   "total_score": 1885
   },
   {
    "word": "organizing",
    "stories": 1,
-   "total_score": 1794
+   "total_score": 1885
+  },
+  {
+   "word": "source",
+   "stories": 1,
+   "total_score": 1885
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 13
+   "stories": 24
   },
   {
    "bucket": "50-99",
-   "stories": 5
+   "stories": 9
   },
   {
    "bucket": "100-249",
-   "stories": 17
+   "stories": 9
   },
   {
    "bucket": "250-499",
-   "stories": 6
+   "stories": 2
   },
   {
    "bucket": "500+",
-   "stories": 9
+   "stories": 6
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 188,
-   "total_score": 40744
+   "stories": 194,
+   "total_score": 40978
   },
   {
    "domain": "twitter.com",
-   "stories": 35,
-   "total_score": 12973
+   "stories": 36,
+   "total_score": 13687
   },
   {
    "domain": "nytimes.com",
    "stories": 20,
-   "total_score": 3581
+   "total_score": 3403
   },
   {
    "domain": "arxiv.org",
@@ -742,14 +706,14 @@
    "total_score": 2306
   },
   {
-   "domain": "reuters.com",
-   "stories": 14,
-   "total_score": 4126
+   "domain": "youtube.com",
+   "stories": 15,
+   "total_score": 2683
   },
   {
-   "domain": "youtube.com",
+   "domain": "reuters.com",
    "stories": 14,
-   "total_score": 2676
+   "total_score": 3583
   },
   {
    "domain": "openai.com",
@@ -764,7 +728,7 @@
   {
    "domain": "science.org",
    "stories": 11,
-   "total_score": 2675
+   "total_score": 2717
   },
   {
    "domain": "apnews.com",
@@ -780,6 +744,12 @@
    "avg_score": 196.0
   },
   {
+   "author": "theanonymousone",
+   "stories": 19,
+   "total_score": 4657,
+   "avg_score": 245.0
+  },
+  {
    "author": "zdw",
    "stories": 18,
    "total_score": 5215,
@@ -790,6 +760,12 @@
    "stories": 18,
    "total_score": 4763,
    "avg_score": 265.0
+  },
+  {
+   "author": "tosh",
+   "stories": 18,
+   "total_score": 3032,
+   "avg_score": 168.0
   },
   {
    "author": "gmays",
@@ -804,16 +780,10 @@
    "avg_score": 126.0
   },
   {
-   "author": "theanonymousone",
+   "author": "todsacerdoti",
    "stories": 17,
-   "total_score": 4681,
-   "avg_score": 275.0
-  },
-  {
-   "author": "tosh",
-   "stories": 17,
-   "total_score": 2705,
-   "avg_score": 159.0
+   "total_score": 3631,
+   "avg_score": 214.0
   },
   {
    "author": "rbanffy",
@@ -826,12 +796,6 @@
    "stories": 16,
    "total_score": 6070,
    "avg_score": 379.0
-  },
-  {
-   "author": "todsacerdoti",
-   "stories": 16,
-   "total_score": 3525,
-   "avg_score": 220.0
   }
  ],
  "daily_trend": [
@@ -1114,8 +1078,8 @@
   {
    "day": "2026-12-25",
    "stories": 50,
-   "avg_score": 317.9,
-   "rolling_7d_avg": 273.8
+   "avg_score": 219.6,
+   "rolling_7d_avg": 259.8
   }
  ]
 }
