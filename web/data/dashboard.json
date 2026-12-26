@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-26T20:06:09.006194+00:00",
-  "duration_s": 0.51,
+  "finished_at": "2026-12-26T23:38:26.394562+00:00",
+  "duration_s": 0.45,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 13263,
+  "raw_bytes": 13751,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,104 +72,49 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-26T20:06:08+00:00",
-  "oldest_story": "2026-12-23T17:13:48+00:00",
-  "newest_story": "2026-12-26T19:49:28+00:00",
-  "total_points": 14754,
+  "snapshot_ts": "2026-12-26T23:38:25+00:00",
+  "oldest_story": "2026-12-23T16:02:12+00:00",
+  "newest_story": "2026-12-26T23:19:56+00:00",
+  "total_points": 9621,
   "unique_authors": 46,
   "days_of_history": 48,
-  "stories_in_history": 2146,
-  "runs_observed": 113,
-  "parquet_bytes": 15992
+  "stories_in_history": 2156,
+  "runs_observed": 114,
+  "parquet_bytes": 18859
  },
  "top_stories": [
   {
-   "rank": 49,
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "domain": "semafor.com",
-   "author": "jorispeeters",
-   "score": 1994,
-   "comment_count": 720,
-   "age_hours": 72.8,
-   "points_per_hour": 27.4
-  },
-  {
-   "rank": 30,
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "domain": "twitter.com",
-   "author": "pr337h4m",
-   "score": 1490,
-   "comment_count": 476,
-   "age_hours": 38.5,
-   "points_per_hour": 38.7
-  },
-  {
-   "rank": 48,
-   "title": "Shellvetica",
-   "url": "https://eieio.games/shellvetica/",
-   "domain": "eieio.games",
-   "author": "samwho",
-   "score": 1477,
-   "comment_count": 168,
-   "age_hours": 74.9,
-   "points_per_hour": 19.7
-  },
-  {
-   "rank": 21,
+   "rank": 41,
    "title": "Freenet 1.0",
    "url": "https://freenet.org/about/news/freenet-1-0/",
    "domain": "freenet.org",
    "author": "theanonymousone",
-   "score": 1352,
-   "comment_count": 515,
-   "age_hours": 26.1,
-   "points_per_hour": 51.9
+   "score": 1374,
+   "comment_count": 541,
+   "age_hours": 29.6,
+   "points_per_hour": 46.4
   },
   {
-   "rank": 27,
-   "title": "End of an Era",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "domain": "highcaffeinecontent.com",
-   "author": "czottmann",
-   "score": 889,
-   "comment_count": 741,
-   "age_hours": 22.6,
-   "points_per_hour": 39.3
-  },
-  {
-   "rank": 3,
+   "rank": 5,
    "title": "Tell HN: Everyone is building something and no one is using anything",
    "url": null,
    "domain": null,
    "author": "thelamer",
-   "score": 801,
-   "comment_count": 575,
-   "age_hours": 4.9,
-   "points_per_hour": 162.7
+   "score": 1167,
+   "comment_count": 856,
+   "age_hours": 8.5,
+   "points_per_hour": 137.9
   },
   {
-   "rank": 43,
-   "title": "The Grug Brained Developer (2022)",
-   "url": "https://grugbrain.dev/",
-   "domain": "grugbrain.dev",
-   "author": "tosh",
-   "score": 728,
-   "comment_count": 223,
-   "age_hours": 30.5,
-   "points_per_hour": 23.9
-  },
-  {
-   "rank": 28,
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "url": null,
-   "domain": null,
-   "author": "floweronthehill",
-   "score": 588,
-   "comment_count": 863,
-   "age_hours": 24.2,
-   "points_per_hour": 24.3
+   "rank": 47,
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "domain": "highcaffeinecontent.com",
+   "author": "czottmann",
+   "score": 945,
+   "comment_count": 787,
+   "age_hours": 26.1,
+   "points_per_hour": 36.1
   },
   {
    "rank": 1,
@@ -177,273 +122,298 @@
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "domain": "epoch.ai",
    "author": "ksec",
-   "score": 459,
-   "comment_count": 179,
-   "age_hours": 3.8,
-   "points_per_hour": 121.4
+   "score": 691,
+   "comment_count": 291,
+   "age_hours": 7.3,
+   "points_per_hour": 94.4
   },
   {
-   "rank": 38,
-   "title": "Inference Cooperative",
-   "url": "https://docs.inference.coop/",
-   "domain": "docs.inference.coop",
-   "author": "ntnsndr",
-   "score": 421,
-   "comment_count": 143,
-   "age_hours": 28.3,
-   "points_per_hour": 14.9
+   "rank": 48,
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": null,
+   "domain": null,
+   "author": "floweronthehill",
+   "score": 606,
+   "comment_count": 888,
+   "age_hours": 27.8,
+   "points_per_hour": 21.8
+  },
+  {
+   "rank": 33,
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "domain": "reddit.com",
+   "author": "Betelbuddy",
+   "score": 500,
+   "comment_count": 238,
+   "age_hours": 8.1,
+   "points_per_hour": 61.8
+  },
+  {
+   "rank": 13,
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev/#",
+   "domain": "namios.dev",
+   "author": "kunnbb",
+   "score": 304,
+   "comment_count": 154,
+   "age_hours": 10.5,
+   "points_per_hour": 28.9
+  },
+  {
+   "rank": 37,
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": null,
+   "domain": null,
+   "author": "pacarvalho",
+   "score": 262,
+   "comment_count": 255,
+   "age_hours": 6.9,
+   "points_per_hour": 37.8
+  },
+  {
+   "rank": 11,
+   "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "domain": "aaronfeller.substack.com",
+   "author": "JohnHammersley",
+   "score": 229,
+   "comment_count": 257,
+   "age_hours": 8.8,
+   "points_per_hour": 26.1
+  },
+  {
+   "rank": 4,
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "domain": "michiganmedicine.org",
+   "author": "geox",
+   "score": 224,
+   "comment_count": 52,
+   "age_hours": 23.1,
+   "points_per_hour": 9.7
   }
  ],
  "rising_stories": [
   {
-   "story_id": 51054158,
-   "title": "End of an Era",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "domain": "highcaffeinecontent.com",
-   "rank": 27,
-   "rank_change": -20,
-   "score": 889,
-   "score_gain": 209,
-   "comment_gain": 154,
-   "hours_between": 5.23,
-   "points_per_hour": 40.0,
-   "gain_since_first_seen": 706,
-   "first_seen": "2026-12-26T05:45:18Z"
-  },
-  {
-   "story_id": 51060641,
-   "title": "Simpler, Faster, Alternative to Nix",
-   "url": "https://namios.dev/#",
-   "domain": "namios.dev",
-   "rank": 9,
-   "rank_change": -8,
-   "score": 262,
-   "score_gain": 156,
-   "comment_gain": 84,
-   "hours_between": 5.23,
-   "points_per_hour": 29.8,
-   "gain_since_first_seen": 156,
-   "first_seen": "2026-12-26T14:52:30Z"
-  },
-  {
-   "story_id": 51061126,
-   "title": "Ask HN: Why are phone networks not compromised yet?",
+   "story_id": 51061881,
+   "title": "Tell HN: Everyone is building something and no one is using anything",
    "url": null,
    "domain": null,
-   "rank": 31,
-   "rank_change": -26,
-   "score": 132,
-   "score_gain": 111,
-   "comment_gain": 102,
-   "hours_between": 5.23,
-   "points_per_hour": 21.2,
-   "gain_since_first_seen": 111,
-   "first_seen": "2026-12-26T14:52:30Z"
+   "rank": 5,
+   "rank_change": -2,
+   "score": 1167,
+   "score_gain": 366,
+   "comment_gain": 281,
+   "hours_between": 3.54,
+   "points_per_hour": 103.4,
+   "gain_since_first_seen": 366,
+   "first_seen": "2026-12-26T20:06:08Z"
   },
   {
-   "story_id": 51052051,
-   "title": "Freenet 1.0",
-   "url": "https://freenet.org/about/news/freenet-1-0/",
-   "domain": "freenet.org",
-   "rank": 21,
-   "rank_change": -17,
-   "score": 1352,
-   "score_gain": 73,
-   "comment_gain": 58,
-   "hours_between": 5.23,
-   "points_per_hour": 14.0,
-   "gain_since_first_seen": 1010,
-   "first_seen": "2026-12-25T21:17:20Z"
+   "story_id": 51062875,
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "domain": "epoch.ai",
+   "rank": 1,
+   "rank_change": 0,
+   "score": 691,
+   "score_gain": 232,
+   "comment_gain": 112,
+   "hours_between": 3.54,
+   "points_per_hour": 65.6,
+   "gain_since_first_seen": 232,
+   "first_seen": "2026-12-26T20:06:08Z"
   },
   {
-   "story_id": 51053147,
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "story_id": 51062162,
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "domain": "reddit.com",
+   "rank": 33,
+   "rank_change": -15,
+   "score": 500,
+   "score_gain": 127,
+   "comment_gain": 76,
+   "hours_between": 3.54,
+   "points_per_hour": 35.9,
+   "gain_since_first_seen": 127,
+   "first_seen": "2026-12-26T20:06:08Z"
+  },
+  {
+   "story_id": 51061657,
+   "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "domain": "aaronfeller.substack.com",
+   "rank": 11,
+   "rank_change": -4,
+   "score": 229,
+   "score_gain": 112,
+   "comment_gain": 115,
+   "hours_between": 3.54,
+   "points_per_hour": 31.7,
+   "gain_since_first_seen": 112,
+   "first_seen": "2026-12-26T20:06:08Z"
+  },
+  {
+   "story_id": 51063238,
+   "title": "Ask HN: What is with the whole stop reading code posts?",
    "url": null,
    "domain": null,
-   "rank": 28,
-   "rank_change": -22,
-   "score": 588,
-   "score_gain": 73,
-   "comment_gain": 104,
-   "hours_between": 5.23,
-   "points_per_hour": 14.0,
-   "gain_since_first_seen": 575,
-   "first_seen": "2026-12-25T21:17:20Z"
-  },
-  {
-   "story_id": 51059526,
-   "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "domain": "github.com",
-   "rank": 23,
-   "rank_change": -21,
-   "score": 197,
-   "score_gain": 64,
-   "comment_gain": 27,
-   "hours_between": 5.23,
-   "points_per_hour": 12.2,
-   "gain_since_first_seen": 64,
-   "first_seen": "2026-12-26T14:52:30Z"
-  },
-  {
-   "story_id": 51046184,
-   "title": "A proposal for a new KDE design system",
-   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-   "domain": "thelibre.news",
-   "rank": 42,
-   "rank_change": -26,
-   "score": 352,
-   "score_gain": 51,
-   "comment_gain": 29,
-   "hours_between": 5.23,
-   "points_per_hour": 9.8,
-   "gain_since_first_seen": 330,
-   "first_seen": "2026-12-25T21:17:20Z"
-  },
-  {
-   "story_id": 51058181,
-   "title": "Happy Eyeballs v3 in Firefox",
-   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-   "domain": "datatracker.ietf.org",
-   "rank": 34,
-   "rank_change": -26,
-   "score": 154,
-   "score_gain": 39,
-   "comment_gain": 24,
-   "hours_between": 5.23,
-   "points_per_hour": 7.5,
-   "gain_since_first_seen": 39,
-   "first_seen": "2026-12-26T14:52:30Z"
-  },
-  {
-   "story_id": 51058956,
-   "title": "Glibc cbrt is not monotonic",
-   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-   "domain": "nick-black.com",
    "rank": 37,
-   "rank_change": -26,
-   "score": 74,
-   "score_gain": 32,
-   "comment_gain": 15,
-   "hours_between": 5.23,
-   "points_per_hour": 6.1,
-   "gain_since_first_seen": 32,
-   "first_seen": "2026-12-26T14:52:30Z"
+   "rank_change": -11,
+   "score": 262,
+   "score_gain": 104,
+   "comment_gain": 96,
+   "hours_between": 3.54,
+   "points_per_hour": 29.4,
+   "gain_since_first_seen": 104,
+   "first_seen": "2026-12-26T20:06:08Z"
   },
   {
-   "story_id": 51047663,
-   "title": "C-Portify: USB-B to USB-C conversion kit",
-   "url": "https://github.com/1c3d1v3r/C-Portify",
+   "story_id": 51055663,
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "domain": "michiganmedicine.org",
+   "rank": 4,
+   "rank_change": -2,
+   "score": 224,
+   "score_gain": 100,
+   "comment_gain": 39,
+   "hours_between": 3.54,
+   "points_per_hour": 28.3,
+   "gain_since_first_seen": 100,
+   "first_seen": "2026-12-26T20:06:08Z"
+  },
+  {
+   "story_id": 51053815,
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "url": "https://roughlyhere.com/",
+   "domain": "roughlyhere.com",
+   "rank": 12,
+   "rank_change": -4,
+   "score": 184,
+   "score_gain": 96,
+   "comment_gain": 41,
+   "hours_between": 3.54,
+   "points_per_hour": 27.1,
+   "gain_since_first_seen": 96,
+   "first_seen": "2026-12-26T20:06:08Z"
+  },
+  {
+   "story_id": 51063812,
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": null,
+   "domain": null,
+   "rank": 42,
+   "rank_change": -27,
+   "score": 158,
+   "score_gain": 96,
+   "comment_gain": 140,
+   "hours_between": 3.54,
+   "points_per_hour": 27.1,
+   "gain_since_first_seen": 96,
+   "first_seen": "2026-12-26T20:06:08Z"
+  },
+  {
+   "story_id": 51052680,
+   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+   "url": "https://github.com/bazelbuild/bazel/issues/32824",
    "domain": "github.com",
-   "rank": 44,
-   "rank_change": -21,
-   "score": 276,
-   "score_gain": 29,
-   "comment_gain": 7,
-   "hours_between": 5.23,
-   "points_per_hour": 5.5,
-   "gain_since_first_seen": 221,
-   "first_seen": "2026-12-25T21:17:20Z"
+   "rank": 14,
+   "rank_change": -2,
+   "score": 107,
+   "score_gain": 67,
+   "comment_gain": 15,
+   "hours_between": 3.54,
+   "points_per_hour": 18.9,
+   "gain_since_first_seen": 67,
+   "first_seen": "2026-12-26T20:06:08Z"
+  },
+  {
+   "story_id": 51032454,
+   "title": "We Built the Saturn V",
+   "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+   "domain": "smithsonianmag.com",
+   "rank": 10,
+   "rank_change": -4,
+   "score": 93,
+   "score_gain": 65,
+   "comment_gain": 19,
+   "hours_between": 3.54,
+   "points_per_hour": 18.4,
+   "gain_since_first_seen": 65,
+   "first_seen": "2026-12-26T20:06:08Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 51052051,
-   "ts": "2026-12-25T21:17:20Z",
-   "score": 342,
-   "rank": 1
-  },
-  {
-   "story_id": 51052051,
-   "ts": "2026-12-26T05:45:18Z",
-   "score": 902,
-   "rank": 1
-  },
-  {
-   "story_id": 51052051,
-   "ts": "2026-12-26T14:52:30Z",
-   "score": 1279,
-   "rank": 4
-  },
-  {
-   "story_id": 51052051,
+   "story_id": 51061657,
    "ts": "2026-12-26T20:06:08Z",
-   "score": 1352,
-   "rank": 21
-  },
-  {
-   "story_id": 51053147,
-   "ts": "2026-12-25T21:17:20Z",
-   "score": 13,
-   "rank": 6
-  },
-  {
-   "story_id": 51053147,
-   "ts": "2026-12-26T05:45:18Z",
-   "score": 282,
-   "rank": 2
-  },
-  {
-   "story_id": 51053147,
-   "ts": "2026-12-26T14:52:30Z",
-   "score": 515,
-   "rank": 6
-  },
-  {
-   "story_id": 51053147,
-   "ts": "2026-12-26T20:06:08Z",
-   "score": 588,
-   "rank": 28
-  },
-  {
-   "story_id": 51054158,
-   "ts": "2026-12-26T05:45:18Z",
-   "score": 183,
-   "rank": 4
-  },
-  {
-   "story_id": 51054158,
-   "ts": "2026-12-26T14:52:30Z",
-   "score": 680,
+   "score": 117,
    "rank": 7
   },
   {
-   "story_id": 51054158,
+   "story_id": 51061657,
+   "ts": "2026-12-26T23:38:25Z",
+   "score": 229,
+   "rank": 11
+  },
+  {
+   "story_id": 51061881,
    "ts": "2026-12-26T20:06:08Z",
-   "score": 889,
-   "rank": 27
+   "score": 801,
+   "rank": 3
   },
   {
-   "story_id": 51060641,
-   "ts": "2026-12-26T14:52:30Z",
-   "score": 106,
-   "rank": 1
-  },
-  {
-   "story_id": 51060641,
-   "ts": "2026-12-26T20:06:08Z",
-   "score": 262,
-   "rank": 9
-  },
-  {
-   "story_id": 51061126,
-   "ts": "2026-12-26T14:52:30Z",
-   "score": 21,
+   "story_id": 51061881,
+   "ts": "2026-12-26T23:38:25Z",
+   "score": 1167,
    "rank": 5
   },
   {
-   "story_id": 51061126,
+   "story_id": 51062162,
    "ts": "2026-12-26T20:06:08Z",
-   "score": 132,
-   "rank": 31
+   "score": 373,
+   "rank": 18
+  },
+  {
+   "story_id": 51062162,
+   "ts": "2026-12-26T23:38:25Z",
+   "score": 500,
+   "rank": 33
+  },
+  {
+   "story_id": 51062875,
+   "ts": "2026-12-26T20:06:08Z",
+   "score": 459,
+   "rank": 1
+  },
+  {
+   "story_id": 51062875,
+   "ts": "2026-12-26T23:38:25Z",
+   "score": 691,
+   "rank": 1
+  },
+  {
+   "story_id": 51063238,
+   "ts": "2026-12-26T20:06:08Z",
+   "score": 158,
+   "rank": 26
+  },
+  {
+   "story_id": 51063238,
+   "ts": "2026-12-26T23:38:25Z",
+   "score": 262,
+   "rank": 37
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
    "stories": 69,
-   "avg_score": 231.2,
-   "median_score": 152.0
+   "avg_score": 232.6,
+   "median_score": 166.0
   },
   {
    "hour": 1,
@@ -454,7 +424,7 @@
   {
    "hour": 2,
    "stories": 50,
-   "avg_score": 266.8,
+   "avg_score": 268.1,
    "median_score": 172.0
   },
   {
@@ -465,21 +435,21 @@
   },
   {
    "hour": 4,
-   "stories": 45,
-   "avg_score": 217.3,
-   "median_score": 146.0
+   "stories": 46,
+   "avg_score": 205.5,
+   "median_score": 143.5
   },
   {
    "hour": 5,
    "stories": 52,
-   "avg_score": 212.9,
+   "avg_score": 211.0,
    "median_score": 147.5
   },
   {
    "hour": 6,
    "stories": 40,
-   "avg_score": 267.2,
-   "median_score": 133.0
+   "avg_score": 269.5,
+   "median_score": 140.0
   },
   {
    "hour": 7,
@@ -490,25 +460,25 @@
   {
    "hour": 8,
    "stories": 49,
-   "avg_score": 291.5,
+   "avg_score": 292.3,
    "median_score": 177.0
   },
   {
    "hour": 9,
    "stories": 42,
-   "avg_score": 231.7,
-   "median_score": 153.5
+   "avg_score": 226.4,
+   "median_score": 142.0
   },
   {
    "hour": 10,
    "stories": 64,
-   "avg_score": 245.6,
+   "avg_score": 246.6,
    "median_score": 165.0
   },
   {
    "hour": 11,
    "stories": 67,
-   "avg_score": 282.3,
+   "avg_score": 282.9,
    "median_score": 142.0
   },
   {
@@ -520,176 +490,176 @@
   {
    "hour": 13,
    "stories": 125,
-   "avg_score": 206.8,
+   "avg_score": 205.5,
    "median_score": 122.0
   },
   {
    "hour": 14,
-   "stories": 178,
-   "avg_score": 227.8,
-   "median_score": 109.5
+   "stories": 177,
+   "avg_score": 229.9,
+   "median_score": 111.0
   },
   {
    "hour": 15,
    "stories": 169,
-   "avg_score": 189.3,
+   "avg_score": 191.2,
    "median_score": 100.0
   },
   {
    "hour": 16,
-   "stories": 151,
-   "avg_score": 202.0,
+   "stories": 152,
+   "avg_score": 203.4,
    "median_score": 76.0
   },
   {
    "hour": 17,
    "stories": 176,
-   "avg_score": 207.8,
-   "median_score": 92.0
+   "avg_score": 207.4,
+   "median_score": 93.0
   },
   {
    "hour": 18,
    "stories": 161,
-   "avg_score": 281.4,
-   "median_score": 106.0
+   "avg_score": 279.3,
+   "median_score": 102.0
   },
   {
    "hour": 19,
-   "stories": 134,
-   "avg_score": 235.2,
-   "median_score": 86.0
+   "stories": 131,
+   "avg_score": 240.3,
+   "median_score": 98.0
   },
   {
    "hour": 20,
-   "stories": 96,
-   "avg_score": 200.4,
+   "stories": 100,
+   "avg_score": 195.4,
    "median_score": 90.5
   },
   {
    "hour": 21,
-   "stories": 99,
-   "avg_score": 207.8,
-   "median_score": 103.0
+   "stories": 104,
+   "avg_score": 200.3,
+   "median_score": 96.5
   },
   {
    "hour": 22,
-   "stories": 73,
-   "avg_score": 174.2,
-   "median_score": 109.0
+   "stories": 75,
+   "avg_score": 168.5,
+   "median_score": 68.0
   },
   {
    "hour": 23,
-   "stories": 50,
-   "avg_score": 359.6,
-   "median_score": 197.5
+   "stories": 51,
+   "avg_score": 352.6,
+   "median_score": 194.0
   }
  ],
  "keywords": [
   {
-   "word": "opus",
-   "stories": 3,
-   "total_score": 1922
-  },
-  {
    "word": "security",
    "stories": 3,
-   "total_score": 259
-  },
-  {
-   "word": "open",
-   "stories": 2,
-   "total_score": 2453
+   "total_score": 327
   },
   {
    "word": "era",
    "stories": 2,
-   "total_score": 951
-  },
-  {
-   "word": "building",
-   "stories": 2,
-   "total_score": 855
-  },
-  {
-   "word": "reading",
-   "stories": 2,
-   "total_score": 746
+   "total_score": 1103
   },
   {
    "word": "frontier",
    "stories": 2,
-   "total_score": 635
+   "total_score": 907
+  },
+  {
+   "word": "reading",
+   "stories": 2,
+   "total_score": 868
   },
   {
    "word": "have",
    "stories": 2,
-   "total_score": 624
+   "total_score": 677
   },
   {
-   "word": "projects",
+   "word": "skills",
    "stories": 2,
-   "total_score": 620
-  },
-  {
-   "word": "cooperative",
-   "stories": 2,
-   "total_score": 467
+   "total_score": 510
   },
   {
    "word": "faster",
    "stories": 2,
-   "total_score": 272
-  },
-  {
-   "word": "incident",
-   "stories": 2,
-   "total_score": 181
+   "total_score": 377
   },
   {
    "word": "doesn",
    "stories": 2,
-   "total_score": 133
-  },
-  {
-   "word": "biology",
-   "stories": 2,
-   "total_score": 128
+   "total_score": 250
   },
   {
    "word": "network",
    "stories": 2,
-   "total_score": 120
+   "total_score": 246
+  },
+  {
+   "word": "incident",
+   "stories": 2,
+   "total_score": 211
+  },
+  {
+   "word": "llms",
+   "stories": 2,
+   "total_score": 182
+  },
+  {
+   "word": "yet",
+   "stories": 2,
+   "total_score": 164
+  },
+  {
+   "word": "run",
+   "stories": 2,
+   "total_score": 133
   },
   {
    "word": "compiler",
    "stories": 2,
-   "total_score": 26
+   "total_score": 94
   },
   {
-   "word": "backers",
+   "word": "freenet",
    "stories": 1,
-   "total_score": 1994
+   "total_score": 1374
   },
   {
-   "word": "fight",
+   "word": "anything",
    "stories": 1,
-   "total_score": 1994
+   "total_score": 1167
   },
   {
-   "word": "organizing",
+   "word": "building",
    "stories": 1,
-   "total_score": 1994
+   "total_score": 1167
   },
   {
-   "word": "source",
+   "word": "everyone",
    "stories": 1,
-   "total_score": 1994
+   "total_score": 1167
+  },
+  {
+   "word": "something",
+   "stories": 1,
+   "total_score": 1167
+  },
+  {
+   "word": "end",
+   "stories": 1,
+   "total_score": 945
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 12
+   "stories": 14
   },
   {
    "bucket": "50-99",
@@ -697,27 +667,27 @@
   },
   {
    "bucket": "100-249",
-   "stories": 14
+   "stories": 18
   },
   {
    "bucket": "250-499",
-   "stories": 6
+   "stories": 2
   },
   {
    "bucket": "500+",
-   "stories": 8
+   "stories": 6
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 197,
-   "total_score": 41612
+   "stories": 199,
+   "total_score": 41542
   },
   {
    "domain": "twitter.com",
    "stories": 36,
-   "total_score": 13789
+   "total_score": 13687
   },
   {
    "domain": "nytimes.com",
@@ -727,7 +697,7 @@
   {
    "domain": "arxiv.org",
    "stories": 17,
-   "total_score": 2338
+   "total_score": 2368
   },
   {
    "domain": "youtube.com",
@@ -752,7 +722,7 @@
   {
    "domain": "science.org",
    "stories": 12,
-   "total_score": 2857
+   "total_score": 2892
   },
   {
    "domain": "apnews.com",
@@ -764,20 +734,20 @@
   {
    "author": "surprisetalk",
    "stories": 28,
-   "total_score": 5442,
-   "avg_score": 194.0
+   "total_score": 5477,
+   "avg_score": 196.0
   },
   {
    "author": "theanonymousone",
    "stories": 20,
-   "total_score": 5755,
-   "avg_score": 288.0
+   "total_score": 5873,
+   "avg_score": 294.0
   },
   {
    "author": "acossta",
    "stories": 19,
-   "total_score": 4838,
-   "avg_score": 255.0
+   "total_score": 4891,
+   "avg_score": 257.0
   },
   {
    "author": "zdw",
@@ -788,8 +758,8 @@
   {
    "author": "tosh",
    "stories": 18,
-   "total_score": 3418,
-   "avg_score": 190.0
+   "total_score": 3032,
+   "avg_score": 168.0
   },
   {
    "author": "gmays",
@@ -806,7 +776,7 @@
   {
    "author": "rbanffy",
    "stories": 18,
-   "total_score": 1402,
+   "total_score": 1403,
    "avg_score": 78.0
   },
   {
@@ -1108,8 +1078,8 @@
   {
    "day": "2026-12-26",
    "stories": 50,
-   "avg_score": 295.1,
-   "rolling_7d_avg": 267.4
+   "avg_score": 192.4,
+   "rolling_7d_avg": 252.7
   }
  ]
 }
