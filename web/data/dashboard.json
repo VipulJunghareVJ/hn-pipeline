@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-26T05:45:19.121941+00:00",
-  "duration_s": 0.35,
+  "finished_at": "2026-12-26T14:52:31.072165+00:00",
+  "duration_s": 0.62,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 9990,
+  "raw_bytes": 11189,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,142 +72,157 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-26T05:45:18+00:00",
+  "snapshot_ts": "2026-12-26T14:52:30+00:00",
   "oldest_story": "2026-12-23T17:13:48+00:00",
-  "newest_story": "2026-12-26T04:40:48+00:00",
-  "total_points": 10986,
-  "unique_authors": 45,
+  "newest_story": "2026-12-26T14:11:10+00:00",
+  "total_points": 12888,
+  "unique_authors": 47,
   "days_of_history": 48,
-  "stories_in_history": 2122,
-  "runs_observed": 111,
-  "parquet_bytes": 15096
+  "stories_in_history": 2132,
+  "runs_observed": 112,
+  "parquet_bytes": 15129
  },
  "top_stories": [
   {
-   "rank": 32,
+   "rank": 29,
    "title": "Open-source AI backers are organizing for a Washington fight",
    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
    "domain": "semafor.com",
    "author": "jorispeeters",
-   "score": 1907,
-   "comment_count": 690,
-   "age_hours": 58.5,
-   "points_per_hour": 32.6
+   "score": 1981,
+   "comment_count": 707,
+   "age_hours": 67.6,
+   "points_per_hour": 29.3
   },
   {
-   "rank": 35,
+   "rank": 28,
    "title": "Shellvetica",
    "url": "https://eieio.games/shellvetica/",
    "domain": "eieio.games",
    "author": "samwho",
-   "score": 1448,
+   "score": 1467,
    "comment_count": 168,
-   "age_hours": 60.5,
-   "points_per_hour": 23.9
+   "age_hours": 69.6,
+   "points_per_hour": 21.1
   },
   {
-   "rank": 1,
+   "rank": 4,
    "title": "Freenet 1.0",
    "url": "https://freenet.org/about/news/freenet-1-0/",
    "domain": "freenet.org",
    "author": "theanonymousone",
-   "score": 902,
-   "comment_count": 308,
-   "age_hours": 11.7,
-   "points_per_hour": 76.9
+   "score": 1279,
+   "comment_count": 457,
+   "age_hours": 20.8,
+   "points_per_hour": 61.4
   },
   {
-   "rank": 10,
+   "rank": 18,
    "title": "The Grug Brained Developer (2022)",
    "url": "https://grugbrain.dev/",
    "domain": "grugbrain.dev",
    "author": "tosh",
-   "score": 616,
-   "comment_count": 198,
-   "age_hours": 16.2,
-   "points_per_hour": 38.1
+   "score": 703,
+   "comment_count": 216,
+   "age_hours": 25.3,
+   "points_per_hour": 27.8
   },
   {
-   "rank": 24,
+   "rank": 7,
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "domain": "highcaffeinecontent.com",
+   "author": "czottmann",
+   "score": 680,
+   "comment_count": 587,
+   "age_hours": 17.4,
+   "points_per_hour": 39.1
+  },
+  {
+   "rank": 43,
    "title": "Found a backdoor on my NixOS laptop",
    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
    "domain": "discourse.nixos.org",
    "author": "aendruk",
-   "score": 546,
-   "comment_count": 443,
-   "age_hours": 14.8,
-   "points_per_hour": 37.0
+   "score": 617,
+   "comment_count": 491,
+   "age_hours": 23.9,
+   "points_per_hour": 25.8
   },
   {
-   "rank": 5,
-   "title": "Inference Cooperative",
-   "url": "https://docs.inference.coop/",
-   "domain": "docs.inference.coop",
-   "author": "ntnsndr",
-   "score": 331,
-   "comment_count": 117,
-   "age_hours": 13.9,
-   "points_per_hour": 23.8
-  },
-  {
-   "rank": 26,
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "domain": "twitter.com",
-   "author": "enraged_camel",
-   "score": 293,
-   "comment_count": 170,
-   "age_hours": 9.8,
-   "points_per_hour": 30.0
-  },
-  {
-   "rank": 45,
-   "title": "Coinbase Hack \u2013 $80M+ Stolen",
-   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-   "domain": "crypto.news",
-   "author": "frostbyte64",
-   "score": 284,
-   "comment_count": 111,
-   "age_hours": 15.3,
-   "points_per_hour": 18.5
-  },
-  {
-   "rank": 2,
+   "rank": 6,
    "title": "Ask HN: What fiction books have you been reading in 2026?",
    "url": null,
    "domain": null,
    "author": "floweronthehill",
-   "score": 282,
-   "comment_count": 489,
-   "age_hours": 9.9,
-   "points_per_hour": 28.6
+   "score": 515,
+   "comment_count": 759,
+   "age_hours": 19.0,
+   "points_per_hour": 27.1
   },
   {
-   "rank": 22,
+   "rank": 36,
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "domain": "twitter.com",
+   "author": "enraged_camel",
+   "score": 424,
+   "comment_count": 269,
+   "age_hours": 18.9,
+   "points_per_hour": 22.4
+  },
+  {
+   "rank": 15,
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "domain": "docs.inference.coop",
+   "author": "ntnsndr",
+   "score": 401,
+   "comment_count": 135,
+   "age_hours": 23.0,
+   "points_per_hour": 17.4
+  },
+  {
+   "rank": 31,
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "url": null,
    "domain": null,
    "author": "dmitriisn",
-   "score": 282,
-   "comment_count": 191,
-   "age_hours": 14.2,
-   "points_per_hour": 19.9
+   "score": 336,
+   "comment_count": 226,
+   "age_hours": 23.3,
+   "points_per_hour": 14.4
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 51054158,
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "domain": "highcaffeinecontent.com",
+   "rank": 7,
+   "rank_change": -3,
+   "score": 680,
+   "score_gain": 497,
+   "comment_gain": 405,
+   "hours_between": 9.12,
+   "points_per_hour": 54.5,
+   "gain_since_first_seen": 497,
+   "first_seen": "2026-12-26T05:45:18Z"
+  },
   {
    "story_id": 51052051,
    "title": "Freenet 1.0",
    "url": "https://freenet.org/about/news/freenet-1-0/",
    "domain": "freenet.org",
-   "rank": 1,
-   "rank_change": 0,
-   "score": 902,
-   "score_gain": 560,
-   "comment_gain": 203,
-   "hours_between": 8.47,
-   "points_per_hour": 66.1,
-   "gain_since_first_seen": 560,
+   "rank": 4,
+   "rank_change": -3,
+   "score": 1279,
+   "score_gain": 377,
+   "comment_gain": 149,
+   "hours_between": 9.12,
+   "points_per_hour": 41.3,
+   "gain_since_first_seen": 937,
    "first_seen": "2026-12-25T21:17:20Z"
   },
   {
@@ -215,74 +230,14 @@
    "title": "Ask HN: What fiction books have you been reading in 2026?",
    "url": null,
    "domain": null,
-   "rank": 2,
-   "rank_change": 4,
-   "score": 282,
-   "score_gain": 269,
-   "comment_gain": 461,
-   "hours_between": 8.47,
-   "points_per_hour": 31.8,
-   "gain_since_first_seen": 269,
-   "first_seen": "2026-12-25T21:17:20Z"
-  },
-  {
-   "story_id": 51053188,
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "domain": "twitter.com",
-   "rank": 26,
-   "rank_change": 2,
-   "score": 293,
-   "score_gain": 219,
-   "comment_gain": 117,
-   "hours_between": 8.47,
-   "points_per_hour": 25.9,
-   "gain_since_first_seen": 219,
-   "first_seen": "2026-12-25T21:17:20Z"
-  },
-  {
-   "story_id": 51053511,
-   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "url": "https://github.com/daedlock/hyperbox",
-   "domain": "github.com",
-   "rank": 14,
-   "rank_change": 3,
-   "score": 150,
-   "score_gain": 143,
-   "comment_gain": 80,
-   "hours_between": 8.47,
-   "points_per_hour": 16.9,
-   "gain_since_first_seen": 143,
-   "first_seen": "2026-12-25T21:17:20Z"
-  },
-  {
-   "story_id": 51050669,
-   "title": "Inference Cooperative",
-   "url": "https://docs.inference.coop/",
-   "domain": "docs.inference.coop",
-   "rank": 5,
-   "rank_change": -2,
-   "score": 331,
-   "score_gain": 123,
-   "comment_gain": 34,
-   "hours_between": 8.47,
-   "points_per_hour": 14.5,
-   "gain_since_first_seen": 123,
-   "first_seen": "2026-12-25T21:17:20Z"
-  },
-  {
-   "story_id": 51047663,
-   "title": "C-Portify: USB-B to USB-C conversion kit",
-   "url": "https://github.com/1c3d1v3r/C-Portify",
-   "domain": "github.com",
-   "rank": 16,
-   "rank_change": 6,
-   "score": 177,
-   "score_gain": 122,
-   "comment_gain": 31,
-   "hours_between": 8.47,
-   "points_per_hour": 14.4,
-   "gain_since_first_seen": 122,
+   "rank": 6,
+   "rank_change": -4,
+   "score": 515,
+   "score_gain": 233,
+   "comment_gain": 270,
+   "hours_between": 9.12,
+   "points_per_hour": 25.5,
+   "gain_since_first_seen": 502,
    "first_seen": "2026-12-25T21:17:20Z"
   },
   {
@@ -290,74 +245,125 @@
    "title": "A proposal for a new KDE design system",
    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
    "domain": "thelibre.news",
-   "rank": 9,
-   "rank_change": 5,
-   "score": 142,
-   "score_gain": 120,
-   "comment_gain": 72,
-   "hours_between": 8.47,
-   "points_per_hour": 14.2,
-   "gain_since_first_seen": 120,
+   "rank": 16,
+   "rank_change": -7,
+   "score": 301,
+   "score_gain": 159,
+   "comment_gain": 66,
+   "hours_between": 9.12,
+   "points_per_hour": 17.4,
+   "gain_since_first_seen": 279,
    "first_seen": "2026-12-25T21:17:20Z"
   },
   {
-   "story_id": 51052363,
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "domain": "washingtonpost.com",
-   "rank": 6,
-   "rank_change": -2,
-   "score": 151,
-   "score_gain": 117,
-   "comment_gain": 15,
-   "hours_between": 8.47,
-   "points_per_hour": 13.8,
-   "gain_since_first_seen": 117,
+   "story_id": 51053188,
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "domain": "twitter.com",
+   "rank": 36,
+   "rank_change": -10,
+   "score": 424,
+   "score_gain": 131,
+   "comment_gain": 99,
+   "hours_between": 9.12,
+   "points_per_hour": 14.4,
+   "gain_since_first_seen": 350,
    "first_seen": "2026-12-25T21:17:20Z"
   },
   {
-   "story_id": 51049767,
-   "title": "Post-Millennium Problem 1",
-   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-   "domain": "johncarlosbaez.wordpress.com",
+   "story_id": 51049398,
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "domain": "grugbrain.dev",
    "rank": 18,
-   "rank_change": 1,
-   "score": 127,
-   "score_gain": 117,
-   "comment_gain": 51,
-   "hours_between": 8.47,
-   "points_per_hour": 13.8,
-   "gain_since_first_seen": 117,
-   "first_seen": "2026-12-25T21:17:20Z"
+   "rank_change": -8,
+   "score": 703,
+   "score_gain": 87,
+   "comment_gain": 18,
+   "hours_between": 9.12,
+   "points_per_hour": 9.5,
+   "gain_since_first_seen": 458,
+   "first_seen": "2026-12-25T15:40:44Z"
+  },
+  {
+   "story_id": 51054983,
+   "title": "Evil Attractor States in LLMs",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "domain": "lesswrong.com",
+   "rank": 50,
+   "rank_change": -31,
+   "score": 232,
+   "score_gain": 79,
+   "comment_gain": 58,
+   "hours_between": 9.12,
+   "points_per_hour": 8.7,
+   "gain_since_first_seen": 79,
+   "first_seen": "2026-12-26T05:45:18Z"
+  },
+  {
+   "story_id": 51027595,
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "domain": "semafor.com",
+   "rank": 29,
+   "rank_change": 3,
+   "score": 1981,
+   "score_gain": 74,
+   "comment_gain": 17,
+   "hours_between": 9.12,
+   "points_per_hour": 8.1,
+   "gain_since_first_seen": 1917,
+   "first_seen": "2026-12-24T18:42:05Z"
   },
   {
    "story_id": 51050196,
    "title": "Found a backdoor on my NixOS laptop",
    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
    "domain": "discourse.nixos.org",
-   "rank": 24,
+   "rank": 43,
    "rank_change": -19,
-   "score": 546,
-   "score_gain": 106,
-   "comment_gain": 105,
-   "hours_between": 8.47,
-   "points_per_hour": 12.5,
-   "gain_since_first_seen": 474,
+   "score": 617,
+   "score_gain": 71,
+   "comment_gain": 48,
+   "hours_between": 9.12,
+   "points_per_hour": 7.8,
+   "gain_since_first_seen": 545,
    "first_seen": "2026-12-25T15:40:44Z"
+  },
+  {
+   "story_id": 51050669,
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "domain": "docs.inference.coop",
+   "rank": 15,
+   "rank_change": -10,
+   "score": 401,
+   "score_gain": 70,
+   "comment_gain": 18,
+   "hours_between": 9.12,
+   "points_per_hour": 7.7,
+   "gain_since_first_seen": 193,
+   "first_seen": "2026-12-25T21:17:20Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 51050669,
+   "story_id": 51046184,
    "ts": "2026-12-25T21:17:20Z",
-   "score": 208,
-   "rank": 3
+   "score": 22,
+   "rank": 14
   },
   {
-   "story_id": 51050669,
+   "story_id": 51046184,
    "ts": "2026-12-26T05:45:18Z",
-   "score": 331,
-   "rank": 5
+   "score": 142,
+   "rank": 9
+  },
+  {
+   "story_id": 51046184,
+   "ts": "2026-12-26T14:52:30Z",
+   "score": 301,
+   "rank": 16
   },
   {
    "story_id": 51052051,
@@ -372,6 +378,12 @@
    "rank": 1
   },
   {
+   "story_id": 51052051,
+   "ts": "2026-12-26T14:52:30Z",
+   "score": 1279,
+   "rank": 4
+  },
+  {
    "story_id": 51053147,
    "ts": "2026-12-25T21:17:20Z",
    "score": 13,
@@ -382,6 +394,12 @@
    "ts": "2026-12-26T05:45:18Z",
    "score": 282,
    "rank": 2
+  },
+  {
+   "story_id": 51053147,
+   "ts": "2026-12-26T14:52:30Z",
+   "score": 515,
+   "rank": 6
   },
   {
    "story_id": 51053188,
@@ -396,274 +414,280 @@
    "rank": 26
   },
   {
-   "story_id": 51053511,
-   "ts": "2026-12-25T21:17:20Z",
-   "score": 7,
-   "rank": 17
+   "story_id": 51053188,
+   "ts": "2026-12-26T14:52:30Z",
+   "score": 424,
+   "rank": 36
   },
   {
-   "story_id": 51053511,
+   "story_id": 51054158,
    "ts": "2026-12-26T05:45:18Z",
-   "score": 150,
-   "rank": 14
+   "score": 183,
+   "rank": 4
+  },
+  {
+   "story_id": 51054158,
+   "ts": "2026-12-26T14:52:30Z",
+   "score": 680,
+   "rank": 7
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 71,
-   "avg_score": 224.6,
-   "median_score": 138.0
+   "stories": 69,
+   "avg_score": 229.7,
+   "median_score": 152.0
   },
   {
    "hour": 1,
-   "stories": 51,
-   "avg_score": 244.1,
-   "median_score": 186.0
+   "stories": 50,
+   "avg_score": 248.2,
+   "median_score": 190.5
   },
   {
    "hour": 2,
-   "stories": 51,
-   "avg_score": 261.9,
-   "median_score": 161.0
+   "stories": 50,
+   "avg_score": 267.2,
+   "median_score": 172.0
   },
   {
    "hour": 3,
-   "stories": 62,
-   "avg_score": 190.7,
-   "median_score": 142.5
+   "stories": 61,
+   "avg_score": 194.1,
+   "median_score": 144.0
   },
   {
    "hour": 4,
-   "stories": 47,
-   "avg_score": 204.6,
-   "median_score": 143.0
+   "stories": 45,
+   "avg_score": 216.2,
+   "median_score": 146.0
   },
   {
    "hour": 5,
-   "stories": 52,
-   "avg_score": 211.0,
-   "median_score": 147.5
+   "stories": 53,
+   "avg_score": 207.2,
+   "median_score": 145.0
   },
   {
    "hour": 6,
-   "stories": 37,
-   "avg_score": 278.5,
-   "median_score": 127.0
+   "stories": 40,
+   "avg_score": 265.0,
+   "median_score": 124.0
   },
   {
    "hour": 7,
-   "stories": 33,
-   "avg_score": 237.8,
-   "median_score": 150.0
+   "stories": 34,
+   "avg_score": 231.9,
+   "median_score": 141.5
   },
   {
    "hour": 8,
-   "stories": 47,
-   "avg_score": 301.4,
-   "median_score": 183.0
+   "stories": 48,
+   "avg_score": 296.0,
+   "median_score": 180.0
   },
   {
    "hour": 9,
    "stories": 42,
-   "avg_score": 229.3,
+   "avg_score": 231.0,
    "median_score": 153.5
   },
   {
    "hour": 10,
-   "stories": 62,
-   "avg_score": 250.7,
-   "median_score": 165.0
+   "stories": 63,
+   "avg_score": 249.3,
+   "median_score": 164.0
   },
   {
    "hour": 11,
-   "stories": 66,
-   "avg_score": 285.7,
-   "median_score": 143.0
+   "stories": 67,
+   "avg_score": 282.2,
+   "median_score": 142.0
   },
   {
    "hour": 12,
-   "stories": 112,
-   "avg_score": 256.0,
-   "median_score": 92.0
+   "stories": 114,
+   "avg_score": 251.9,
+   "median_score": 90.5
   },
   {
    "hour": 13,
-   "stories": 124,
-   "avg_score": 205.8,
-   "median_score": 121.5
+   "stories": 129,
+   "avg_score": 200.6,
+   "median_score": 112.0
   },
   {
    "hour": 14,
-   "stories": 173,
-   "avg_score": 233.3,
+   "stories": 175,
+   "avg_score": 231.5,
    "median_score": 111.0
   },
   {
    "hour": 15,
    "stories": 166,
-   "avg_score": 184.7,
-   "median_score": 99.5
+   "avg_score": 185.2,
+   "median_score": 98.0
   },
   {
    "hour": 16,
    "stories": 147,
-   "avg_score": 202.9,
+   "avg_score": 202.7,
    "median_score": 76.0
   },
   {
    "hour": 17,
    "stories": 172,
-   "avg_score": 212.1,
-   "median_score": 95.5
+   "avg_score": 212.8,
+   "median_score": 97.0
   },
   {
    "hour": 18,
    "stories": 161,
-   "avg_score": 277.7,
+   "avg_score": 280.8,
    "median_score": 106.0
   },
   {
    "hour": 19,
    "stories": 129,
-   "avg_score": 243.1,
-   "median_score": 105.0
+   "avg_score": 246.2,
+   "median_score": 103.0
   },
   {
    "hour": 20,
    "stories": 95,
-   "avg_score": 204.0,
+   "avg_score": 205.1,
    "median_score": 104.0
   },
   {
    "hour": 21,
    "stories": 99,
-   "avg_score": 200.7,
+   "avg_score": 205.7,
    "median_score": 103.0
   },
   {
    "hour": 22,
    "stories": 72,
-   "avg_score": 175.4,
-   "median_score": 101.0
+   "avg_score": 175.9,
+   "median_score": 110.5
   },
   {
    "hour": 23,
    "stories": 51,
-   "avg_score": 355.5,
-   "median_score": 194.0
+   "avg_score": 357.1,
+   "median_score": 201.0
   }
  ],
  "keywords": [
   {
-   "word": "christmas",
-   "stories": 4,
-   "total_score": 350
-  },
-  {
-   "word": "data",
-   "stories": 3,
-   "total_score": 370
-  },
-  {
    "word": "open",
-   "stories": 2,
-   "total_score": 1983
+   "stories": 3,
+   "total_score": 2077
   },
   {
    "word": "anthropic",
    "stories": 2,
-   "total_score": 575
+   "total_score": 760
   },
   {
-   "word": "confirms",
+   "word": "llms",
    "stories": 2,
-   "total_score": 450
+   "total_score": 354
   },
   {
-   "word": "opus",
+   "word": "build",
    "stories": 2,
-   "total_score": 370
+   "total_score": 347
   },
   {
-   "word": "claude",
+   "word": "home",
    "stories": 2,
-   "total_score": 359
+   "total_score": 242
   },
   {
-   "word": "fast",
+   "word": "center",
    "stories": 2,
-   "total_score": 159
+   "total_score": 186
   },
   {
-   "word": "compiler",
+   "word": "data",
    "stories": 2,
-   "total_score": 132
+   "total_score": 186
   },
   {
-   "word": "language",
+   "word": "networks",
    "stories": 2,
-   "total_score": 128
+   "total_score": 60
   },
   {
    "word": "backers",
    "stories": 1,
-   "total_score": 1907
+   "total_score": 1981
   },
   {
    "word": "fight",
    "stories": 1,
-   "total_score": 1907
+   "total_score": 1981
   },
   {
    "word": "organizing",
    "stories": 1,
-   "total_score": 1907
+   "total_score": 1981
   },
   {
    "word": "source",
    "stories": 1,
-   "total_score": 1907
+   "total_score": 1981
   },
   {
    "word": "washington",
    "stories": 1,
-   "total_score": 1907
+   "total_score": 1981
   },
   {
    "word": "shellvetica",
    "stories": 1,
-   "total_score": 1448
+   "total_score": 1467
   },
   {
    "word": "freenet",
    "stories": 1,
-   "total_score": 902
+   "total_score": 1279
   },
   {
    "word": "brained",
    "stories": 1,
-   "total_score": 616
+   "total_score": 703
   },
   {
    "word": "developer",
    "stories": 1,
-   "total_score": 616
+   "total_score": 703
   },
   {
    "word": "grug",
    "stories": 1,
-   "total_score": 616
+   "total_score": 703
+  },
+  {
+   "word": "end",
+   "stories": 1,
+   "total_score": 680
+  },
+  {
+   "word": "era",
+   "stories": 1,
+   "total_score": 680
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 10
+   "stories": 12
   },
   {
    "bucket": "50-99",
-   "stories": 11
+   "stories": 8
   },
   {
    "bucket": "100-249",
@@ -671,23 +695,23 @@
   },
   {
    "bucket": "250-499",
-   "stories": 6
+   "stories": 5
   },
   {
    "bucket": "500+",
-   "stories": 5
+   "stories": 7
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 195,
-   "total_score": 41512
+   "stories": 197,
+   "total_score": 41962
   },
   {
    "domain": "twitter.com",
-   "stories": 36,
-   "total_score": 13906
+   "stories": 37,
+   "total_score": 14146
   },
   {
    "domain": "nytimes.com",
@@ -702,7 +726,7 @@
   {
    "domain": "youtube.com",
    "stories": 15,
-   "total_score": 2767
+   "total_score": 2828
   },
   {
    "domain": "reuters.com",
@@ -721,8 +745,8 @@
   },
   {
    "domain": "science.org",
-   "stories": 11,
-   "total_score": 2717
+   "stories": 12,
+   "total_score": 2839
   },
   {
    "domain": "apnews.com",
@@ -733,21 +757,21 @@
  "top_authors": [
   {
    "author": "surprisetalk",
-   "stories": 27,
-   "total_score": 5302,
-   "avg_score": 196.0
+   "stories": 28,
+   "total_score": 5424,
+   "avg_score": 194.0
   },
   {
    "author": "theanonymousone",
    "stories": 19,
-   "total_score": 5217,
-   "avg_score": 275.0
+   "total_score": 5594,
+   "avg_score": 294.0
   },
   {
    "author": "gmays",
    "stories": 19,
-   "total_score": 2855,
-   "avg_score": 150.0
+   "total_score": 2867,
+   "avg_score": 151.0
   },
   {
    "author": "zdw",
@@ -764,8 +788,8 @@
   {
    "author": "tosh",
    "stories": 18,
-   "total_score": 3352,
-   "avg_score": 186.0
+   "total_score": 3524,
+   "avg_score": 196.0
   },
   {
    "author": "speckx",
@@ -776,14 +800,14 @@
   {
    "author": "rbanffy",
    "stories": 18,
-   "total_score": 1318,
-   "avg_score": 73.0
+   "total_score": 1383,
+   "avg_score": 77.0
   },
   {
    "author": "todsacerdoti",
    "stories": 17,
-   "total_score": 3683,
-   "avg_score": 217.0
+   "total_score": 3672,
+   "avg_score": 216.0
   },
   {
    "author": "DeepLogin",
@@ -1078,8 +1102,8 @@
   {
    "day": "2026-12-26",
    "stories": 50,
-   "avg_score": 219.7,
-   "rolling_7d_avg": 256.6
+   "avg_score": 257.8,
+   "rolling_7d_avg": 262.1
   }
  ]
 }
