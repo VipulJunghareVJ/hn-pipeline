@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-26T23:38:26.394562+00:00",
-  "duration_s": 0.45,
+  "finished_at": "2026-12-27T05:36:23.097460+00:00",
+  "duration_s": 0.54,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 13751,
+  "raw_bytes": 8929,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,49 +72,27 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-26T23:38:25+00:00",
+  "snapshot_ts": "2026-12-27T05:36:22+00:00",
   "oldest_story": "2026-12-23T16:02:12+00:00",
-  "newest_story": "2026-12-26T23:19:56+00:00",
-  "total_points": 9621,
-  "unique_authors": 46,
-  "days_of_history": 48,
-  "stories_in_history": 2156,
-  "runs_observed": 114,
-  "parquet_bytes": 18859
+  "newest_story": "2026-12-27T05:12:31+00:00",
+  "total_points": 6705,
+  "unique_authors": 47,
+  "days_of_history": 49,
+  "stories_in_history": 2180,
+  "runs_observed": 115,
+  "parquet_bytes": 16281
  },
  "top_stories": [
-  {
-   "rank": 41,
-   "title": "Freenet 1.0",
-   "url": "https://freenet.org/about/news/freenet-1-0/",
-   "domain": "freenet.org",
-   "author": "theanonymousone",
-   "score": 1374,
-   "comment_count": 541,
-   "age_hours": 29.6,
-   "points_per_hour": 46.4
-  },
   {
    "rank": 5,
    "title": "Tell HN: Everyone is building something and no one is using anything",
    "url": null,
    "domain": null,
    "author": "thelamer",
-   "score": 1167,
-   "comment_count": 856,
-   "age_hours": 8.5,
-   "points_per_hour": 137.9
-  },
-  {
-   "rank": 47,
-   "title": "End of an Era",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "domain": "highcaffeinecontent.com",
-   "author": "czottmann",
-   "score": 945,
-   "comment_count": 787,
-   "age_hours": 26.1,
-   "points_per_hour": 36.1
+   "score": 1526,
+   "comment_count": 1079,
+   "age_hours": 14.4,
+   "points_per_hour": 105.8
   },
   {
    "rank": 1,
@@ -122,76 +100,98 @@
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "domain": "epoch.ai",
    "author": "ksec",
-   "score": 691,
-   "comment_count": 291,
-   "age_hours": 7.3,
-   "points_per_hour": 94.4
+   "score": 912,
+   "comment_count": 370,
+   "age_hours": 13.3,
+   "points_per_hour": 68.7
   },
   {
-   "rank": 48,
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "url": null,
-   "domain": null,
-   "author": "floweronthehill",
-   "score": 606,
-   "comment_count": 888,
-   "age_hours": 27.8,
-   "points_per_hour": 21.8
-  },
-  {
-   "rank": 33,
+   "rank": 43,
    "title": "If using Opus 5.6, check your projects and skills with a different provider",
    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
    "domain": "reddit.com",
    "author": "Betelbuddy",
-   "score": 500,
-   "comment_count": 238,
-   "age_hours": 8.1,
-   "points_per_hour": 61.8
+   "score": 565,
+   "comment_count": 295,
+   "age_hours": 14.1,
+   "points_per_hour": 40.2
   },
   {
-   "rank": 13,
-   "title": "Simpler, Faster, Alternative to Nix",
-   "url": "https://namios.dev/#",
-   "domain": "namios.dev",
-   "author": "kunnbb",
-   "score": 304,
-   "comment_count": 154,
-   "age_hours": 10.5,
-   "points_per_hour": 28.9
-  },
-  {
-   "rank": 37,
-   "title": "Ask HN: What is with the whole stop reading code posts?",
-   "url": null,
-   "domain": null,
-   "author": "pacarvalho",
-   "score": 262,
-   "comment_count": 255,
-   "age_hours": 6.9,
-   "points_per_hour": 37.8
-  },
-  {
-   "rank": 11,
+   "rank": 17,
    "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
    "domain": "aaronfeller.substack.com",
    "author": "JohnHammersley",
-   "score": 229,
-   "comment_count": 257,
-   "age_hours": 8.8,
-   "points_per_hour": 26.1
+   "score": 333,
+   "comment_count": 354,
+   "age_hours": 14.7,
+   "points_per_hour": 22.6
   },
   {
-   "rank": 4,
+   "rank": 13,
    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
    "domain": "michiganmedicine.org",
    "author": "geox",
-   "score": 224,
-   "comment_count": 52,
-   "age_hours": 23.1,
-   "points_per_hour": 9.7
+   "score": 289,
+   "comment_count": 72,
+   "age_hours": 29.1,
+   "points_per_hour": 9.9
+  },
+  {
+   "rank": 20,
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "url": "https://roughlyhere.com/",
+   "domain": "roughlyhere.com",
+   "author": "theanonymousone",
+   "score": 262,
+   "comment_count": 110,
+   "age_hours": 32.7,
+   "points_per_hour": 8.0
+  },
+  {
+   "rank": 19,
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "domain": "archaeologymag.com",
+   "author": "geox",
+   "score": 203,
+   "comment_count": 51,
+   "age_hours": 23.5,
+   "points_per_hour": 8.6
+  },
+  {
+   "rank": 23,
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "domain": "stepsecurity.io",
+   "author": "acossta",
+   "score": 169,
+   "comment_count": 79,
+   "age_hours": 12.0,
+   "points_per_hour": 14.1
+  },
+  {
+   "rank": 24,
+   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+   "url": "https://github.com/bazelbuild/bazel/issues/32824",
+   "domain": "github.com",
+   "author": "ejboy",
+   "score": 167,
+   "comment_count": 31,
+   "age_hours": 34.6,
+   "points_per_hour": 4.8
+  },
+  {
+   "rank": 11,
+   "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "domain": "ukpirateradio.co.uk",
+   "author": "rdmuser",
+   "score": 162,
+   "comment_count": 43,
+   "age_hours": 8.9,
+   "points_per_hour": 18.3
   }
  ],
  "rising_stories": [
@@ -201,13 +201,13 @@
    "url": null,
    "domain": null,
    "rank": 5,
-   "rank_change": -2,
-   "score": 1167,
-   "score_gain": 366,
-   "comment_gain": 281,
-   "hours_between": 3.54,
-   "points_per_hour": 103.4,
-   "gain_since_first_seen": 366,
+   "rank_change": 0,
+   "score": 1526,
+   "score_gain": 359,
+   "comment_gain": 223,
+   "hours_between": 5.97,
+   "points_per_hour": 60.2,
+   "gain_since_first_seen": 725,
    "first_seen": "2026-12-26T20:06:08Z"
   },
   {
@@ -217,27 +217,12 @@
    "domain": "epoch.ai",
    "rank": 1,
    "rank_change": 0,
-   "score": 691,
-   "score_gain": 232,
-   "comment_gain": 112,
-   "hours_between": 3.54,
-   "points_per_hour": 65.6,
-   "gain_since_first_seen": 232,
-   "first_seen": "2026-12-26T20:06:08Z"
-  },
-  {
-   "story_id": 51062162,
-   "title": "If using Opus 5.6, check your projects and skills with a different provider",
-   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "domain": "reddit.com",
-   "rank": 33,
-   "rank_change": -15,
-   "score": 500,
-   "score_gain": 127,
-   "comment_gain": 76,
-   "hours_between": 3.54,
-   "points_per_hour": 35.9,
-   "gain_since_first_seen": 127,
+   "score": 912,
+   "score_gain": 221,
+   "comment_gain": 79,
+   "hours_between": 5.97,
+   "points_per_hour": 37.0,
+   "gain_since_first_seen": 453,
    "first_seen": "2026-12-26T20:06:08Z"
   },
   {
@@ -245,44 +230,14 @@
    "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
    "domain": "aaronfeller.substack.com",
-   "rank": 11,
-   "rank_change": -4,
-   "score": 229,
-   "score_gain": 112,
-   "comment_gain": 115,
-   "hours_between": 3.54,
-   "points_per_hour": 31.7,
-   "gain_since_first_seen": 112,
-   "first_seen": "2026-12-26T20:06:08Z"
-  },
-  {
-   "story_id": 51063238,
-   "title": "Ask HN: What is with the whole stop reading code posts?",
-   "url": null,
-   "domain": null,
-   "rank": 37,
-   "rank_change": -11,
-   "score": 262,
+   "rank": 17,
+   "rank_change": -6,
+   "score": 333,
    "score_gain": 104,
-   "comment_gain": 96,
-   "hours_between": 3.54,
-   "points_per_hour": 29.4,
-   "gain_since_first_seen": 104,
-   "first_seen": "2026-12-26T20:06:08Z"
-  },
-  {
-   "story_id": 51055663,
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "domain": "michiganmedicine.org",
-   "rank": 4,
-   "rank_change": -2,
-   "score": 224,
-   "score_gain": 100,
-   "comment_gain": 39,
-   "hours_between": 3.54,
-   "points_per_hour": 28.3,
-   "gain_since_first_seen": 100,
+   "comment_gain": 97,
+   "hours_between": 5.97,
+   "points_per_hour": 17.4,
+   "gain_since_first_seen": 216,
    "first_seen": "2026-12-26T20:06:08Z"
   },
   {
@@ -290,29 +245,74 @@
    "title": "Roughly Here: Finds where you are from network delay alone",
    "url": "https://roughlyhere.com/",
    "domain": "roughlyhere.com",
-   "rank": 12,
-   "rank_change": -4,
-   "score": 184,
-   "score_gain": 96,
-   "comment_gain": 41,
-   "hours_between": 3.54,
-   "points_per_hour": 27.1,
-   "gain_since_first_seen": 96,
+   "rank": 20,
+   "rank_change": -8,
+   "score": 262,
+   "score_gain": 78,
+   "comment_gain": 27,
+   "hours_between": 5.97,
+   "points_per_hour": 13.1,
+   "gain_since_first_seen": 174,
    "first_seen": "2026-12-26T20:06:08Z"
   },
   {
-   "story_id": 51063812,
-   "title": "Ask HN: How are you hoping to build a business in the AI era?",
-   "url": null,
-   "domain": null,
-   "rank": 42,
-   "rank_change": -27,
-   "score": 158,
-   "score_gain": 96,
-   "comment_gain": 140,
-   "hours_between": 3.54,
-   "points_per_hour": 27.1,
-   "gain_since_first_seen": 96,
+   "story_id": 51055663,
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "domain": "michiganmedicine.org",
+   "rank": 13,
+   "rank_change": -9,
+   "score": 289,
+   "score_gain": 65,
+   "comment_gain": 20,
+   "hours_between": 5.97,
+   "points_per_hour": 10.9,
+   "gain_since_first_seen": 165,
+   "first_seen": "2026-12-26T20:06:08Z"
+  },
+  {
+   "story_id": 51062162,
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "domain": "reddit.com",
+   "rank": 43,
+   "rank_change": -10,
+   "score": 565,
+   "score_gain": 65,
+   "comment_gain": 57,
+   "hours_between": 5.97,
+   "points_per_hour": 10.9,
+   "gain_since_first_seen": 192,
+   "first_seen": "2026-12-26T20:06:08Z"
+  },
+  {
+   "story_id": 51066416,
+   "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "domain": "ukpirateradio.co.uk",
+   "rank": 11,
+   "rank_change": -8,
+   "score": 162,
+   "score_gain": 62,
+   "comment_gain": 18,
+   "hours_between": 5.97,
+   "points_per_hour": 10.4,
+   "gain_since_first_seen": 62,
+   "first_seen": "2026-12-26T23:38:25Z"
+  },
+  {
+   "story_id": 51057952,
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "domain": "archaeologymag.com",
+   "rank": 19,
+   "rank_change": -10,
+   "score": 203,
+   "score_gain": 62,
+   "comment_gain": 24,
+   "hours_between": 5.97,
+   "points_per_hour": 10.4,
+   "gain_since_first_seen": 114,
    "first_seen": "2026-12-26T20:06:08Z"
   },
   {
@@ -320,33 +320,69 @@
    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
    "url": "https://github.com/bazelbuild/bazel/issues/32824",
    "domain": "github.com",
-   "rank": 14,
-   "rank_change": -2,
-   "score": 107,
-   "score_gain": 67,
-   "comment_gain": 15,
-   "hours_between": 3.54,
-   "points_per_hour": 18.9,
-   "gain_since_first_seen": 67,
+   "rank": 24,
+   "rank_change": -10,
+   "score": 167,
+   "score_gain": 60,
+   "comment_gain": 12,
+   "hours_between": 5.97,
+   "points_per_hour": 10.1,
+   "gain_since_first_seen": 127,
    "first_seen": "2026-12-26T20:06:08Z"
   },
   {
-   "story_id": 51032454,
-   "title": "We Built the Saturn V",
-   "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-   "domain": "smithsonianmag.com",
-   "rank": 10,
-   "rank_change": -4,
-   "score": 93,
-   "score_gain": 65,
-   "comment_gain": 19,
-   "hours_between": 3.54,
-   "points_per_hour": 18.4,
-   "gain_since_first_seen": 65,
-   "first_seen": "2026-12-26T20:06:08Z"
+   "story_id": 51066178,
+   "title": "C/C++: Faster Than Light Compiler",
+   "url": "https://rysana.com/ftlc",
+   "domain": "rysana.com",
+   "rank": 47,
+   "rank_change": -41,
+   "score": 133,
+   "score_gain": 60,
+   "comment_gain": 67,
+   "hours_between": 5.97,
+   "points_per_hour": 10.1,
+   "gain_since_first_seen": 60,
+   "first_seen": "2026-12-26T23:38:25Z"
   }
  ],
  "score_trajectories": [
+  {
+   "story_id": 51053815,
+   "ts": "2026-12-26T20:06:08Z",
+   "score": 88,
+   "rank": 8
+  },
+  {
+   "story_id": 51053815,
+   "ts": "2026-12-26T23:38:25Z",
+   "score": 184,
+   "rank": 12
+  },
+  {
+   "story_id": 51053815,
+   "ts": "2026-12-27T05:36:22Z",
+   "score": 262,
+   "rank": 20
+  },
+  {
+   "story_id": 51055663,
+   "ts": "2026-12-26T20:06:08Z",
+   "score": 124,
+   "rank": 2
+  },
+  {
+   "story_id": 51055663,
+   "ts": "2026-12-26T23:38:25Z",
+   "score": 224,
+   "rank": 4
+  },
+  {
+   "story_id": 51055663,
+   "ts": "2026-12-27T05:36:22Z",
+   "score": 289,
+   "rank": 13
+  },
   {
    "story_id": 51061657,
    "ts": "2026-12-26T20:06:08Z",
@@ -358,6 +394,12 @@
    "ts": "2026-12-26T23:38:25Z",
    "score": 229,
    "rank": 11
+  },
+  {
+   "story_id": 51061657,
+   "ts": "2026-12-27T05:36:22Z",
+   "score": 333,
+   "rank": 17
   },
   {
    "story_id": 51061881,
@@ -372,16 +414,10 @@
    "rank": 5
   },
   {
-   "story_id": 51062162,
-   "ts": "2026-12-26T20:06:08Z",
-   "score": 373,
-   "rank": 18
-  },
-  {
-   "story_id": 51062162,
-   "ts": "2026-12-26T23:38:25Z",
-   "score": 500,
-   "rank": 33
+   "story_id": 51061881,
+   "ts": "2026-12-27T05:36:22Z",
+   "score": 1526,
+   "rank": 5
   },
   {
    "story_id": 51062875,
@@ -396,60 +432,54 @@
    "rank": 1
   },
   {
-   "story_id": 51063238,
-   "ts": "2026-12-26T20:06:08Z",
-   "score": 158,
-   "rank": 26
-  },
-  {
-   "story_id": 51063238,
-   "ts": "2026-12-26T23:38:25Z",
-   "score": 262,
-   "rank": 37
+   "story_id": 51062875,
+   "ts": "2026-12-27T05:36:22Z",
+   "score": 912,
+   "rank": 1
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 69,
-   "avg_score": 232.6,
-   "median_score": 166.0
+   "stories": 71,
+   "avg_score": 228.4,
+   "median_score": 152.0
   },
   {
    "hour": 1,
-   "stories": 49,
-   "avg_score": 252.0,
-   "median_score": 195.0
+   "stories": 51,
+   "avg_score": 242.9,
+   "median_score": 186.0
   },
   {
    "hour": 2,
-   "stories": 50,
-   "avg_score": 268.1,
-   "median_score": 172.0
+   "stories": 57,
+   "avg_score": 239.1,
+   "median_score": 157.0
   },
   {
    "hour": 3,
-   "stories": 61,
-   "avg_score": 193.4,
-   "median_score": 144.0
+   "stories": 63,
+   "avg_score": 187.8,
+   "median_score": 141.0
   },
   {
    "hour": 4,
-   "stories": 46,
-   "avg_score": 205.5,
-   "median_score": 143.5
+   "stories": 50,
+   "avg_score": 190.0,
+   "median_score": 128.5
   },
   {
    "hour": 5,
-   "stories": 52,
-   "avg_score": 211.0,
-   "median_score": 147.5
+   "stories": 54,
+   "avg_score": 203.3,
+   "median_score": 134.5
   },
   {
    "hour": 6,
    "stories": 40,
-   "avg_score": 269.5,
-   "median_score": 140.0
+   "avg_score": 271.1,
+   "median_score": 150.0
   },
   {
    "hour": 7,
@@ -459,8 +489,8 @@
   },
   {
    "hour": 8,
-   "stories": 49,
-   "avg_score": 292.3,
+   "stories": 50,
+   "avg_score": 288.0,
    "median_score": 177.0
   },
   {
@@ -472,49 +502,49 @@
   {
    "hour": 10,
    "stories": 64,
-   "avg_score": 246.6,
+   "avg_score": 246.9,
    "median_score": 165.0
   },
   {
    "hour": 11,
    "stories": 67,
-   "avg_score": 282.9,
-   "median_score": 142.0
+   "avg_score": 283.4,
+   "median_score": 144.0
   },
   {
    "hour": 12,
-   "stories": 113,
-   "avg_score": 253.2,
-   "median_score": 91.0
+   "stories": 114,
+   "avg_score": 251.1,
+   "median_score": 90.5
   },
   {
    "hour": 13,
-   "stories": 125,
-   "avg_score": 205.5,
-   "median_score": 122.0
+   "stories": 126,
+   "avg_score": 204.1,
+   "median_score": 121.5
   },
   {
    "hour": 14,
    "stories": 177,
-   "avg_score": 229.9,
+   "avg_score": 230.5,
    "median_score": 111.0
   },
   {
    "hour": 15,
    "stories": 169,
-   "avg_score": 191.2,
+   "avg_score": 193.7,
    "median_score": 100.0
   },
   {
    "hour": 16,
-   "stories": 152,
-   "avg_score": 203.4,
+   "stories": 153,
+   "avg_score": 204.0,
    "median_score": 76.0
   },
   {
    "hour": 17,
    "stories": 176,
-   "avg_score": 207.4,
+   "avg_score": 207.8,
    "median_score": 93.0
   },
   {
@@ -526,140 +556,140 @@
   {
    "hour": 19,
    "stories": 131,
-   "avg_score": 240.3,
-   "median_score": 98.0
+   "avg_score": 241.0,
+   "median_score": 100.0
   },
   {
    "hour": 20,
-   "stories": 100,
-   "avg_score": 195.4,
-   "median_score": 90.5
+   "stories": 101,
+   "avg_score": 196.8,
+   "median_score": 96.0
   },
   {
    "hour": 21,
    "stories": 104,
-   "avg_score": 200.3,
-   "median_score": 96.5
+   "avg_score": 200.9,
+   "median_score": 97.5
   },
   {
    "hour": 22,
    "stories": 75,
-   "avg_score": 168.5,
-   "median_score": 68.0
+   "avg_score": 169.0,
+   "median_score": 77.0
   },
   {
    "hour": 23,
    "stories": 51,
-   "avg_score": 352.6,
+   "avg_score": 353.5,
    "median_score": 194.0
   }
  ],
  "keywords": [
   {
-   "word": "security",
-   "stories": 3,
-   "total_score": 327
+   "word": "something",
+   "stories": 2,
+   "total_score": 1536
   },
   {
-   "word": "era",
+   "word": "anything",
    "stories": 2,
-   "total_score": 1103
+   "total_score": 1534
   },
   {
-   "word": "frontier",
+   "word": "open",
    "stories": 2,
-   "total_score": 907
-  },
-  {
-   "word": "reading",
-   "stories": 2,
-   "total_score": 868
-  },
-  {
-   "word": "have",
-   "stories": 2,
-   "total_score": 677
-  },
-  {
-   "word": "skills",
-   "stories": 2,
-   "total_score": 510
-  },
-  {
-   "word": "faster",
-   "stories": 2,
-   "total_score": 377
+   "total_score": 919
   },
   {
    "word": "doesn",
    "stories": 2,
-   "total_score": 250
+   "total_score": 350
+  },
+  {
+   "word": "compute",
+   "stories": 2,
+   "total_score": 349
   },
   {
    "word": "network",
    "stories": 2,
-   "total_score": 246
+   "total_score": 339
   },
   {
-   "word": "incident",
+   "word": "security",
    "stories": 2,
-   "total_score": 211
+   "total_score": 261
   },
   {
-   "word": "llms",
+   "word": "built",
    "stories": 2,
-   "total_score": 182
+   "total_score": 161
   },
   {
-   "word": "yet",
+   "word": "hosting",
    "stories": 2,
-   "total_score": 164
+   "total_score": 150
   },
   {
-   "word": "run",
+   "word": "works",
    "stories": 2,
-   "total_score": 133
-  },
-  {
-   "word": "compiler",
-   "stories": 2,
-   "total_score": 94
-  },
-  {
-   "word": "freenet",
-   "stories": 1,
-   "total_score": 1374
-  },
-  {
-   "word": "anything",
-   "stories": 1,
-   "total_score": 1167
+   "total_score": 46
   },
   {
    "word": "building",
    "stories": 1,
-   "total_score": 1167
+   "total_score": 1526
   },
   {
    "word": "everyone",
    "stories": 1,
-   "total_score": 1167
+   "total_score": 1526
   },
   {
-   "word": "something",
+   "word": "approximately",
    "stories": 1,
-   "total_score": 1167
+   "total_score": 912
   },
   {
-   "word": "end",
+   "word": "arrives",
    "stories": 1,
-   "total_score": 945
+   "total_score": 912
+  },
+  {
+   "word": "frontier",
+   "stories": 1,
+   "total_score": 912
+  },
+  {
+   "word": "laptop",
+   "stories": 1,
+   "total_score": 912
+  },
+  {
+   "word": "later",
+   "stories": 1,
+   "total_score": 912
+  },
+  {
+   "word": "models",
+   "stories": 1,
+   "total_score": 912
+  },
+  {
+   "word": "months",
+   "stories": 1,
+   "total_score": 912
+  },
+  {
+   "word": "sized",
+   "stories": 1,
+   "total_score": 912
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 14
+   "stories": 23
   },
   {
    "bucket": "50-99",
@@ -667,22 +697,22 @@
   },
   {
    "bucket": "100-249",
-   "stories": 18
+   "stories": 11
   },
   {
    "bucket": "250-499",
-   "stories": 2
+   "stories": 3
   },
   {
    "bucket": "500+",
-   "stories": 6
+   "stories": 3
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 199,
-   "total_score": 41542
+   "stories": 204,
+   "total_score": 41706
   },
   {
    "domain": "twitter.com",
@@ -697,7 +727,7 @@
   {
    "domain": "arxiv.org",
    "stories": 17,
-   "total_score": 2368
+   "total_score": 2383
   },
   {
    "domain": "youtube.com",
@@ -740,14 +770,26 @@
   {
    "author": "theanonymousone",
    "stories": 20,
-   "total_score": 5873,
-   "avg_score": 294.0
+   "total_score": 5951,
+   "avg_score": 298.0
   },
   {
    "author": "acossta",
    "stories": 19,
-   "total_score": 4891,
-   "avg_score": 257.0
+   "total_score": 4932,
+   "avg_score": 260.0
+  },
+  {
+   "author": "todsacerdoti",
+   "stories": 19,
+   "total_score": 3687,
+   "avg_score": 194.0
+  },
+  {
+   "author": "gmays",
+   "stories": 19,
+   "total_score": 2845,
+   "avg_score": 150.0
   },
   {
    "author": "zdw",
@@ -762,12 +804,6 @@
    "avg_score": 168.0
   },
   {
-   "author": "gmays",
-   "stories": 18,
-   "total_score": 2828,
-   "avg_score": 157.0
-  },
-  {
    "author": "speckx",
    "stories": 18,
    "total_score": 2274,
@@ -778,12 +814,6 @@
    "stories": 18,
    "total_score": 1403,
    "avg_score": 78.0
-  },
-  {
-   "author": "todsacerdoti",
-   "stories": 17,
-   "total_score": 3631,
-   "avg_score": 214.0
   },
   {
    "author": "DeepLogin",
@@ -1080,6 +1110,12 @@
    "stories": 50,
    "avg_score": 192.4,
    "rolling_7d_avg": 252.7
+  },
+  {
+   "day": "2026-12-27",
+   "stories": 50,
+   "avg_score": 134.1,
+   "rolling_7d_avg": 227.4
   }
  ]
 }
