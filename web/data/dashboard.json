@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2026-12-28T18:57:27.884927+00:00",
-  "duration_s": 0.43,
+  "finished_at": "2026-12-29T02:56:14.681545+00:00",
+  "duration_s": 0.76,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 11396,
+  "raw_bytes": 10357,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,366 +72,360 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2026-12-28T18:57:27+00:00",
-  "oldest_story": "2026-12-23T18:38:31+00:00",
-  "newest_story": "2026-12-28T18:28:15+00:00",
-  "total_points": 13110,
-  "unique_authors": 49,
-  "days_of_history": 50,
-  "stories_in_history": 2244,
-  "runs_observed": 119,
-  "parquet_bytes": 15484
+  "snapshot_ts": "2026-12-29T02:56:13+00:00",
+  "oldest_story": "2026-12-24T12:23:51+00:00",
+  "newest_story": "2026-12-29T02:29:01+00:00",
+  "total_points": 12430,
+  "unique_authors": 48,
+  "days_of_history": 51,
+  "stories_in_history": 2277,
+  "runs_observed": 120,
+  "parquet_bytes": 17951
  },
  "top_stories": [
   {
-   "rank": 14,
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "domain": "twitter.com",
-   "author": "stefan_",
-   "score": 2386,
-   "comment_count": 667,
-   "age_hours": 16.4,
-   "points_per_hour": 145.3
-  },
-  {
-   "rank": 35,
-   "title": "Pulling up the ladder, locking down the future",
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "domain": "joshstrange.com",
-   "author": "joshstrange",
-   "score": 1617,
-   "comment_count": 673,
-   "age_hours": 27.9,
-   "points_per_hour": 57.9
-  },
-  {
-   "rank": 6,
+   "rank": 24,
    "title": "Anthropic is stealing researchers' work and banning their accounts?",
    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
    "domain": "twitter.com",
    "author": "helsinkiandrew",
-   "score": 1238,
-   "comment_count": 404,
-   "age_hours": 6.4,
-   "points_per_hour": 194.9
+   "score": 1867,
+   "comment_count": 544,
+   "age_hours": 14.3,
+   "points_per_hour": 130.3
   },
   {
-   "rank": 8,
-   "title": "Writing Leads to Thinking",
-   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-   "domain": "historians.org",
-   "author": "pavel_lishin",
-   "score": 734,
-   "comment_count": 178,
-   "age_hours": 16.0,
-   "points_per_hour": 46.0
+   "rank": 3,
+   "title": "Time to DeClaude",
+   "url": "https://de-claude.net/",
+   "domain": "de-claude.net",
+   "author": "hdjY28",
+   "score": 1304,
+   "comment_count": 288,
+   "age_hours": 6.3,
+   "points_per_hour": 205.8
   },
   {
-   "rank": 32,
-   "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-   "url": "https://axxzywastaken.github.io/aurora-feed/",
-   "domain": "axxzywastaken.github.io",
-   "author": "cwaffles",
-   "score": 723,
-   "comment_count": 347,
-   "age_hours": 18.0,
-   "points_per_hour": 40.1
-  },
-  {
-   "rank": 30,
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "url": "http://chunkofcoal.com/posts/gpu-json/",
-   "domain": "chunkofcoal.com",
-   "author": "matthewmatthew",
-   "score": 644,
-   "comment_count": 108,
-   "age_hours": 26.1,
-   "points_per_hour": 24.7
-  },
-  {
-   "rank": 19,
+   "rank": 29,
    "title": "US launches airstrikes on Cuba",
    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
    "domain": "apnews.com",
    "author": "flexie",
-   "score": 478,
-   "comment_count": 1442,
-   "age_hours": 11.3,
-   "points_per_hour": 42.3
+   "score": 918,
+   "comment_count": 2040,
+   "age_hours": 19.3,
+   "points_per_hour": 47.6
   },
   {
-   "rank": 36,
-   "title": "I Give Up on Games",
-   "url": "https://ivysly.com/blog/i-give-up-on-games",
-   "domain": "ivysly.com",
-   "author": "Fraterkes",
-   "score": 416,
-   "comment_count": 395,
-   "age_hours": 8.1,
-   "points_per_hour": 51.2
+   "rank": 47,
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "domain": "historians.org",
+   "author": "pavel_lishin",
+   "score": 813,
+   "comment_count": 190,
+   "age_hours": 24.0,
+   "points_per_hour": 33.9
   },
   {
-   "rank": 3,
+   "rank": 8,
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "domain": "github.com",
+   "author": "prototo3",
+   "score": 733,
+   "comment_count": 258,
+   "age_hours": 6.3,
+   "points_per_hour": 116.0
+  },
+  {
+   "rank": 1,
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "domain": "github.com",
+   "author": "_doctor_love",
+   "score": 646,
+   "comment_count": 106,
+   "age_hours": 10.1,
+   "points_per_hour": 64.2
+  },
+  {
+   "rank": 9,
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "domain": "lwn.net",
+   "author": "LawnGnome",
+   "score": 644,
+   "comment_count": 318,
+   "age_hours": 6.7,
+   "points_per_hour": 96.6
+  },
+  {
+   "rank": 13,
    "title": "OpenSSH 10.7",
    "url": "https://www.openssh.org/releasenotes.html",
    "domain": "openssh.org",
    "author": "hellcow",
-   "score": 388,
-   "comment_count": 92,
-   "age_hours": 5.3,
-   "points_per_hour": 73.7
+   "score": 525,
+   "comment_count": 143,
+   "age_hours": 13.2,
+   "points_per_hour": 39.6
   },
   {
-   "rank": 24,
-   "title": "SomebodyGPT \u2013 Humans Replace AI",
-   "url": "https://somebodygpt.com/",
-   "domain": "somebodygpt.com",
-   "author": "djbonka",
-   "score": 341,
-   "comment_count": 158,
+   "rank": 4,
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "domain": "lava.security",
+   "author": "geerlingguy",
+   "score": 458,
+   "comment_count": 103,
+   "age_hours": 9.9,
+   "points_per_hour": 46.2
+  },
+  {
+   "rank": 25,
+   "title": "Fraude \u2013 Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "domain": "edison-land.github.io",
+   "author": "hdjY28",
+   "score": 424,
+   "comment_count": 87,
    "age_hours": 6.3,
-   "points_per_hour": 54.2
+   "points_per_hour": 67.6
   }
  ],
  "rising_stories": [
   {
-   "story_id": 51080837,
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "story_id": 51086611,
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
    "domain": "twitter.com",
-   "rank": 14,
-   "rank_change": -9,
-   "score": 2386,
-   "score_gain": 1615,
-   "comment_gain": 454,
-   "hours_between": 12.74,
-   "points_per_hour": 126.8,
-   "gain_since_first_seen": 1615,
-   "first_seen": "2026-12-28T06:13:11Z"
+   "rank": 24,
+   "rank_change": -18,
+   "score": 1867,
+   "score_gain": 629,
+   "comment_gain": 140,
+   "hours_between": 7.98,
+   "points_per_hour": 78.8,
+   "gain_since_first_seen": 629,
+   "first_seen": "2026-12-28T18:57:27Z"
   },
   {
-   "story_id": 51081074,
-   "title": "Writing Leads to Thinking",
-   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-   "domain": "historians.org",
-   "rank": 8,
-   "rank_change": -6,
-   "score": 734,
-   "score_gain": 601,
-   "comment_gain": 157,
-   "hours_between": 12.74,
-   "points_per_hour": 47.2,
-   "gain_since_first_seen": 601,
-   "first_seen": "2026-12-28T06:13:11Z"
+   "story_id": 51083354,
+   "title": "US launches airstrikes on Cuba",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "domain": "apnews.com",
+   "rank": 29,
+   "rank_change": -10,
+   "score": 918,
+   "score_gain": 440,
+   "comment_gain": 598,
+   "hours_between": 7.98,
+   "points_per_hour": 55.1,
+   "gain_since_first_seen": 440,
+   "first_seen": "2026-12-28T18:57:27Z"
   },
   {
-   "story_id": 51080048,
-   "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-   "url": "https://axxzywastaken.github.io/aurora-feed/",
-   "domain": "axxzywastaken.github.io",
-   "rank": 32,
-   "rank_change": -31,
-   "score": 723,
-   "score_gain": 380,
-   "comment_gain": 163,
-   "hours_between": 12.74,
-   "points_per_hour": 29.8,
-   "gain_since_first_seen": 380,
-   "first_seen": "2026-12-28T06:13:11Z"
+   "story_id": 51090336,
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "domain": "github.com",
+   "rank": 1,
+   "rank_change": 0,
+   "score": 646,
+   "score_gain": 392,
+   "comment_gain": 45,
+   "hours_between": 7.98,
+   "points_per_hour": 49.1,
+   "gain_since_first_seen": 392,
+   "first_seen": "2026-12-28T18:57:27Z"
   },
   {
-   "story_id": 51074546,
-   "title": "Pulling up the ladder, locking down the future",
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "domain": "joshstrange.com",
-   "rank": 35,
+   "story_id": 51090466,
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "domain": "lava.security",
+   "rank": 4,
+   "rank_change": -2,
+   "score": 458,
+   "score_gain": 334,
+   "comment_gain": 77,
+   "hours_between": 7.98,
+   "points_per_hour": 41.9,
+   "gain_since_first_seen": 334,
+   "first_seen": "2026-12-28T18:57:27Z"
+  },
+  {
+   "story_id": 51090253,
+   "title": "Geoffrey Hinton wants open weights banned",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "domain": "thenextweb.com",
+   "rank": 46,
+   "rank_change": -34,
+   "score": 280,
+   "score_gain": 207,
+   "comment_gain": 244,
+   "hours_between": 7.98,
+   "points_per_hour": 25.9,
+   "gain_since_first_seen": 207,
+   "first_seen": "2026-12-28T18:57:27Z"
+  },
+  {
+   "story_id": 51087429,
+   "title": "OpenSSH 10.7",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "domain": "openssh.org",
+   "rank": 13,
+   "rank_change": -10,
+   "score": 525,
+   "score_gain": 137,
+   "comment_gain": 51,
+   "hours_between": 7.98,
+   "points_per_hour": 17.2,
+   "gain_since_first_seen": 137,
+   "first_seen": "2026-12-28T18:57:27Z"
+  },
+  {
+   "story_id": 51036649,
+   "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+   "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+   "domain": "nytimes.com",
+   "rank": 20,
+   "rank_change": -15,
+   "score": 258,
+   "score_gain": 134,
+   "comment_gain": 40,
+   "hours_between": 7.98,
+   "points_per_hour": 16.8,
+   "gain_since_first_seen": 134,
+   "first_seen": "2026-12-28T18:57:27Z"
+  },
+  {
+   "story_id": 51091536,
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "domain": "bleepingcomputer.com",
+   "rank": 48,
    "rank_change": -32,
-   "score": 1617,
-   "score_gain": 308,
-   "comment_gain": 98,
-   "hours_between": 12.74,
-   "points_per_hour": 24.2,
-   "gain_since_first_seen": 1193,
-   "first_seen": "2026-12-27T20:38:09Z"
+   "score": 150,
+   "score_gain": 124,
+   "comment_gain": 22,
+   "hours_between": 7.98,
+   "points_per_hour": 15.5,
+   "gain_since_first_seen": 124,
+   "first_seen": "2026-12-28T18:57:27Z"
   },
   {
-   "story_id": 51081476,
-   "title": "University of Arizona Systems Down After Cybersecurity Incident",
-   "url": "https://it.arizona.edu/incident",
-   "domain": "it.arizona.edu",
+   "story_id": 51089265,
+   "title": "QBasically",
+   "url": "https://www.qbasically.com/",
+   "domain": "qbasically.com",
+   "rank": 21,
+   "rank_change": -14,
+   "score": 222,
+   "score_gain": 122,
+   "comment_gain": 50,
+   "hours_between": 7.98,
+   "points_per_hour": 15.3,
+   "gain_since_first_seen": 122,
+   "first_seen": "2026-12-28T18:57:27Z"
+  },
+  {
+   "story_id": 51086990,
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "domain": "events.ccc.de",
    "rank": 23,
    "rank_change": -19,
-   "score": 210,
-   "score_gain": 173,
-   "comment_gain": 21,
-   "hours_between": 12.74,
-   "points_per_hour": 13.6,
-   "gain_since_first_seen": 173,
-   "first_seen": "2026-12-28T06:13:11Z"
-  },
-  {
-   "story_id": 51080177,
-   "title": "Ask HN: What are you building in your Christmas holidays?",
-   "url": null,
-   "domain": null,
-   "rank": 26,
-   "rank_change": -19,
-   "score": 229,
-   "score_gain": 163,
-   "comment_gain": 439,
-   "hours_between": 12.74,
-   "points_per_hour": 12.8,
-   "gain_since_first_seen": 163,
-   "first_seen": "2026-12-28T06:13:11Z"
-  },
-  {
-   "story_id": 51081936,
-   "title": "FM Radio Cartridge for Game Boy",
-   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-   "domain": "epbarger.github.io",
-   "rank": 42,
-   "rank_change": -34,
-   "score": 155,
-   "score_gain": 139,
-   "comment_gain": 22,
-   "hours_between": 12.74,
-   "points_per_hour": 10.9,
-   "gain_since_first_seen": 139,
-   "first_seen": "2026-12-28T06:13:11Z"
-  },
-  {
-   "story_id": 51075712,
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "url": "http://chunkofcoal.com/posts/gpu-json/",
-   "domain": "chunkofcoal.com",
-   "rank": 30,
-   "rank_change": -20,
-   "score": 644,
-   "score_gain": 112,
-   "comment_gain": 13,
-   "hours_between": 12.74,
-   "points_per_hour": 8.8,
-   "gain_since_first_seen": 357,
-   "first_seen": "2026-12-27T20:38:09Z"
-  },
-  {
-   "story_id": 51079983,
-   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-   "url": "https://status.ansible.community",
-   "domain": "status.ansible.community",
-   "rank": 29,
-   "rank_change": -23,
-   "score": 226,
-   "score_gain": 110,
-   "comment_gain": 44,
-   "hours_between": 12.74,
-   "points_per_hour": 8.6,
-   "gain_since_first_seen": 110,
-   "first_seen": "2026-12-28T06:13:11Z"
-  },
-  {
-   "story_id": 51080911,
-   "title": "My Little Software Factory",
-   "url": "https://obryant.dev/p/little-software-factory/",
-   "domain": "obryant.dev",
-   "rank": 45,
-   "rank_change": -31,
-   "score": 139,
-   "score_gain": 108,
-   "comment_gain": 45,
-   "hours_between": 12.74,
-   "points_per_hour": 8.5,
-   "gain_since_first_seen": 108,
-   "first_seen": "2026-12-28T06:13:11Z"
+   "score": 287,
+   "score_gain": 92,
+   "comment_gain": 42,
+   "hours_between": 7.98,
+   "points_per_hour": 11.5,
+   "gain_since_first_seen": 92,
+   "first_seen": "2026-12-28T18:57:27Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 51074546,
-   "ts": "2026-12-27T20:38:09Z",
-   "score": 424,
-   "rank": 2
-  },
-  {
-   "story_id": 51074546,
-   "ts": "2026-12-28T06:13:11Z",
-   "score": 1309,
-   "rank": 3
-  },
-  {
-   "story_id": 51074546,
+   "story_id": 51083354,
    "ts": "2026-12-28T18:57:27Z",
-   "score": 1617,
-   "rank": 35
+   "score": 478,
+   "rank": 19
   },
   {
-   "story_id": 51080048,
-   "ts": "2026-12-28T06:13:11Z",
-   "score": 343,
+   "story_id": 51083354,
+   "ts": "2026-12-29T02:56:13Z",
+   "score": 918,
+   "rank": 29
+  },
+  {
+   "story_id": 51086611,
+   "ts": "2026-12-28T18:57:27Z",
+   "score": 1238,
+   "rank": 6
+  },
+  {
+   "story_id": 51086611,
+   "ts": "2026-12-29T02:56:13Z",
+   "score": 1867,
+   "rank": 24
+  },
+  {
+   "story_id": 51090253,
+   "ts": "2026-12-28T18:57:27Z",
+   "score": 73,
+   "rank": 12
+  },
+  {
+   "story_id": 51090253,
+   "ts": "2026-12-29T02:56:13Z",
+   "score": 280,
+   "rank": 46
+  },
+  {
+   "story_id": 51090336,
+   "ts": "2026-12-28T18:57:27Z",
+   "score": 254,
    "rank": 1
   },
   {
-   "story_id": 51080048,
+   "story_id": 51090336,
+   "ts": "2026-12-29T02:56:13Z",
+   "score": 646,
+   "rank": 1
+  },
+  {
+   "story_id": 51090466,
    "ts": "2026-12-28T18:57:27Z",
-   "score": 723,
-   "rank": 32
-  },
-  {
-   "story_id": 51080837,
-   "ts": "2026-12-28T06:13:11Z",
-   "score": 771,
-   "rank": 5
-  },
-  {
-   "story_id": 51080837,
-   "ts": "2026-12-28T18:57:27Z",
-   "score": 2386,
-   "rank": 14
-  },
-  {
-   "story_id": 51081074,
-   "ts": "2026-12-28T06:13:11Z",
-   "score": 133,
+   "score": 124,
    "rank": 2
   },
   {
-   "story_id": 51081074,
-   "ts": "2026-12-28T18:57:27Z",
-   "score": 734,
-   "rank": 8
-  },
-  {
-   "story_id": 51081476,
-   "ts": "2026-12-28T06:13:11Z",
-   "score": 37,
+   "story_id": 51090466,
+   "ts": "2026-12-29T02:56:13Z",
+   "score": 458,
    "rank": 4
-  },
-  {
-   "story_id": 51081476,
-   "ts": "2026-12-28T18:57:27Z",
-   "score": 210,
-   "rank": 23
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 74,
-   "avg_score": 231.9,
-   "median_score": 159.0
+   "stories": 76,
+   "avg_score": 226.4,
+   "median_score": 145.0
   },
   {
    "hour": 1,
-   "stories": 52,
-   "avg_score": 245.0,
-   "median_score": 190.5
+   "stories": 57,
+   "avg_score": 227.0,
+   "median_score": 175.0
   },
   {
    "hour": 2,
-   "stories": 54,
-   "avg_score": 314.0,
-   "median_score": 187.0
+   "stories": 56,
+   "avg_score": 305.4,
+   "median_score": 184.5
   },
   {
    "hour": 3,
@@ -460,19 +454,19 @@
   {
    "hour": 7,
    "stories": 36,
-   "avg_score": 233.1,
+   "avg_score": 245.4,
    "median_score": 141.5
   },
   {
    "hour": 8,
    "stories": 51,
-   "avg_score": 286.6,
-   "median_score": 177.0
+   "avg_score": 288.2,
+   "median_score": 182.0
   },
   {
    "hour": 9,
    "stories": 45,
-   "avg_score": 228.4,
+   "avg_score": 229.4,
    "median_score": 148.0
   },
   {
@@ -489,216 +483,216 @@
   },
   {
    "hour": 12,
-   "stories": 121,
-   "avg_score": 255.3,
-   "median_score": 93.0
+   "stories": 122,
+   "avg_score": 260.1,
+   "median_score": 92.0
   },
   {
    "hour": 13,
    "stories": 130,
-   "avg_score": 206.3,
+   "avg_score": 208.0,
    "median_score": 127.5
   },
   {
    "hour": 14,
-   "stories": 181,
-   "avg_score": 225.7,
-   "median_score": 108.0
+   "stories": 182,
+   "avg_score": 224.5,
+   "median_score": 106.5
   },
   {
    "hour": 15,
    "stories": 176,
-   "avg_score": 200.1,
-   "median_score": 100.5
+   "avg_score": 200.8,
+   "median_score": 101.5
   },
   {
    "hour": 16,
    "stories": 160,
-   "avg_score": 203.2,
-   "median_score": 74.5
+   "avg_score": 206.9,
+   "median_score": 75.5
   },
   {
    "hour": 17,
    "stories": 179,
-   "avg_score": 205.2,
+   "avg_score": 207.4,
    "median_score": 92.0
   },
   {
    "hour": 18,
    "stories": 167,
-   "avg_score": 270.6,
-   "median_score": 96.0
+   "avg_score": 271.4,
+   "median_score": 98.0
   },
   {
    "hour": 19,
-   "stories": 135,
-   "avg_score": 234.8,
-   "median_score": 94.0
+   "stories": 141,
+   "avg_score": 232.4,
+   "median_score": 98.0
   },
   {
    "hour": 20,
-   "stories": 102,
-   "avg_score": 199.5,
-   "median_score": 94.5
+   "stories": 110,
+   "avg_score": 215.6,
+   "median_score": 100.0
   },
   {
    "hour": 21,
-   "stories": 106,
-   "avg_score": 200.3,
-   "median_score": 97.5
+   "stories": 108,
+   "avg_score": 197.4,
+   "median_score": 96.5
   },
   {
    "hour": 22,
-   "stories": 75,
-   "avg_score": 168.5,
-   "median_score": 68.0
+   "stories": 78,
+   "avg_score": 164.0,
+   "median_score": 67.0
   },
   {
    "hour": 23,
-   "stories": 52,
-   "avg_score": 346.4,
-   "median_score": 194.0
+   "stories": 55,
+   "avg_score": 329.2,
+   "median_score": 178.0
   }
  ],
  "keywords": [
   {
-   "word": "down",
-   "stories": 3,
-   "total_score": 2053
-  },
-  {
    "word": "anthropic",
    "stories": 2,
-   "total_score": 3624
-  },
-  {
-   "word": "researchers",
-   "stories": 2,
-   "total_score": 1395
+   "total_score": 2291
   },
   {
    "word": "thinking",
    "stories": 2,
-   "total_score": 898
+   "total_score": 1005
   },
   {
-   "word": "ansible",
+   "word": "claude",
    "stories": 2,
-   "total_score": 350
-  },
-  {
-   "word": "software",
-   "stories": 2,
-   "total_score": 169
-  },
-  {
-   "word": "nets",
-   "stories": 2,
-   "total_score": 151
-  },
-  {
-   "word": "neural",
-   "stories": 2,
-   "total_score": 151
+   "total_score": 827
   },
   {
    "word": "breach",
    "stories": 2,
-   "total_score": 150
+   "total_score": 608
+  },
+  {
+   "word": "test",
+   "stories": 2,
+   "total_score": 352
+  },
+  {
+   "word": "open",
+   "stories": 2,
+   "total_score": 312
+  },
+  {
+   "word": "music",
+   "stories": 2,
+   "total_score": 196
+  },
+  {
+   "word": "source",
+   "stories": 2,
+   "total_score": 190
+  },
+  {
+   "word": "after",
+   "stories": 2,
+   "total_score": 164
+  },
+  {
+   "word": "model",
+   "stories": 2,
+   "total_score": 134
   },
   {
    "word": "file",
    "stories": 2,
-   "total_score": 80
+   "total_score": 79
   },
   {
-   "word": "claude",
-   "stories": 1,
-   "total_score": 2386
+   "word": "video",
+   "stories": 2,
+   "total_score": 50
   },
   {
-   "word": "confirms",
+   "word": "accounts",
    "stories": 1,
-   "total_score": 2386
+   "total_score": 1867
   },
   {
-   "word": "desktop",
+   "word": "banning",
    "stories": 1,
-   "total_score": 2386
+   "total_score": 1867
   },
   {
-   "word": "engineer",
+   "word": "researchers",
    "stories": 1,
-   "total_score": 2386
+   "total_score": 1867
   },
   {
-   "word": "putting",
+   "word": "stealing",
    "stories": 1,
-   "total_score": 2386
+   "total_score": 1867
   },
   {
-   "word": "trojan",
+   "word": "work",
    "stories": 1,
-   "total_score": 2386
+   "total_score": 1867
   },
   {
-   "word": "future",
+   "word": "check",
    "stories": 1,
-   "total_score": 1617
+   "total_score": 1466
   },
   {
-   "word": "ladder",
+   "word": "declaude",
    "stories": 1,
-   "total_score": 1617
+   "total_score": 1304
   },
   {
-   "word": "locking",
+   "word": "time",
    "stories": 1,
-   "total_score": 1617
-  },
-  {
-   "word": "pulling",
-   "stories": 1,
-   "total_score": 1617
+   "total_score": 1304
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 15
+   "stories": 16
   },
   {
    "bucket": "50-99",
-   "stories": 5
+   "stories": 9
   },
   {
    "bucket": "100-249",
-   "stories": 18
+   "stories": 10
   },
   {
    "bucket": "250-499",
-   "stories": 6
+   "stories": 7
   },
   {
    "bucket": "500+",
-   "stories": 6
+   "stories": 8
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 205,
-   "total_score": 42078
+   "stories": 209,
+   "total_score": 43329
   },
   {
    "domain": "twitter.com",
    "stories": 39,
-   "total_score": 17354
+   "total_score": 17983
   },
   {
    "domain": "nytimes.com",
    "stories": 21,
-   "total_score": 3527
+   "total_score": 3661
   },
   {
    "domain": "arxiv.org",
@@ -721,27 +715,27 @@
    "total_score": 7231
   },
   {
+   "domain": "science.org",
+   "stories": 13,
+   "total_score": 2935
+  },
+  {
    "domain": "blog.google",
    "stories": 12,
    "total_score": 5486
   },
   {
-   "domain": "science.org",
-   "stories": 12,
-   "total_score": 2892
-  },
-  {
    "domain": "apnews.com",
    "stories": 10,
-   "total_score": 5300
+   "total_score": 5740
   }
  ],
  "top_authors": [
   {
    "author": "surprisetalk",
-   "stories": 29,
-   "total_score": 5497,
-   "avg_score": 190.0
+   "stories": 30,
+   "total_score": 5515,
+   "avg_score": 184.0
   },
   {
    "author": "theanonymousone",
@@ -1098,6 +1092,12 @@
    "stories": 50,
    "avg_score": 262.2,
    "rolling_7d_avg": 240.9
+  },
+  {
+   "day": "2026-12-29",
+   "stories": 50,
+   "avg_score": 248.6,
+   "rolling_7d_avg": 227.9
   }
  ]
 }
