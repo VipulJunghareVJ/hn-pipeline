@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2027-01-01T01:22:26.835554+00:00",
-  "duration_s": 0.59,
+  "finished_at": "2027-01-01T12:43:40.860970+00:00",
+  "duration_s": 0.54,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 11600,
+  "raw_bytes": 12408,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,354 +72,354 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2027-01-01T01:22:26+00:00",
-  "oldest_story": "2026-12-28T14:56:43+00:00",
-  "newest_story": "2027-01-01T00:47:08+00:00",
-  "total_points": 8432,
-  "unique_authors": 47,
+  "snapshot_ts": "2027-01-01T12:43:40+00:00",
+  "oldest_story": "2026-12-28T03:33:53+00:00",
+  "newest_story": "2027-01-01T12:02:37+00:00",
+  "total_points": 10697,
+  "unique_authors": 49,
   "days_of_history": 54,
-  "stories_in_history": 2417,
-  "runs_observed": 128,
-  "parquet_bytes": 17951
+  "stories_in_history": 2423,
+  "runs_observed": 129,
+  "parquet_bytes": 20799
  },
  "top_stories": [
   {
-   "rank": 15,
+   "rank": 35,
    "title": "ChatGPT Desktop uploads local code with training and analytics off",
    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "domain": "mooth.ai",
    "author": "ff00rr",
-   "score": 1302,
-   "comment_count": 463,
-   "age_hours": 10.4,
-   "points_per_hour": 125.8
+   "score": 1421,
+   "comment_count": 490,
+   "age_hours": 21.7,
+   "points_per_hour": 65.5
   },
   {
-   "rank": 29,
-   "title": "Tell HN: Happy New Year",
-   "url": null,
-   "domain": null,
-   "author": "pranshuchittora",
-   "score": 712,
-   "comment_count": 247,
-   "age_hours": 15.2,
-   "points_per_hour": 46.9
-  },
-  {
-   "rank": 8,
+   "rank": 20,
    "title": "Grok 5",
    "url": "https://spacexsi.com/news/grok-5",
    "domain": "spacexsi.com",
    "author": "jdoliner",
-   "score": 670,
-   "comment_count": 472,
-   "age_hours": 4.6,
-   "points_per_hour": 144.2
+   "score": 1055,
+   "comment_count": 731,
+   "age_hours": 16.0,
+   "points_per_hour": 65.9
   },
   {
-   "rank": 3,
+   "rank": 32,
    "title": "Claude Sift Beacon Evidence",
    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
    "domain": "github.com",
    "author": "saaaaaam",
-   "score": 636,
-   "comment_count": 533,
-   "age_hours": 9.0,
-   "points_per_hour": 70.7
+   "score": 916,
+   "comment_count": 613,
+   "age_hours": 20.4,
+   "points_per_hour": 45.0
   },
   {
-   "rank": 2,
+   "rank": 5,
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
    "domain": "river.ai",
    "author": "jasondavies",
-   "score": 555,
+   "score": 908,
+   "comment_count": 227,
+   "age_hours": 18.1,
+   "points_per_hour": 50.1
+  },
+  {
+   "rank": 6,
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": null,
+   "domain": null,
+   "author": "matt3210",
+   "score": 704,
+   "comment_count": 515,
+   "age_hours": 14.2,
+   "points_per_hour": 49.7
+  },
+  {
+   "rank": 2,
+   "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+   "url": "https://thelastshelf.org/",
+   "domain": "thelastshelf.org",
+   "author": "rzk",
+   "score": 675,
+   "comment_count": 137,
+   "age_hours": 17.4,
+   "points_per_hour": 38.8
+  },
+  {
+   "rank": 1,
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "domain": "github.com",
+   "author": "aiunpacks",
+   "score": 525,
    "comment_count": 131,
-   "age_hours": 6.8,
-   "points_per_hour": 81.9
-  },
-  {
-   "rank": 35,
-   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-   "domain": "finance.yahoo.com",
-   "author": "cainxinth",
-   "score": 407,
-   "comment_count": 267,
-   "age_hours": 10.6,
-   "points_per_hour": 38.5
-  },
-  {
-   "rank": 30,
-   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-   "url": "https://twitter.com/thdxr/status/2138493207973376212",
-   "domain": "twitter.com",
-   "author": "babelfish",
-   "score": 332,
-   "comment_count": 128,
-   "age_hours": 4.2,
-   "points_per_hour": 79.7
+   "age_hours": 5.4,
+   "points_per_hour": 97.7
   },
   {
    "rank": 26,
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": null,
+   "domain": null,
+   "author": "Michelangelo11",
+   "score": 408,
+   "comment_count": 257,
+   "age_hours": 14.6,
+   "points_per_hour": 27.9
+  },
+  {
+   "rank": 40,
    "title": "Performance Prompts",
    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
    "domain": "brendangregg.com",
    "author": "mfrw",
-   "score": 307,
-   "comment_count": 54,
-   "age_hours": 13.1,
-   "points_per_hour": 23.4
+   "score": 345,
+   "comment_count": 61,
+   "age_hours": 24.5,
+   "points_per_hour": 14.1
   },
   {
-   "rank": 33,
-   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-   "domain": "f-droid.org",
-   "author": "_ZeD_",
-   "score": 269,
-   "comment_count": 82,
-   "age_hours": 17.6,
-   "points_per_hour": 15.3
-  },
-  {
-   "rank": 21,
+   "rank": 42,
    "title": "\"Good Enough\" Local Inference on Mac",
    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
    "domain": "wwws.nightwatchcybersecurity.com",
    "author": "nwcs",
-   "score": 249,
-   "comment_count": 148,
-   "age_hours": 11.3,
-   "points_per_hour": 22.0
+   "score": 271,
+   "comment_count": 155,
+   "age_hours": 22.7,
+   "points_per_hour": 12.0
   }
  ],
  "rising_stories": [
+  {
+   "story_id": 51139671,
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": null,
+   "domain": null,
+   "rank": 6,
+   "rank_change": -1,
+   "score": 704,
+   "score_gain": 478,
+   "comment_gain": 368,
+   "hours_between": 11.35,
+   "points_per_hour": 42.1,
+   "gain_since_first_seen": 478,
+   "first_seen": "2027-01-01T01:22:26Z"
+  },
+  {
+   "story_id": 51138528,
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "domain": "spacexsi.com",
+   "rank": 20,
+   "rank_change": -12,
+   "score": 1055,
+   "score_gain": 385,
+   "comment_gain": 259,
+   "hours_between": 11.35,
+   "points_per_hour": 33.9,
+   "gain_since_first_seen": 385,
+   "first_seen": "2027-01-01T01:22:26Z"
+  },
+  {
+   "story_id": 51136885,
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "domain": "river.ai",
+   "rank": 5,
+   "rank_change": -3,
+   "score": 908,
+   "score_gain": 353,
+   "comment_gain": 96,
+   "hours_between": 11.35,
+   "points_per_hour": 31.1,
+   "gain_since_first_seen": 353,
+   "first_seen": "2027-01-01T01:22:26Z"
+  },
+  {
+   "story_id": 51139409,
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": null,
+   "domain": null,
+   "rank": 26,
+   "rank_change": -14,
+   "score": 408,
+   "score_gain": 296,
+   "comment_gain": 194,
+   "hours_between": 11.35,
+   "points_per_hour": 26.1,
+   "gain_since_first_seen": 296,
+   "first_seen": "2027-01-01T01:22:26Z"
+  },
+  {
+   "story_id": 51134890,
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "domain": "github.com",
+   "rank": 32,
+   "rank_change": -29,
+   "score": 916,
+   "score_gain": 280,
+   "comment_gain": 80,
+   "hours_between": 11.35,
+   "points_per_hour": 24.7,
+   "gain_since_first_seen": 280,
+   "first_seen": "2027-01-01T01:22:26Z"
+  },
   {
    "story_id": 51133672,
    "title": "ChatGPT Desktop uploads local code with training and analytics off",
    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "domain": "mooth.ai",
-   "rank": 15,
-   "rank_change": -14,
-   "score": 1302,
-   "score_gain": 955,
-   "comment_gain": 325,
-   "hours_between": 9.03,
-   "points_per_hour": 105.8,
-   "gain_since_first_seen": 955,
-   "first_seen": "2026-12-31T16:20:55Z"
-  },
-  {
-   "story_id": 51133483,
-   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-   "domain": "finance.yahoo.com",
    "rank": 35,
-   "rank_change": -21,
-   "score": 407,
-   "score_gain": 336,
-   "comment_gain": 225,
-   "hours_between": 9.03,
-   "points_per_hour": 37.2,
-   "gain_since_first_seen": 336,
+   "rank_change": -20,
+   "score": 1421,
+   "score_gain": 119,
+   "comment_gain": 27,
+   "hours_between": 11.35,
+   "points_per_hour": 10.5,
+   "gain_since_first_seen": 1074,
    "first_seen": "2026-12-31T16:20:55Z"
   },
   {
-   "story_id": 51130763,
-   "title": "Tell HN: Happy New Year",
-   "url": null,
-   "domain": null,
-   "rank": 29,
-   "rank_change": -22,
-   "score": 712,
-   "score_gain": 309,
-   "comment_gain": 97,
-   "hours_between": 9.03,
-   "points_per_hour": 34.2,
-   "gain_since_first_seen": 309,
-   "first_seen": "2026-12-31T16:20:55Z"
+   "story_id": 51139625,
+   "title": "Open Problems in History",
+   "url": "https://historyproblems.com/about",
+   "domain": "historyproblems.com",
+   "rank": 18,
+   "rank_change": -12,
+   "score": 181,
+   "score_gain": 107,
+   "comment_gain": 21,
+   "hours_between": 11.35,
+   "points_per_hour": 9.4,
+   "gain_since_first_seen": 107,
+   "first_seen": "2027-01-01T01:22:26Z"
   },
   {
-   "story_id": 51131787,
-   "title": "Performance Prompts",
-   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-   "domain": "brendangregg.com",
-   "rank": 26,
-   "rank_change": -21,
-   "score": 307,
-   "score_gain": 175,
-   "comment_gain": 30,
-   "hours_between": 9.03,
-   "points_per_hour": 19.4,
-   "gain_since_first_seen": 175,
-   "first_seen": "2026-12-31T16:20:55Z"
-  },
-  {
-   "story_id": 51132881,
-   "title": "\"Good Enough\" Local Inference on Mac",
-   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-   "domain": "wwws.nightwatchcybersecurity.com",
-   "rank": 21,
-   "rank_change": -18,
-   "score": 249,
-   "score_gain": 168,
-   "comment_gain": 104,
-   "hours_between": 9.03,
-   "points_per_hour": 18.6,
-   "gain_since_first_seen": 168,
-   "first_seen": "2026-12-31T16:20:55Z"
-  },
-  {
-   "story_id": 51133629,
-   "title": "Niri 26.12 Released",
-   "url": "https://lwn.net/Articles/1117144/",
-   "domain": "lwn.net",
-   "rank": 28,
-   "rank_change": -24,
-   "score": 175,
-   "score_gain": 131,
-   "comment_gain": 63,
-   "hours_between": 9.03,
-   "points_per_hour": 14.5,
-   "gain_since_first_seen": 131,
-   "first_seen": "2026-12-31T16:20:55Z"
-  },
-  {
-   "story_id": 51103500,
-   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-   "domain": "petapixel.com",
+   "story_id": 51139415,
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "domain": "science.org",
    "rank": 34,
-   "rank_change": -28,
-   "score": 132,
-   "score_gain": 101,
-   "comment_gain": 89,
-   "hours_between": 9.03,
-   "points_per_hour": 11.2,
-   "gain_since_first_seen": 101,
-   "first_seen": "2026-12-31T16:20:55Z"
-  },
-  {
-   "story_id": 51129807,
-   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-   "domain": "f-droid.org",
-   "rank": 33,
-   "rank_change": -21,
-   "score": 269,
-   "score_gain": 88,
-   "comment_gain": 25,
-   "hours_between": 9.03,
-   "points_per_hour": 9.8,
-   "gain_since_first_seen": 88,
-   "first_seen": "2026-12-31T16:20:55Z"
-  },
-  {
-   "story_id": 51132740,
-   "title": "9,502 programming languages in one self-reproducing loop",
-   "url": "https://ghuntley.com/quine/",
-   "domain": "ghuntley.com",
-   "rank": 37,
-   "rank_change": -27,
-   "score": 163,
-   "score_gain": 82,
-   "comment_gain": 43,
-   "hours_between": 9.03,
-   "points_per_hour": 9.1,
-   "gain_since_first_seen": 82,
-   "first_seen": "2026-12-31T16:20:55Z"
-  },
-  {
-   "story_id": 51132170,
-   "title": "Goodbye EC-256",
-   "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
-   "domain": "feistyduck.com",
-   "rank": 45,
-   "rank_change": -29,
-   "score": 109,
-   "score_gain": 76,
+   "rank_change": -30,
+   "score": 204,
+   "score_gain": 81,
    "comment_gain": 58,
-   "hours_between": 9.03,
-   "points_per_hour": 8.4,
-   "gain_since_first_seen": 76,
+   "hours_between": 11.35,
+   "points_per_hour": 7.1,
+   "gain_since_first_seen": 81,
+   "first_seen": "2027-01-01T01:22:26Z"
+  },
+  {
+   "story_id": 51133521,
+   "title": "Home Assistant, beyond the light switch",
+   "url": "https://dr-knz.net/ha/",
+   "domain": "dr-knz.net",
+   "rank": 27,
+   "rank_change": -14,
+   "score": 182,
+   "score_gain": 138,
+   "comment_gain": 80,
+   "hours_between": 20.38,
+   "points_per_hour": 6.8,
+   "gain_since_first_seen": 138,
    "first_seen": "2026-12-31T16:20:55Z"
+  },
+  {
+   "story_id": 51140829,
+   "title": "The $25B Eigenvector (2006) [pdf]",
+   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "domain": "rose-hulman.edu",
+   "rank": 33,
+   "rank_change": -26,
+   "score": 100,
+   "score_gain": 76,
+   "comment_gain": 28,
+   "hours_between": 11.35,
+   "points_per_hour": 6.7,
+   "gain_since_first_seen": 76,
+   "first_seen": "2027-01-01T01:22:26Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 51130763,
-   "ts": "2026-12-31T16:20:55Z",
-   "score": 403,
-   "rank": 7
-  },
-  {
-   "story_id": 51130763,
+   "story_id": 51134890,
    "ts": "2027-01-01T01:22:26Z",
-   "score": 712,
-   "rank": 29
-  },
-  {
-   "story_id": 51131787,
-   "ts": "2026-12-31T16:20:55Z",
-   "score": 132,
-   "rank": 5
-  },
-  {
-   "story_id": 51131787,
-   "ts": "2027-01-01T01:22:26Z",
-   "score": 307,
-   "rank": 26
-  },
-  {
-   "story_id": 51132881,
-   "ts": "2026-12-31T16:20:55Z",
-   "score": 81,
+   "score": 636,
    "rank": 3
   },
   {
-   "story_id": 51132881,
+   "story_id": 51134890,
+   "ts": "2027-01-01T12:43:40Z",
+   "score": 916,
+   "rank": 32
+  },
+  {
+   "story_id": 51136885,
    "ts": "2027-01-01T01:22:26Z",
-   "score": 249,
-   "rank": 21
+   "score": 555,
+   "rank": 2
   },
   {
-   "story_id": 51133483,
-   "ts": "2026-12-31T16:20:55Z",
-   "score": 71,
-   "rank": 14
+   "story_id": 51136885,
+   "ts": "2027-01-01T12:43:40Z",
+   "score": 908,
+   "rank": 5
   },
   {
-   "story_id": 51133483,
+   "story_id": 51138528,
    "ts": "2027-01-01T01:22:26Z",
-   "score": 407,
-   "rank": 35
+   "score": 670,
+   "rank": 8
   },
   {
-   "story_id": 51133672,
-   "ts": "2026-12-31T16:20:55Z",
-   "score": 347,
-   "rank": 1
+   "story_id": 51138528,
+   "ts": "2027-01-01T12:43:40Z",
+   "score": 1055,
+   "rank": 20
   },
   {
-   "story_id": 51133672,
+   "story_id": 51139409,
    "ts": "2027-01-01T01:22:26Z",
-   "score": 1302,
-   "rank": 15
+   "score": 112,
+   "rank": 12
+  },
+  {
+   "story_id": 51139409,
+   "ts": "2027-01-01T12:43:40Z",
+   "score": 408,
+   "rank": 26
+  },
+  {
+   "story_id": 51139671,
+   "ts": "2027-01-01T01:22:26Z",
+   "score": 226,
+   "rank": 5
+  },
+  {
+   "story_id": 51139671,
+   "ts": "2027-01-01T12:43:40Z",
+   "score": 704,
+   "rank": 6
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 80,
-   "avg_score": 217.2,
-   "median_score": 137.0
+   "stories": 77,
+   "avg_score": 226.5,
+   "median_score": 144.0
   },
   {
    "hour": 1,
-   "stories": 55,
-   "avg_score": 238.5,
-   "median_score": 186.0
+   "stories": 57,
+   "avg_score": 233.3,
+   "median_score": 178.0
   },
   {
    "hour": 2,
@@ -429,87 +429,87 @@
   },
   {
    "hour": 3,
-   "stories": 67,
-   "avg_score": 187.3,
-   "median_score": 144.0
+   "stories": 68,
+   "avg_score": 185.3,
+   "median_score": 142.5
   },
   {
    "hour": 4,
-   "stories": 50,
-   "avg_score": 197.3,
-   "median_score": 137.5
+   "stories": 51,
+   "avg_score": 196.6,
+   "median_score": 132.0
   },
   {
    "hour": 5,
-   "stories": 57,
-   "avg_score": 196.1,
-   "median_score": 116.0
+   "stories": 62,
+   "avg_score": 187.4,
+   "median_score": 111.0
   },
   {
    "hour": 6,
-   "stories": 44,
-   "avg_score": 269.0,
-   "median_score": 151.0
+   "stories": 45,
+   "avg_score": 263.9,
+   "median_score": 141.0
   },
   {
    "hour": 7,
-   "stories": 39,
-   "avg_score": 232.4,
-   "median_score": 153.0
+   "stories": 40,
+   "avg_score": 235.7,
+   "median_score": 151.5
   },
   {
    "hour": 8,
-   "stories": 53,
-   "avg_score": 297.9,
-   "median_score": 177.0
+   "stories": 56,
+   "avg_score": 285.3,
+   "median_score": 165.5
   },
   {
    "hour": 9,
-   "stories": 49,
-   "avg_score": 227.6,
-   "median_score": 162.0
+   "stories": 50,
+   "avg_score": 221.9,
+   "median_score": 146.5
   },
   {
    "hour": 10,
-   "stories": 74,
-   "avg_score": 253.5,
-   "median_score": 174.0
+   "stories": 77,
+   "avg_score": 240.4,
+   "median_score": 166.0
   },
   {
    "hour": 11,
-   "stories": 77,
-   "avg_score": 275.4,
-   "median_score": 144.0
+   "stories": 78,
+   "avg_score": 271.9,
+   "median_score": 143.0
   },
   {
    "hour": 12,
    "stories": 128,
-   "avg_score": 247.5,
-   "median_score": 92.0
+   "avg_score": 247.2,
+   "median_score": 90.5
   },
   {
    "hour": 13,
    "stories": 139,
-   "avg_score": 199.3,
-   "median_score": 129.0
+   "avg_score": 198.7,
+   "median_score": 122.0
   },
   {
    "hour": 14,
-   "stories": 198,
-   "avg_score": 231.1,
-   "median_score": 109.5
+   "stories": 199,
+   "avg_score": 228.8,
+   "median_score": 105.0
   },
   {
    "hour": 15,
-   "stories": 186,
-   "avg_score": 201.2,
+   "stories": 185,
+   "avg_score": 202.9,
    "median_score": 100.0
   },
   {
    "hour": 16,
-   "stories": 172,
-   "avg_score": 225.2,
-   "median_score": 76.5
+   "stories": 171,
+   "avg_score": 227.4,
+   "median_score": 76.0
   },
   {
    "hour": 17,
@@ -520,154 +520,154 @@
   {
    "hour": 18,
    "stories": 180,
-   "avg_score": 263.0,
+   "avg_score": 265.1,
    "median_score": 96.0
   },
   {
    "hour": 19,
-   "stories": 146,
-   "avg_score": 220.5,
+   "stories": 149,
+   "avg_score": 222.3,
    "median_score": 86.0
   },
   {
    "hour": 20,
    "stories": 114,
-   "avg_score": 212.3,
+   "avg_score": 215.6,
    "median_score": 94.5
   },
   {
    "hour": 21,
-   "stories": 118,
-   "avg_score": 188.7,
-   "median_score": 89.5
+   "stories": 115,
+   "avg_score": 191.4,
+   "median_score": 97.0
   },
   {
    "hour": 22,
-   "stories": 87,
-   "avg_score": 166.4,
-   "median_score": 104.0
+   "stories": 85,
+   "avg_score": 181.2,
+   "median_score": 109.0
   },
   {
    "hour": 23,
-   "stories": 60,
-   "avg_score": 305.4,
-   "median_score": 155.0
+   "stories": 53,
+   "avg_score": 341.4,
+   "median_score": 194.0
   }
  ],
  "keywords": [
   {
-   "word": "open",
-   "stories": 4,
-   "total_score": 927
+   "word": "local",
+   "stories": 3,
+   "total_score": 1695
   },
   {
    "word": "claude",
    "stories": 3,
-   "total_score": 775
+   "total_score": 1384
   },
   {
-   "word": "grok",
+   "word": "open",
    "stories": 3,
-   "total_score": 710
+   "total_score": 1135
   },
   {
-   "word": "source",
+   "word": "scientific",
    "stories": 3,
-   "total_score": 338
+   "total_score": 269
   },
   {
-   "word": "pdf",
-   "stories": 3,
-   "total_score": 103
-  },
-  {
-   "word": "local",
+   "word": "analytics",
    "stories": 2,
-   "total_score": 1551
+   "total_score": 2471
   },
   {
-   "word": "code",
+   "word": "desktop",
    "stories": 2,
-   "total_score": 1319
+   "total_score": 1946
   },
   {
-   "word": "chatgpt",
+   "word": "off",
    "stories": 2,
-   "total_score": 1311
-  },
-  {
-   "word": "year",
-   "stories": 2,
-   "total_score": 779
-  },
-  {
-   "word": "base",
-   "stories": 2,
-   "total_score": 587
+   "total_score": 1572
   },
   {
    "word": "river",
    "stories": 2,
-   "total_score": 587
+   "total_score": 1160
   },
   {
-   "word": "opus",
+   "word": "model",
    "stories": 2,
-   "total_score": 558
+   "total_score": 913
   },
   {
-   "word": "end",
+   "word": "anna",
    "stories": 2,
-   "total_score": 414
+   "total_score": 693
   },
   {
-   "word": "anthropic",
+   "word": "archive",
    "stories": 2,
-   "total_score": 377
+   "total_score": 693
   },
   {
    "word": "good",
    "stories": 2,
-   "total_score": 361
+   "total_score": 679
   },
   {
-   "word": "scientific",
+   "word": "video",
    "stories": 2,
-   "total_score": 150
+   "total_score": 331
   },
   {
-   "word": "memory",
+   "word": "pdf",
    "stories": 2,
-   "total_score": 86
+   "total_score": 160
   },
   {
-   "word": "dead",
+   "word": "hidden",
    "stories": 2,
-   "total_score": 56
+   "total_score": 123
   },
   {
-   "word": "analytics",
+   "word": "like",
+   "stories": 2,
+   "total_score": 117
+  },
+  {
+   "word": "chatgpt",
    "stories": 1,
-   "total_score": 1302
+   "total_score": 1421
   },
   {
-   "word": "desktop",
+   "word": "code",
    "stories": 1,
-   "total_score": 1302
+   "total_score": 1421
+  },
+  {
+   "word": "training",
+   "stories": 1,
+   "total_score": 1421
+  },
+  {
+   "word": "uploads",
+   "stories": 1,
+   "total_score": 1421
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 20
+   "stories": 15
   },
   {
    "bucket": "50-99",
-   "stories": 5
+   "stories": 10
   },
   {
    "bucket": "100-249",
-   "stories": 16
+   "stories": 14
   },
   {
    "bucket": "250-499",
@@ -675,19 +675,19 @@
   },
   {
    "bucket": "500+",
-   "stories": 5
+   "stories": 7
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 220,
-   "total_score": 45865
+   "stories": 221,
+   "total_score": 46656
   },
   {
    "domain": "twitter.com",
-   "stories": 42,
-   "total_score": 18622
+   "stories": 41,
+   "total_score": 18290
   },
   {
    "domain": "nytimes.com",
@@ -696,13 +696,13 @@
   },
   {
    "domain": "arxiv.org",
-   "stories": 21,
-   "total_score": 2778
+   "stories": 22,
+   "total_score": 2789
   },
   {
    "domain": "youtube.com",
-   "stories": 17,
-   "total_score": 2824
+   "stories": 18,
+   "total_score": 3003
   },
   {
    "domain": "reuters.com",
@@ -722,7 +722,7 @@
   {
    "domain": "science.org",
    "stories": 13,
-   "total_score": 3015
+   "total_score": 3096
   },
   {
    "domain": "theguardian.com",
@@ -738,22 +738,22 @@
    "avg_score": 178.0
   },
   {
-   "author": "acossta",
-   "stories": 22,
-   "total_score": 7042,
-   "avg_score": 320.0
-  },
-  {
    "author": "todsacerdoti",
    "stories": 22,
-   "total_score": 3905,
-   "avg_score": 178.0
+   "total_score": 3844,
+   "avg_score": 175.0
   },
   {
    "author": "speckx",
    "stories": 22,
-   "total_score": 3375,
-   "avg_score": 153.0
+   "total_score": 3379,
+   "avg_score": 154.0
+  },
+  {
+   "author": "acossta",
+   "stories": 21,
+   "total_score": 7010,
+   "avg_score": 334.0
   },
   {
    "author": "theanonymousone",
@@ -764,8 +764,8 @@
   {
    "author": "zdw",
    "stories": 20,
-   "total_score": 5429,
-   "avg_score": 271.0
+   "total_score": 5468,
+   "avg_score": 273.0
   },
   {
    "author": "tosh",
@@ -788,8 +788,8 @@
   {
    "author": "bookofjoe",
    "stories": 18,
-   "total_score": 1086,
-   "avg_score": 60.0
+   "total_score": 985,
+   "avg_score": 55.0
   }
  ],
  "daily_trend": [
@@ -1114,8 +1114,8 @@
   {
    "day": "2027-01-01",
    "stories": 50,
-   "avg_score": 168.6,
-   "rolling_7d_avg": 209.4
+   "avg_score": 213.9,
+   "rolling_7d_avg": 215.9
   }
  ]
 }
