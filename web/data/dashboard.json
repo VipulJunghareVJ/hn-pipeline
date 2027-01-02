@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2027-01-02T15:17:32.219234+00:00",
-  "duration_s": 0.4,
+  "finished_at": "2027-01-02T20:42:45.121241+00:00",
+  "duration_s": 0.43,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 13208,
+  "raw_bytes": 9007,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,293 +72,281 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2027-01-02T15:17:31+00:00",
-  "oldest_story": "2026-12-28T19:09:21+00:00",
-  "newest_story": "2027-01-02T14:31:53+00:00",
-  "total_points": 13024,
-  "unique_authors": 50,
+  "snapshot_ts": "2027-01-02T20:42:44+00:00",
+  "oldest_story": "2026-12-30T20:33:37+00:00",
+  "newest_story": "2027-01-02T20:21:59+00:00",
+  "total_points": 5911,
+  "unique_authors": 47,
   "days_of_history": 55,
-  "stories_in_history": 2462,
-  "runs_observed": 132,
-  "parquet_bytes": 15741
+  "stories_in_history": 2480,
+  "runs_observed": 133,
+  "parquet_bytes": 17545
  },
  "top_stories": [
   {
-   "rank": 24,
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "domain": "river.ai",
-   "author": "jasondavies",
-   "score": 1136,
-   "comment_count": 273,
-   "age_hours": 44.7,
-   "points_per_hour": 25.4
-  },
-  {
-   "rank": 42,
-   "title": "localhost has automatic subdomains",
-   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-   "domain": "charemza.name",
-   "author": "michalc",
-   "score": 994,
-   "comment_count": 217,
-   "age_hours": 26.5,
-   "points_per_hour": 37.5
-  },
-  {
-   "rank": 16,
-   "title": "TRELLIS.3",
-   "url": "https://microsoft.github.io/TRELLIS.3/",
-   "domain": "microsoft.github.io",
-   "author": "lasajar",
-   "score": 852,
-   "comment_count": 263,
-   "age_hours": 22.2,
-   "points_per_hour": 38.4
-  },
-  {
-   "rank": 3,
+   "rank": 13,
    "title": "Stewart Brand has died",
    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
    "domain": "nytimes.com",
    "author": "loganfrederick",
-   "score": 728,
-   "comment_count": 134,
-   "age_hours": 12.6,
-   "points_per_hour": 57.9
+   "score": 915,
+   "comment_count": 160,
+   "age_hours": 18.0,
+   "points_per_hour": 50.8
   },
   {
-   "rank": 21,
-   "title": "What if the bottleneck is software demand, not supply?",
-   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-   "domain": "codemanship.wordpress.com",
-   "author": "lokicik",
-   "score": 668,
-   "comment_count": 567,
-   "age_hours": 23.6,
-   "points_per_hour": 28.3
-  },
-  {
-   "rank": 7,
-   "title": "Ask HN: What tools are you using to avoid AI lock in?",
-   "url": null,
-   "domain": null,
-   "author": "newswangerd",
-   "score": 660,
-   "comment_count": 576,
-   "age_hours": 25.1,
-   "points_per_hour": 26.3
-  },
-  {
-   "rank": 4,
+   "rank": 32,
    "title": "Blood language: More sweat and tears than proper benchmarking",
    "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
    "domain": "gist.github.com",
    "author": "ai_critic",
-   "score": 545,
-   "comment_count": 205,
-   "age_hours": 9.5,
-   "points_per_hour": 57.6
+   "score": 785,
+   "comment_count": 329,
+   "age_hours": 14.9,
+   "points_per_hour": 52.7
   },
   {
-   "rank": 28,
-   "title": "The frustrations of Show HN in the AI age",
-   "url": "https://timjansen.id/p/feed/post/21",
-   "domain": "timjansen.id",
-   "author": "tjansen",
-   "score": 436,
-   "comment_count": 253,
-   "age_hours": 23.6,
-   "points_per_hour": 18.5
+   "rank": 50,
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "domain": "spacexsi.com",
+   "author": "cwal37",
+   "score": 563,
+   "comment_count": 133,
+   "age_hours": 23.0,
+   "points_per_hour": 24.5
   },
   {
-   "rank": 37,
-   "title": "Tell HN: Travis CI shutting down by July 2027",
-   "url": null,
-   "domain": null,
-   "author": "smsm42",
-   "score": 416,
-   "comment_count": 111,
-   "age_hours": 20.5,
+   "rank": 5,
+   "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+   "url": "https://42-decks.vercel.app/",
+   "domain": "42-decks.vercel.app",
+   "author": "NKosmatos",
+   "score": 492,
+   "comment_count": 170,
+   "age_hours": 8.6,
+   "points_per_hour": 57.4
+  },
+  {
+   "rank": 1,
+   "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
+   "url": "https://elbowsapp.ca/",
+   "domain": "elbowsapp.ca",
+   "author": "da02",
+   "score": 355,
+   "comment_count": 79,
+   "age_hours": 3.0,
+   "points_per_hour": 118.6
+  },
+  {
+   "rank": 8,
+   "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+   "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+   "domain": "comaps.app",
+   "author": "zerof1l",
+   "score": 325,
+   "comment_count": 93,
+   "age_hours": 7.2,
+   "points_per_hour": 45.0
+  },
+  {
+   "rank": 48,
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "url": "https://ghost.hack.build",
+   "domain": "ghost.hack.build",
+   "author": "virgilvox",
+   "score": 324,
+   "comment_count": 117,
+   "age_hours": 16.5,
+   "points_per_hour": 19.7
+  },
+  {
+   "rank": 46,
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "url": "https://font.subf.dev/?v=8",
+   "domain": "font.subf.dev",
+   "author": "gpessia",
+   "score": 253,
+   "comment_count": 70,
+   "age_hours": 12.4,
    "points_per_hour": 20.3
   },
   {
-   "rank": 38,
-   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-   "url": "https://www.petervijeh.com/projects/iran-strike",
-   "domain": "petervijeh.com",
-   "author": "p-s-v",
-   "score": 375,
-   "comment_count": 201,
-   "age_hours": 13.3,
-   "points_per_hour": 28.2
+   "rank": 30,
+   "title": "PewDiePie releases \u2018uncensored\u2019 AI model he trained at home",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+   "domain": "tomshardware.com",
+   "author": "wiradikusuma",
+   "score": 229,
+   "comment_count": 204,
+   "age_hours": 8.7,
+   "points_per_hour": 26.2
+  },
+  {
+   "rank": 21,
+   "title": "Classic 1931 films of 'Dracula' and 'Frankenstein' enter the public domain",
+   "url": "https://www.polygon.com/public-domain-list-2027/",
+   "domain": "polygon.com",
+   "author": "speckx",
+   "score": 173,
+   "comment_count": 49,
+   "age_hours": 3.7,
+   "points_per_hour": 47.0
   }
  ],
  "rising_stories": [
   {
-   "story_id": 51155532,
-   "title": "Stewart Brand has died",
-   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-   "domain": "nytimes.com",
-   "rank": 3,
-   "rank_change": -2,
-   "score": 728,
-   "score_gain": 442,
-   "comment_gain": 86,
-   "hours_between": 9.31,
-   "points_per_hour": 47.5,
-   "gain_since_first_seen": 442,
-   "first_seen": "2027-01-02T05:59:09Z"
+   "story_id": 51159201,
+   "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+   "url": "https://42-decks.vercel.app/",
+   "domain": "42-decks.vercel.app",
+   "rank": 5,
+   "rank_change": -3,
+   "score": 492,
+   "score_gain": 322,
+   "comment_gain": 116,
+   "hours_between": 5.42,
+   "points_per_hour": 59.4,
+   "gain_since_first_seen": 322,
+   "first_seen": "2027-01-02T15:17:31Z"
+  },
+  {
+   "story_id": 51156787,
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "domain": "gist.github.com",
+   "rank": 32,
+   "rank_change": -28,
+   "score": 785,
+   "score_gain": 240,
+   "comment_gain": 124,
+   "hours_between": 5.42,
+   "points_per_hour": 44.3,
+   "gain_since_first_seen": 240,
+   "first_seen": "2027-01-02T15:17:31Z"
   },
   {
    "story_id": 51152617,
    "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
    "url": "https://spacexsi.com/legal/terms-of-service",
    "domain": "spacexsi.com",
-   "rank": 20,
-   "rank_change": 13,
-   "score": 335,
-   "score_gain": 288,
-   "comment_gain": 59,
-   "hours_between": 9.31,
-   "points_per_hour": 30.9,
-   "gain_since_first_seen": 288,
+   "rank": 50,
+   "rank_change": -30,
+   "score": 563,
+   "score_gain": 228,
+   "comment_gain": 67,
+   "hours_between": 5.42,
+   "points_per_hour": 42.1,
+   "gain_since_first_seen": 516,
    "first_seen": "2027-01-02T05:59:09Z"
   },
   {
-   "story_id": 51147014,
-   "title": "Ask HN: What tools are you using to avoid AI lock in?",
-   "url": null,
-   "domain": null,
-   "rank": 7,
-   "rank_change": -4,
-   "score": 660,
-   "score_gain": 225,
-   "comment_gain": 174,
-   "hours_between": 9.31,
-   "points_per_hour": 24.2,
-   "gain_since_first_seen": 225,
+   "story_id": 51159838,
+   "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+   "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+   "domain": "comaps.app",
+   "rank": 8,
+   "rank_change": -7,
+   "score": 325,
+   "score_gain": 206,
+   "comment_gain": 64,
+   "hours_between": 5.42,
+   "points_per_hour": 38.0,
+   "gain_since_first_seen": 206,
+   "first_seen": "2027-01-02T15:17:31Z"
+  },
+  {
+   "story_id": 51155532,
+   "title": "Stewart Brand has died",
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "domain": "nytimes.com",
+   "rank": 13,
+   "rank_change": -10,
+   "score": 915,
+   "score_gain": 187,
+   "comment_gain": 26,
+   "hours_between": 5.42,
+   "points_per_hour": 34.5,
+   "gain_since_first_seen": 629,
    "first_seen": "2027-01-02T05:59:09Z"
   },
   {
-   "story_id": 51154827,
-   "title": "2026 in LLMs: The year of tools in a loop",
-   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-   "domain": "simonwillison.net",
-   "rank": 15,
-   "rank_change": -11,
-   "score": 361,
-   "score_gain": 215,
-   "comment_gain": 110,
-   "hours_between": 9.31,
-   "points_per_hour": 23.1,
-   "gain_since_first_seen": 215,
-   "first_seen": "2027-01-02T05:59:09Z"
+   "story_id": 51159124,
+   "title": "PewDiePie releases \u2018uncensored\u2019 AI model he trained at home",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+   "domain": "tomshardware.com",
+   "rank": 30,
+   "rank_change": -1,
+   "score": 229,
+   "score_gain": 92,
+   "comment_gain": 81,
+   "hours_between": 5.42,
+   "points_per_hour": 17.0,
+   "gain_since_first_seen": 92,
+   "first_seen": "2027-01-02T15:17:31Z"
+  },
+  {
+   "story_id": 51160450,
+   "title": "I don't get the 'weight-space programming' hype",
+   "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+   "domain": "char.lt",
+   "rank": 39,
+   "rank_change": -34,
+   "score": 110,
+   "score_gain": 82,
+   "comment_gain": 62,
+   "hours_between": 5.42,
+   "points_per_hour": 15.1,
+   "gain_since_first_seen": 82,
+   "first_seen": "2027-01-02T15:17:31Z"
+  },
+  {
+   "story_id": 51157653,
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "url": "https://font.subf.dev/?v=8",
+   "domain": "font.subf.dev",
+   "rank": 46,
+   "rank_change": -40,
+   "score": 253,
+   "score_gain": 77,
+   "comment_gain": 16,
+   "hours_between": 5.42,
+   "points_per_hour": 14.2,
+   "gain_since_first_seen": 77,
+   "first_seen": "2027-01-02T15:17:31Z"
+  },
+  {
+   "story_id": 51124004,
+   "title": "Toronto Subway (Typeface)",
+   "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
+   "domain": "en.wikipedia.org",
+   "rank": 43,
+   "rank_change": -32,
+   "score": 82,
+   "score_gain": 59,
+   "comment_gain": 19,
+   "hours_between": 5.42,
+   "points_per_hour": 10.9,
+   "gain_since_first_seen": 59,
+   "first_seen": "2027-01-02T15:17:31Z"
   },
   {
    "story_id": 51156201,
    "title": "StarCraft Ghost Full Game Restored (Mostly)",
    "url": "https://ghost.hack.build",
    "domain": "ghost.hack.build",
-   "rank": 10,
-   "rank_change": -8,
-   "score": 267,
-   "score_gain": 206,
-   "comment_gain": 76,
-   "hours_between": 9.31,
-   "points_per_hour": 22.1,
-   "gain_since_first_seen": 206,
-   "first_seen": "2027-01-02T05:59:09Z"
-  },
-  {
-   "story_id": 51122560,
-   "title": "3D printing: How we print our own server parts",
-   "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-   "domain": "hetzner.com",
-   "rank": 14,
-   "rank_change": -4,
-   "score": 219,
-   "score_gain": 201,
-   "comment_gain": 102,
-   "hours_between": 9.31,
-   "points_per_hour": 21.6,
-   "gain_since_first_seen": 201,
-   "first_seen": "2027-01-02T05:59:09Z"
-  },
-  {
-   "story_id": 51155182,
-   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-   "url": "https://www.petervijeh.com/projects/iran-strike",
-   "domain": "petervijeh.com",
-   "rank": 38,
-   "rank_change": -23,
-   "score": 375,
-   "score_gain": 169,
-   "comment_gain": 85,
-   "hours_between": 9.31,
-   "points_per_hour": 18.2,
-   "gain_since_first_seen": 169,
-   "first_seen": "2027-01-02T05:59:09Z"
-  },
-  {
-   "story_id": 51147917,
-   "title": "What if the bottleneck is software demand, not supply?",
-   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-   "domain": "codemanship.wordpress.com",
-   "rank": 21,
-   "rank_change": -9,
-   "score": 668,
-   "score_gain": 124,
-   "comment_gain": 78,
-   "hours_between": 9.31,
-   "points_per_hour": 13.3,
-   "gain_since_first_seen": 317,
-   "first_seen": "2027-01-01T22:13:57Z"
-  },
-  {
-   "story_id": 51092557,
-   "title": "Vim flaw allows Linux, macOS command execution when opening files",
-   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-   "domain": "github.com",
-   "rank": 22,
-   "rank_change": -14,
-   "score": 307,
-   "score_gain": 112,
-   "comment_gain": 33,
-   "hours_between": 9.31,
-   "points_per_hour": 12.0,
-   "gain_since_first_seen": 112,
-   "first_seen": "2027-01-02T05:59:09Z"
-  },
-  {
-   "story_id": 51130128,
-   "title": "Turn your Mermaid architecture into claymotion",
-   "url": "https://suvirbhargav.github.io/claymaid/",
-   "domain": "suvirbhargav.github.io",
-   "rank": 26,
-   "rank_change": -12,
-   "score": 178,
-   "score_gain": 108,
-   "comment_gain": 11,
-   "hours_between": 9.31,
-   "points_per_hour": 11.6,
-   "gain_since_first_seen": 108,
+   "rank": 48,
+   "rank_change": -38,
+   "score": 324,
+   "score_gain": 57,
+   "comment_gain": 30,
+   "hours_between": 5.42,
+   "points_per_hour": 10.5,
+   "gain_since_first_seen": 263,
    "first_seen": "2027-01-02T05:59:09Z"
   }
  ],
  "score_trajectories": [
-  {
-   "story_id": 51147014,
-   "ts": "2027-01-02T05:59:09Z",
-   "score": 435,
-   "rank": 3
-  },
-  {
-   "story_id": 51147014,
-   "ts": "2027-01-02T15:17:31Z",
-   "score": 660,
-   "rank": 7
-  },
   {
    "story_id": 51152617,
    "ts": "2027-01-02T05:59:09Z",
@@ -372,16 +360,10 @@
    "rank": 20
   },
   {
-   "story_id": 51154827,
-   "ts": "2027-01-02T05:59:09Z",
-   "score": 146,
-   "rank": 4
-  },
-  {
-   "story_id": 51154827,
-   "ts": "2027-01-02T15:17:31Z",
-   "score": 361,
-   "rank": 15
+   "story_id": 51152617,
+   "ts": "2027-01-02T20:42:44Z",
+   "score": 563,
+   "rank": 50
   },
   {
    "story_id": 51155532,
@@ -396,36 +378,66 @@
    "rank": 3
   },
   {
-   "story_id": 51156201,
-   "ts": "2027-01-02T05:59:09Z",
-   "score": 61,
+   "story_id": 51155532,
+   "ts": "2027-01-02T20:42:44Z",
+   "score": 915,
+   "rank": 13
+  },
+  {
+   "story_id": 51156787,
+   "ts": "2027-01-02T15:17:31Z",
+   "score": 545,
+   "rank": 4
+  },
+  {
+   "story_id": 51156787,
+   "ts": "2027-01-02T20:42:44Z",
+   "score": 785,
+   "rank": 32
+  },
+  {
+   "story_id": 51159201,
+   "ts": "2027-01-02T15:17:31Z",
+   "score": 170,
    "rank": 2
   },
   {
-   "story_id": 51156201,
+   "story_id": 51159201,
+   "ts": "2027-01-02T20:42:44Z",
+   "score": 492,
+   "rank": 5
+  },
+  {
+   "story_id": 51159838,
    "ts": "2027-01-02T15:17:31Z",
-   "score": 267,
-   "rank": 10
+   "score": 119,
+   "rank": 1
+  },
+  {
+   "story_id": 51159838,
+   "ts": "2027-01-02T20:42:44Z",
+   "score": 325,
+   "rank": 8
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
    "stories": 77,
-   "avg_score": 226.2,
+   "avg_score": 225.2,
    "median_score": 144.0
   },
   {
    "hour": 1,
-   "stories": 58,
-   "avg_score": 239.9,
-   "median_score": 190.5
+   "stories": 56,
+   "avg_score": 235.3,
+   "median_score": 182.0
   },
   {
    "hour": 2,
-   "stories": 57,
-   "avg_score": 310.8,
-   "median_score": 186.0
+   "stories": 59,
+   "avg_score": 304.6,
+   "median_score": 183.0
   },
   {
    "hour": 3,
@@ -435,14 +447,14 @@
   },
   {
    "hour": 4,
-   "stories": 52,
-   "avg_score": 199.1,
-   "median_score": 143.5
+   "stories": 53,
+   "avg_score": 196.3,
+   "median_score": 143.0
   },
   {
    "hour": 5,
    "stories": 58,
-   "avg_score": 202.1,
+   "avg_score": 206.2,
    "median_score": 120.0
   },
   {
@@ -453,251 +465,251 @@
   },
   {
    "hour": 7,
-   "stories": 39,
-   "avg_score": 228.2,
-   "median_score": 150.0
+   "stories": 40,
+   "avg_score": 223.4,
+   "median_score": 141.5
   },
   {
    "hour": 8,
    "stories": 56,
-   "avg_score": 294.8,
+   "avg_score": 293.3,
    "median_score": 177.0
   },
   {
    "hour": 9,
-   "stories": 51,
-   "avg_score": 224.7,
-   "median_score": 148.0
+   "stories": 50,
+   "avg_score": 225.5,
+   "median_score": 155.0
   },
   {
    "hour": 10,
-   "stories": 76,
-   "avg_score": 247.2,
-   "median_score": 174.0
+   "stories": 78,
+   "avg_score": 239.0,
+   "median_score": 165.0
   },
   {
    "hour": 11,
-   "stories": 78,
-   "avg_score": 273.6,
-   "median_score": 143.0
+   "stories": 79,
+   "avg_score": 272.0,
+   "median_score": 144.0
   },
   {
    "hour": 12,
-   "stories": 131,
-   "avg_score": 249.9,
-   "median_score": 93.0
+   "stories": 132,
+   "avg_score": 249.0,
+   "median_score": 92.0
   },
   {
    "hour": 13,
-   "stories": 146,
-   "avg_score": 194.3,
-   "median_score": 120.0
+   "stories": 144,
+   "avg_score": 196.4,
+   "median_score": 121.5
   },
   {
    "hour": 14,
-   "stories": 201,
-   "avg_score": 227.6,
-   "median_score": 102.0
+   "stories": 198,
+   "avg_score": 228.0,
+   "median_score": 105.0
   },
   {
    "hour": 15,
-   "stories": 193,
-   "avg_score": 198.0,
+   "stories": 194,
+   "avg_score": 194.9,
    "median_score": 100.0
   },
   {
    "hour": 16,
-   "stories": 179,
-   "avg_score": 218.3,
-   "median_score": 78.0
+   "stories": 180,
+   "avg_score": 215.8,
+   "median_score": 76.5
   },
   {
    "hour": 17,
-   "stories": 191,
-   "avg_score": 206.3,
+   "stories": 193,
+   "avg_score": 205.1,
    "median_score": 97.0
   },
   {
    "hour": 18,
    "stories": 184,
-   "avg_score": 265.3,
-   "median_score": 97.0
+   "avg_score": 262.1,
+   "median_score": 94.0
   },
   {
    "hour": 19,
-   "stories": 152,
-   "avg_score": 220.7,
-   "median_score": 85.5
+   "stories": 158,
+   "avg_score": 211.3,
+   "median_score": 77.5
   },
   {
    "hour": 20,
-   "stories": 117,
-   "avg_score": 205.8,
-   "median_score": 93.0
+   "stories": 124,
+   "avg_score": 192.7,
+   "median_score": 78.5
   },
   {
    "hour": 21,
-   "stories": 116,
-   "avg_score": 190.0,
-   "median_score": 89.5
+   "stories": 118,
+   "avg_score": 189.2,
+   "median_score": 83.5
   },
   {
    "hour": 22,
    "stories": 83,
-   "avg_score": 169.3,
-   "median_score": 104.0
+   "avg_score": 168.3,
+   "median_score": 93.0
   },
   {
    "hour": 23,
-   "stories": 56,
-   "avg_score": 330.9,
-   "median_score": 181.0
+   "stories": 55,
+   "avg_score": 331.2,
+   "median_score": 178.0
   }
  ],
  "keywords": [
   {
-   "word": "has",
+   "word": "built",
    "stories": 3,
-   "total_score": 1812
+   "total_score": 394
+  },
+  {
+   "word": "programming",
+   "stories": 3,
+   "total_score": 193
+  },
+  {
+   "word": "has",
+   "stories": 2,
+   "total_score": 975
   },
   {
    "word": "weight",
-   "stories": 3,
-   "total_score": 1340
+   "stories": 2,
+   "total_score": 363
+  },
+  {
+   "word": "font",
+   "stories": 2,
+   "total_score": 279
   },
   {
    "word": "open",
    "stories": 2,
-   "total_score": 1312
+   "total_score": 271
   },
   {
-   "word": "tools",
+   "word": "source",
    "stories": 2,
-   "total_score": 1021
+   "total_score": 271
   },
   {
-   "word": "phone",
+   "word": "world",
    "stories": 2,
-   "total_score": 615
+   "total_score": 59
   },
   {
-   "word": "hidden",
+   "word": "introduction",
    "stories": 2,
-   "total_score": 598
+   "total_score": 29
   },
   {
-   "word": "detecting",
+   "word": "changing",
    "stories": 2,
-   "total_score": 439
+   "total_score": 28
   },
   {
-   "word": "iran",
+   "word": "google",
    "stories": 2,
-   "total_score": 388
+   "total_score": 28
   },
   {
-   "word": "print",
+   "word": "android",
    "stories": 2,
-   "total_score": 380
+   "total_score": 26
   },
   {
-   "word": "2.66t",
-   "stories": 1,
-   "total_score": 1136
+   "word": "system",
+   "stories": 2,
+   "total_score": 26
   },
   {
-   "word": "base",
-   "stories": 1,
-   "total_score": 1136
-  },
-  {
-   "word": "model",
-   "stories": 1,
-   "total_score": 1136
-  },
-  {
-   "word": "parameter",
-   "stories": 1,
-   "total_score": 1136
-  },
-  {
-   "word": "river",
-   "stories": 1,
-   "total_score": 1136
-  },
-  {
-   "word": "automatic",
-   "stories": 1,
-   "total_score": 994
-  },
-  {
-   "word": "localhost",
-   "stories": 1,
-   "total_score": 994
-  },
-  {
-   "word": "subdomains",
-   "stories": 1,
-   "total_score": 994
-  },
-  {
-   "word": "trellis.3",
-   "stories": 1,
-   "total_score": 852
+   "word": "mini",
+   "stories": 2,
+   "total_score": 23
   },
   {
    "word": "brand",
    "stories": 1,
-   "total_score": 728
+   "total_score": 915
   },
   {
    "word": "died",
    "stories": 1,
-   "total_score": 728
+   "total_score": 915
+  },
+  {
+   "word": "stewart",
+   "stories": 1,
+   "total_score": 915
+  },
+  {
+   "word": "benchmarking",
+   "stories": 1,
+   "total_score": 785
+  },
+  {
+   "word": "blood",
+   "stories": 1,
+   "total_score": 785
+  },
+  {
+   "word": "language",
+   "stories": 1,
+   "total_score": 785
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 8
+   "stories": 30
   },
   {
    "bucket": "50-99",
-   "stories": 6
+   "stories": 7
   },
   {
    "bucket": "100-249",
-   "stories": 17
+   "stories": 5
   },
   {
    "bucket": "250-499",
-   "stories": 12
+   "stories": 5
   },
   {
    "bucket": "500+",
-   "stories": 7
+   "stories": 3
   }
  ],
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 223,
-   "total_score": 45821
+   "stories": 226,
+   "total_score": 45579
   },
   {
    "domain": "twitter.com",
-   "stories": 42,
-   "total_score": 18523
+   "stories": 43,
+   "total_score": 18564
   },
   {
    "domain": "nytimes.com",
    "stories": 25,
-   "total_score": 4794
+   "total_score": 4981
   },
   {
    "domain": "arxiv.org",
    "stories": 22,
-   "total_score": 3052
+   "total_score": 2816
   },
   {
    "domain": "youtube.com",
@@ -721,13 +733,13 @@
   },
   {
    "domain": "theguardian.com",
-   "stories": 12,
-   "total_score": 2976
+   "stories": 13,
+   "total_score": 3036
   },
   {
-   "domain": "science.org",
+   "domain": "apnews.com",
    "stories": 12,
-   "total_score": 2892
+   "total_score": 5575
   }
  ],
  "top_authors": [
@@ -738,6 +750,12 @@
    "avg_score": 178.0
   },
   {
+   "author": "speckx",
+   "stories": 23,
+   "total_score": 3437,
+   "avg_score": 149.0
+  },
+  {
    "author": "acossta",
    "stories": 21,
    "total_score": 7010,
@@ -746,20 +764,14 @@
   {
    "author": "zdw",
    "stories": 21,
-   "total_score": 5590,
-   "avg_score": 266.0
+   "total_score": 5531,
+   "avg_score": 263.0
   },
   {
    "author": "todsacerdoti",
    "stories": 21,
    "total_score": 3859,
    "avg_score": 184.0
-  },
-  {
-   "author": "speckx",
-   "stories": 21,
-   "total_score": 3259,
-   "avg_score": 155.0
   },
   {
    "author": "theanonymousone",
@@ -1120,8 +1132,8 @@
   {
    "day": "2027-01-02",
    "stories": 50,
-   "avg_score": 260.5,
-   "rolling_7d_avg": 218.4
+   "avg_score": 118.2,
+   "rolling_7d_avg": 198.1
   }
  ]
 }
