@@ -2,12 +2,12 @@
  "run": {
   "status": "success",
   "mode": "live",
-  "finished_at": "2027-01-01T22:13:58.289230+00:00",
-  "duration_s": 0.41,
+  "finished_at": "2027-01-02T05:59:09.738928+00:00",
+  "duration_s": 0.58,
   "fetched": 50,
   "kept": 50,
   "dropped": 0,
-  "raw_bytes": 12032,
+  "raw_bytes": 13401,
   "quality": {
    "passed": 9,
    "failed": 0,
@@ -72,233 +72,248 @@
  },
  "metrics": {
   "records": 50,
-  "snapshot_ts": "2027-01-01T22:13:57+00:00",
-  "oldest_story": "2026-12-29T21:53:56+00:00",
-  "newest_story": "2027-01-01T21:00:50+00:00",
-  "total_points": 8182,
-  "unique_authors": 49,
-  "days_of_history": 54,
-  "stories_in_history": 2430,
-  "runs_observed": 130,
-  "parquet_bytes": 17762
+  "snapshot_ts": "2027-01-02T05:59:09+00:00",
+  "oldest_story": "2026-12-28T19:09:21+00:00",
+  "newest_story": "2027-01-02T05:40:22+00:00",
+  "total_points": 9464,
+  "unique_authors": 47,
+  "days_of_history": 55,
+  "stories_in_history": 2456,
+  "runs_observed": 131,
+  "parquet_bytes": 17033
  },
  "top_stories": [
   {
-   "rank": 23,
+   "rank": 22,
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
    "domain": "river.ai",
    "author": "jasondavies",
-   "score": 1061,
-   "comment_count": 263,
-   "age_hours": 27.6,
-   "points_per_hour": 38.4
+   "score": 1095,
+   "comment_count": 266,
+   "age_hours": 35.4,
+   "points_per_hour": 30.9
   },
   {
-   "rank": 40,
-   "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-   "url": "https://thelastshelf.org/",
-   "domain": "thelastshelf.org",
-   "author": "rzk",
-   "score": 1021,
-   "comment_count": 221,
-   "age_hours": 26.9,
-   "points_per_hour": 37.9
-  },
-  {
-   "rank": 4,
+   "rank": 35,
    "title": "localhost has automatic subdomains",
    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
    "domain": "charemza.name",
    "author": "michalc",
-   "score": 794,
-   "comment_count": 180,
-   "age_hours": 9.5,
-   "points_per_hour": 83.9
+   "score": 951,
+   "comment_count": 205,
+   "age_hours": 17.2,
+   "points_per_hour": 55.2
   },
   {
-   "rank": 1,
+   "rank": 5,
    "title": "TRELLIS.3",
    "url": "https://microsoft.github.io/TRELLIS.3/",
    "domain": "microsoft.github.io",
    "author": "lasajar",
-   "score": 522,
-   "comment_count": 167,
-   "age_hours": 5.1,
-   "points_per_hour": 102.0
-  },
-  {
-   "rank": 32,
-   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-   "domain": "thereader.mitpress.mit.edu",
-   "author": "kordlessagain",
-   "score": 419,
-   "comment_count": 359,
-   "age_hours": 7.2,
+   "score": 754,
+   "comment_count": 243,
+   "age_hours": 12.9,
    "points_per_hour": 58.6
   },
   {
-   "rank": 5,
+   "rank": 12,
    "title": "What if the bottleneck is software demand, not supply?",
    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
    "domain": "codemanship.wordpress.com",
    "author": "lokicik",
-   "score": 351,
-   "comment_count": 370,
-   "age_hours": 6.5,
-   "points_per_hour": 53.9
+   "score": 544,
+   "comment_count": 489,
+   "age_hours": 14.3,
+   "points_per_hour": 38.1
   },
   {
-   "rank": 28,
-   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-   "domain": "aaddrick.com",
-   "author": "felineflock",
-   "score": 324,
-   "comment_count": 110,
-   "age_hours": 14.0,
-   "points_per_hour": 23.1
-  },
-  {
-   "rank": 12,
+   "rank": 16,
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "url": null,
    "domain": null,
    "author": "DGAP",
-   "score": 316,
-   "comment_count": 672,
-   "age_hours": 9.2,
-   "points_per_hour": 34.5
+   "score": 485,
+   "comment_count": 981,
+   "age_hours": 16.9,
+   "points_per_hour": 28.7
   },
   {
-   "rank": 36,
-   "title": "SpaceX takes ownership of all inputs to Grok",
-   "url": "https://twitter.com/Senerman/status/2138786177440219534",
-   "domain": "twitter.com",
-   "author": "xqcgrek2",
-   "score": 233,
-   "comment_count": 65,
-   "age_hours": 4.6,
-   "points_per_hour": 50.6
+   "rank": 3,
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": null,
+   "domain": null,
+   "author": "newswangerd",
+   "score": 435,
+   "comment_count": 402,
+   "age_hours": 15.8,
+   "points_per_hour": 27.6
   },
   {
-   "rank": 34,
+   "rank": 23,
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": null,
+   "domain": null,
+   "author": "smsm42",
+   "score": 367,
+   "comment_count": 94,
+   "age_hours": 11.2,
+   "points_per_hour": 32.8
+  },
+  {
+   "rank": 37,
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "domain": "aaddrick.com",
+   "author": "felineflock",
+   "score": 345,
+   "comment_count": 116,
+   "age_hours": 21.8,
+   "points_per_hour": 15.9
+  },
+  {
+   "rank": 19,
    "title": "The frustrations of Show HN in the AI age",
    "url": "https://timjansen.id/p/feed/post/21",
    "domain": "timjansen.id",
    "author": "tjansen",
-   "score": 231,
-   "comment_count": 154,
-   "age_hours": 6.5,
-   "points_per_hour": 35.4
+   "score": 344,
+   "comment_count": 210,
+   "age_hours": 14.3,
+   "points_per_hour": 24.1
+  },
+  {
+   "rank": 26,
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "domain": "lesswrong.com",
+   "author": "ModelForge",
+   "score": 286,
+   "comment_count": 104,
+   "age_hours": 13.3,
+   "points_per_hour": 21.4
   }
  ],
  "rising_stories": [
   {
-   "story_id": 51137492,
-   "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-   "url": "https://thelastshelf.org/",
-   "domain": "thelastshelf.org",
-   "rank": 40,
-   "rank_change": -38,
-   "score": 1021,
-   "score_gain": 346,
-   "comment_gain": 84,
-   "hours_between": 9.5,
-   "points_per_hour": 36.4,
-   "gain_since_first_seen": 346,
-   "first_seen": "2027-01-01T12:43:40Z"
+   "story_id": 51148915,
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "domain": "microsoft.github.io",
+   "rank": 5,
+   "rank_change": -4,
+   "score": 754,
+   "score_gain": 232,
+   "comment_gain": 76,
+   "hours_between": 7.75,
+   "points_per_hour": 29.9,
+   "gain_since_first_seen": 232,
+   "first_seen": "2027-01-01T22:13:57Z"
   },
   {
-   "story_id": 51144190,
-   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-   "domain": "aaddrick.com",
-   "rank": 28,
-   "rank_change": -25,
-   "score": 324,
-   "score_gain": 210,
-   "comment_gain": 79,
-   "hours_between": 9.5,
-   "points_per_hour": 22.1,
-   "gain_since_first_seen": 210,
-   "first_seen": "2027-01-01T12:43:40Z"
+   "story_id": 51147917,
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "domain": "codemanship.wordpress.com",
+   "rank": 12,
+   "rank_change": -7,
+   "score": 544,
+   "score_gain": 193,
+   "comment_gain": 119,
+   "hours_between": 7.75,
+   "points_per_hour": 24.9,
+   "gain_since_first_seen": 193,
+   "first_seen": "2027-01-01T22:13:57Z"
   },
   {
-   "story_id": 51136885,
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "domain": "river.ai",
-   "rank": 23,
-   "rank_change": -18,
-   "score": 1061,
+   "story_id": 51146328,
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": null,
+   "domain": null,
+   "rank": 16,
+   "rank_change": -4,
+   "score": 485,
+   "score_gain": 169,
+   "comment_gain": 309,
+   "hours_between": 7.75,
+   "points_per_hour": 21.8,
+   "gain_since_first_seen": 169,
+   "first_seen": "2027-01-01T22:13:57Z"
+  },
+  {
+   "story_id": 51146184,
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "domain": "charemza.name",
+   "rank": 35,
+   "rank_change": -31,
+   "score": 951,
+   "score_gain": 157,
+   "comment_gain": 25,
+   "hours_between": 7.75,
+   "points_per_hour": 20.2,
+   "gain_since_first_seen": 157,
+   "first_seen": "2027-01-01T22:13:57Z"
+  },
+  {
+   "story_id": 51152038,
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "domain": "arxiv.org",
+   "rank": 13,
+   "rank_change": -6,
+   "score": 191,
    "score_gain": 153,
-   "comment_gain": 36,
-   "hours_between": 9.5,
-   "points_per_hour": 16.1,
-   "gain_since_first_seen": 506,
-   "first_seen": "2027-01-01T01:22:26Z"
+   "comment_gain": 25,
+   "hours_between": 7.75,
+   "points_per_hour": 19.7,
+   "gain_since_first_seen": 153,
+   "first_seen": "2027-01-01T22:13:57Z"
   },
   {
-   "story_id": 51145206,
-   "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-   "url": "https://github.com/ianchitdas/Cadence",
-   "domain": "github.com",
-   "rank": 48,
-   "rank_change": -40,
-   "score": 105,
-   "score_gain": 87,
-   "comment_gain": 27,
-   "hours_between": 9.5,
-   "points_per_hour": 9.2,
-   "gain_since_first_seen": 87,
-   "first_seen": "2027-01-01T12:43:40Z"
+   "story_id": 51151577,
+   "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "domain": "blog.archive.org",
+   "rank": 11,
+   "rank_change": -8,
+   "score": 201,
+   "score_gain": 143,
+   "comment_gain": 53,
+   "hours_between": 7.75,
+   "points_per_hour": 18.4,
+   "gain_since_first_seen": 143,
+   "first_seen": "2027-01-01T22:13:57Z"
   },
   {
-   "story_id": 51114427,
-   "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-   "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-   "domain": "apnews.com",
-   "rank": 45,
-   "rank_change": -33,
-   "score": 178,
-   "score_gain": 83,
-   "comment_gain": 51,
-   "hours_between": 9.5,
-   "points_per_hour": 8.7,
-   "gain_since_first_seen": 83,
-   "first_seen": "2027-01-01T12:43:40Z"
+   "story_id": 51150413,
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": null,
+   "domain": null,
+   "rank": 23,
+   "rank_change": -17,
+   "score": 367,
+   "score_gain": 137,
+   "comment_gain": 33,
+   "hours_between": 7.75,
+   "points_per_hour": 17.7,
+   "gain_since_first_seen": 137,
+   "first_seen": "2027-01-01T22:13:57Z"
   },
   {
-   "story_id": 51136895,
-   "title": "Bliss lies on the other side of boredom",
-   "url": "https://www.henrikkarlsson.xyz/p/boredom",
-   "domain": "henrikkarlsson.xyz",
-   "rank": 50,
-   "rank_change": -40,
-   "score": 230,
-   "score_gain": 64,
-   "comment_gain": 34,
-   "hours_between": 9.5,
-   "points_per_hour": 6.7,
-   "gain_since_first_seen": 64,
-   "first_seen": "2027-01-01T12:43:40Z"
-  },
-  {
-   "story_id": 51132961,
-   "title": "FreeBSD Is Ready for 2038",
-   "url": "https://vivianvoss.net/blog/freebsd-2038",
-   "domain": "vivianvoss.net",
-   "rank": 39,
-   "rank_change": -1,
-   "score": 100,
-   "score_gain": 33,
-   "comment_gain": 19,
-   "hours_between": 9.5,
-   "points_per_hour": 3.5,
-   "gain_since_first_seen": 33,
-   "first_seen": "2027-01-01T12:43:40Z"
+   "story_id": 51146566,
+   "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "domain": "ooopsie.dev",
+   "rank": 9,
+   "rank_change": -7,
+   "score": 205,
+   "score_gain": 128,
+   "comment_gain": 15,
+   "hours_between": 7.75,
+   "points_per_hour": 16.5,
+   "gain_since_first_seen": 128,
+   "first_seen": "2027-01-01T22:13:57Z"
   },
   {
    "story_id": 51144935,
@@ -306,102 +321,111 @@
    "url": null,
    "domain": null,
    "rank": 18,
-   "rank_change": 30,
-   "score": 17,
-   "score_gain": 8,
-   "comment_gain": 20,
-   "hours_between": 9.5,
-   "points_per_hour": 0.8,
-   "gain_since_first_seen": 8,
+   "rank_change": 0,
+   "score": 132,
+   "score_gain": 115,
+   "comment_gain": 277,
+   "hours_between": 7.75,
+   "points_per_hour": 14.8,
+   "gain_since_first_seen": 123,
    "first_seen": "2027-01-01T12:43:40Z"
+  },
+  {
+   "story_id": 51147905,
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "domain": "timjansen.id",
+   "rank": 19,
+   "rank_change": 15,
+   "score": 344,
+   "score_gain": 113,
+   "comment_gain": 56,
+   "hours_between": 7.75,
+   "points_per_hour": 14.6,
+   "gain_since_first_seen": 113,
+   "first_seen": "2027-01-01T22:13:57Z"
   }
  ],
  "score_trajectories": [
   {
-   "story_id": 51114427,
-   "ts": "2027-01-01T12:43:40Z",
-   "score": 95,
+   "story_id": 51146184,
+   "ts": "2027-01-01T22:13:57Z",
+   "score": 794,
+   "rank": 4
+  },
+  {
+   "story_id": 51146184,
+   "ts": "2027-01-02T05:59:09Z",
+   "score": 951,
+   "rank": 35
+  },
+  {
+   "story_id": 51146328,
+   "ts": "2027-01-01T22:13:57Z",
+   "score": 316,
    "rank": 12
   },
   {
-   "story_id": 51114427,
+   "story_id": 51146328,
+   "ts": "2027-01-02T05:59:09Z",
+   "score": 485,
+   "rank": 16
+  },
+  {
+   "story_id": 51147917,
    "ts": "2027-01-01T22:13:57Z",
-   "score": 178,
-   "rank": 45
-  },
-  {
-   "story_id": 51136885,
-   "ts": "2027-01-01T01:22:26Z",
-   "score": 555,
-   "rank": 2
-  },
-  {
-   "story_id": 51136885,
-   "ts": "2027-01-01T12:43:40Z",
-   "score": 908,
+   "score": 351,
    "rank": 5
   },
   {
-   "story_id": 51136885,
+   "story_id": 51147917,
+   "ts": "2027-01-02T05:59:09Z",
+   "score": 544,
+   "rank": 12
+  },
+  {
+   "story_id": 51148915,
    "ts": "2027-01-01T22:13:57Z",
-   "score": 1061,
-   "rank": 23
+   "score": 522,
+   "rank": 1
   },
   {
-   "story_id": 51137492,
-   "ts": "2027-01-01T12:43:40Z",
-   "score": 675,
-   "rank": 2
+   "story_id": 51148915,
+   "ts": "2027-01-02T05:59:09Z",
+   "score": 754,
+   "rank": 5
   },
   {
-   "story_id": 51137492,
+   "story_id": 51152038,
    "ts": "2027-01-01T22:13:57Z",
-   "score": 1021,
-   "rank": 40
+   "score": 38,
+   "rank": 7
   },
   {
-   "story_id": 51144190,
-   "ts": "2027-01-01T12:43:40Z",
-   "score": 114,
-   "rank": 3
-  },
-  {
-   "story_id": 51144190,
-   "ts": "2027-01-01T22:13:57Z",
-   "score": 324,
-   "rank": 28
-  },
-  {
-   "story_id": 51145206,
-   "ts": "2027-01-01T12:43:40Z",
-   "score": 18,
-   "rank": 8
-  },
-  {
-   "story_id": 51145206,
-   "ts": "2027-01-01T22:13:57Z",
-   "score": 105,
-   "rank": 48
+   "story_id": 51152038,
+   "ts": "2027-01-02T05:59:09Z",
+   "score": 191,
+   "rank": 13
   }
  ],
  "score_by_hour": [
   {
    "hour": 0,
-   "stories": 76,
-   "avg_score": 227.9,
-   "median_score": 148.0
+   "stories": 77,
+   "avg_score": 225.8,
+   "median_score": 144.0
   },
   {
    "hour": 1,
-   "stories": 56,
-   "avg_score": 235.3,
-   "median_score": 182.0
+   "stories": 59,
+   "avg_score": 229.9,
+   "median_score": 178.0
   },
   {
    "hour": 2,
-   "stories": 56,
-   "avg_score": 303.3,
-   "median_score": 184.5
+   "stories": 59,
+   "avg_score": 293.2,
+   "median_score": 183.0
   },
   {
    "hour": 3,
@@ -411,15 +435,15 @@
   },
   {
    "hour": 4,
-   "stories": 50,
-   "avg_score": 200.5,
-   "median_score": 143.5
+   "stories": 53,
+   "avg_score": 190.7,
+   "median_score": 132.0
   },
   {
    "hour": 5,
-   "stories": 57,
-   "avg_score": 196.1,
-   "median_score": 116.0
+   "stories": 58,
+   "avg_score": 192.8,
+   "median_score": 114.0
   },
   {
    "hour": 6,
@@ -435,21 +459,21 @@
   },
   {
    "hour": 8,
-   "stories": 54,
-   "avg_score": 298.4,
+   "stories": 55,
+   "avg_score": 294.6,
    "median_score": 177.0
   },
   {
    "hour": 9,
    "stories": 50,
-   "avg_score": 225.5,
+   "avg_score": 226.2,
    "median_score": 155.0
   },
   {
    "hour": 10,
-   "stories": 76,
-   "avg_score": 244.4,
-   "median_score": 168.0
+   "stories": 77,
+   "avg_score": 243.2,
+   "median_score": 166.0
   },
   {
    "hour": 11,
@@ -460,186 +484,186 @@
   {
    "hour": 12,
    "stories": 130,
-   "avg_score": 248.9,
+   "avg_score": 250.2,
    "median_score": 92.0
   },
   {
    "hour": 13,
    "stories": 143,
-   "avg_score": 195.5,
-   "median_score": 121.0
+   "avg_score": 197.6,
+   "median_score": 122.0
   },
   {
    "hour": 14,
-   "stories": 197,
-   "avg_score": 228.6,
+   "stories": 198,
+   "avg_score": 229.7,
    "median_score": 105.0
   },
   {
    "hour": 15,
    "stories": 192,
-   "avg_score": 196.0,
+   "avg_score": 197.8,
    "median_score": 100.0
   },
   {
    "hour": 16,
-   "stories": 176,
-   "avg_score": 219.4,
-   "median_score": 77.5
+   "stories": 180,
+   "avg_score": 216.9,
+   "median_score": 76.5
   },
   {
    "hour": 17,
    "stories": 191,
-   "avg_score": 204.5,
+   "avg_score": 205.7,
    "median_score": 97.0
   },
   {
    "hour": 18,
-   "stories": 183,
-   "avg_score": 263.5,
+   "stories": 184,
+   "avg_score": 263.7,
    "median_score": 96.0
   },
   {
    "hour": 19,
-   "stories": 150,
-   "avg_score": 221.5,
-   "median_score": 85.5
+   "stories": 151,
+   "avg_score": 221.3,
+   "median_score": 86.0
   },
   {
    "hour": 20,
-   "stories": 116,
-   "avg_score": 203.7,
-   "median_score": 87.0
+   "stories": 117,
+   "avg_score": 205.1,
+   "median_score": 93.0
   },
   {
    "hour": 21,
-   "stories": 115,
-   "avg_score": 188.8,
-   "median_score": 88.0
+   "stories": 116,
+   "avg_score": 187.5,
+   "median_score": 83.5
   },
   {
    "hour": 22,
-   "stories": 81,
-   "avg_score": 171.1,
-   "median_score": 104.0
+   "stories": 84,
+   "avg_score": 167.3,
+   "median_score": 88.0
   },
   {
    "hour": 23,
-   "stories": 54,
-   "avg_score": 337.2,
-   "median_score": 186.0
+   "stories": 55,
+   "avg_score": 332.9,
+   "median_score": 178.0
   }
  ],
  "keywords": [
   {
-   "word": "model",
-   "stories": 2,
-   "total_score": 1137
+   "word": "has",
+   "stories": 4,
+   "total_score": 1306
   },
   {
-   "word": "open",
+   "word": "tools",
    "stories": 2,
-   "total_score": 1123
-  },
-  {
-   "word": "like",
-   "stories": 2,
-   "total_score": 524
+   "total_score": 581
   },
   {
    "word": "phone",
    "stories": 2,
-   "total_score": 382
+   "total_score": 546
   },
   {
    "word": "hidden",
    "stories": 2,
-   "total_score": 341
-  },
-  {
-   "word": "ready",
-   "stories": 2,
-   "total_score": 158
+   "total_score": 477
   },
   {
    "word": "detecting",
    "stories": 2,
-   "total_score": 150
+   "total_score": 346
   },
   {
-   "word": "board",
+   "word": "brand",
    "stories": 2,
-   "total_score": 43
+   "total_score": 293
+  },
+  {
+   "word": "died",
+   "stories": 2,
+   "total_score": 293
+  },
+  {
+   "word": "stewart",
+   "stories": 2,
+   "total_score": 293
+  },
+  {
+   "word": "big",
+   "stories": 2,
+   "total_score": 175
+  },
+  {
+   "word": "print",
+   "stories": 2,
+   "total_score": 122
   },
   {
    "word": "2.66t",
    "stories": 1,
-   "total_score": 1061
+   "total_score": 1095
   },
   {
    "word": "base",
    "stories": 1,
-   "total_score": 1061
+   "total_score": 1095
+  },
+  {
+   "word": "model",
+   "stories": 1,
+   "total_score": 1095
+  },
+  {
+   "word": "open",
+   "stories": 1,
+   "total_score": 1095
   },
   {
    "word": "parameter",
    "stories": 1,
-   "total_score": 1061
+   "total_score": 1095
   },
   {
    "word": "river",
    "stories": 1,
-   "total_score": 1061
+   "total_score": 1095
   },
   {
    "word": "weight",
    "stories": 1,
-   "total_score": 1061
-  },
-  {
-   "word": "anna",
-   "stories": 1,
-   "total_score": 1021
-  },
-  {
-   "word": "archive",
-   "stories": 1,
-   "total_score": 1021
-  },
-  {
-   "word": "decentralize",
-   "stories": 1,
-   "total_score": 1021
-  },
-  {
-   "word": "last",
-   "stories": 1,
-   "total_score": 1021
-  },
-  {
-   "word": "project",
-   "stories": 1,
-   "total_score": 1021
-  },
-  {
-   "word": "shelf",
-   "stories": 1,
-   "total_score": 1021
+   "total_score": 1095
   },
   {
    "word": "automatic",
    "stories": 1,
-   "total_score": 794
+   "total_score": 951
+  },
+  {
+   "word": "localhost",
+   "stories": 1,
+   "total_score": 951
+  },
+  {
+   "word": "subdomains",
+   "stories": 1,
+   "total_score": 951
   }
  ],
  "score_distribution": [
   {
    "bucket": "0-49",
-   "stories": 20
+   "stories": 12
   },
   {
    "bucket": "50-99",
-   "stories": 8
+   "stories": 13
   },
   {
    "bucket": "100-249",
@@ -647,7 +671,7 @@
   },
   {
    "bucket": "250-499",
-   "stories": 4
+   "stories": 7
   },
   {
    "bucket": "500+",
@@ -657,8 +681,8 @@
  "top_domains": [
   {
    "domain": "github.com",
-   "stories": 222,
-   "total_score": 45461
+   "stories": 223,
+   "total_score": 45699
   },
   {
    "domain": "twitter.com",
@@ -667,13 +691,13 @@
   },
   {
    "domain": "nytimes.com",
-   "stories": 24,
-   "total_score": 4066
+   "stories": 25,
+   "total_score": 4352
   },
   {
    "domain": "arxiv.org",
    "stories": 22,
-   "total_score": 2816
+   "total_score": 2969
   },
   {
    "domain": "youtube.com",
@@ -722,13 +746,13 @@
   {
    "author": "zdw",
    "stories": 21,
-   "total_score": 5531,
-   "avg_score": 263.0
+   "total_score": 5576,
+   "avg_score": 266.0
   },
   {
    "author": "todsacerdoti",
    "stories": 21,
-   "total_score": 3859,
+   "total_score": 3866,
    "avg_score": 184.0
   },
   {
@@ -1092,6 +1116,12 @@
    "stories": 50,
    "avg_score": 163.6,
    "rolling_7d_avg": 208.7
+  },
+  {
+   "day": "2027-01-02",
+   "stories": 50,
+   "avg_score": 189.3,
+   "rolling_7d_avg": 208.3
   }
  ]
 }
